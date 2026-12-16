@@ -2,7 +2,26 @@
 Cover page: Title page of "Terrain, Technology, and Telematics: The Messy Middle Operations Report" by NACFE, featuring a photo of a JoyRide Logistics LLC semi-truck on a desert highway.
 
 <!-- page: 2 -->
-Abstract page and legal notice for the "Terrain, Technology, and Telematics: The Messy Middle Operations Report".
+
+## ABSTRACT
+
+Run on Less — Messy Middle compared four Class 8 powertrain technologies operating simultaneously in revenue freight service. Thirteen fleets operating 14 production tractors — powered by diesel/renewable diesel, compressed natural gas/renewable natural gas, battery-electric, and hydrogen fuel cell — logged more than 73,000 validated miles over 18 days in September 2025 across long-haul, regional haul, drayage, and LTL duty cycles spanning the US and Canada.
+
+High-resolution telematics produced more than two million data points across the trucks. GPS-referenced digital elevation models enabled terrain analysis across all deployments, ensuring reported metrics reflect actual operational performance.
+
+A duty-cycle archetype framework classifies the 14 deployments across five operational categories which revealed that duty cycle and terrain profile are stronger predictors of efficiency variation than powertrain technology alone.
+
+Cross-fleet regression analysis, time-of-day productivity modeling, and infrastructure dependency assessment reinforce a central finding: no single powertrain technology is universally superior. The Messy Middle demands that fleets match powertrain capabilities to specific duty cycles, terrain profiles, and infrastructure conditions.
+
+This report summarizes the analysis of data related to the Run including information obtained from site visits as well as dashboard metrics.
+
+> “The Messy Middle isn’t about finding one winning fuel; it’s about finding the winning technology for every specific route. Our data shows that when the powertrain matches the duty cycle, the transition to sustainability becomes both operational and profitable.”
+> 
+> — Dean Bushey, Director of Progams, NACFE
+
+> Decorative headshot photograph of Dean Bushey and background image of a truck with no data.
+
+© 2026 North American Council for Freight Efficiency. All rights reserved. The contents of this document are provided for informational purposes only and do not constitute an endorsement of any product, service, industry practice, service provider, manufacturer, or manufacturing process. Nothing contained herein is intended to constitute legal, tax, or accounting advice, and NACFE assumes no liability for use of the report contents. No portion of this report or accompanying materials may be copied, reproduced, or distributed in any manner without express attribution to the North American Council for Freight Efficiency.
 
 <!-- page: 3 -->
 Authors & Acknowledgements page and 2026 Fiscal Support sponsorship levels (Platinum, Gold, Silver, Bronze, Philanthropy).
@@ -47,19 +66,165 @@ Table of Figures (page 15 of the report).
 Table of Figures (page 16 of the report).
 
 <!-- page: 17 -->
-Glossary page.
+
+# GLOSSARY
+
+This glossary provides definitions for technical terms, acronyms, and industry-specific terminology used throughout this Run on Less – Messy Middle Report.
+
+* **AMT:** Automated Manual Transmission
+* **ADA:** Advanced Driver Assistance Systems
+* **AEB:** Automatic Emergency Braking
+* **APU:** Auxiliary Power Unit
+* **B99/B100:** Biodiesel blend (99% or 100% biodiesel)
+* **BEV:** Battery-Electric Vehicle
+* **CCS:** Combined Charging System (DC fast charging standard)
+* **CNG:** Compressed Natural Gas
+* **DCFC:** DC Fast Charging
+* **DGE:** Diesel Gallon Equivalent
+* **DT12:** Detroit 12-speed automated manual transmission
+* **EST:** Eastern Standard Time
+* **FCEV:** Fuel Cell Electric Vehicle
+* **FHWA:** Federal Highway Administration
+* **GCW:** Gross Combination Weight
+* **GPS:** Global Positioning System
+* **GVWR:** Gross Vehicle Weight Rating
+* **H₂:** Hydrogen
+* **HOS:** Hours of Service
+* **HVAC:** Heating, Ventilation, and Air Conditioning
+* **kWh:** Kilowatt-hour
+* **LFP:** Lithium Iron Phosphate (battery chemistry)
+* **LTL:** Less-Than-Truckload
+* **mi/DGE:** Miles per Diesel Gallon Equivalent
+* **mi/kg:** Miles per kilogram (hydrogen efficiency metric)
+* **mi/kWh:** Miles per kilowatt-hour (BEV efficiency metric)
+* **MPG:** Miles Per Gallon
+* **MPGe:** Miles Per Gallon Equivalent
+* **NACFE:** North American Council for Freight Efficiency
+* **NMC:** Nickel Manganese Cobalt (battery chemistry)
+* **OEM:** Original Equipment Manufacturer
+* **OTR:** Over-the-Road (long-haul operations)
+* **P&D:** Pickup and Delivery
+* **PMR:** Probable Maximum Range
+* **R99/RD:** Renewable Diesel (99-100% renewable)
+* **Regen:** Regenerative braking
+* **RNG:** Renewable Natural Gas
+* **RTB:** Return-to-Base
+* **RUR:** Range Utilization Ratio
+* **SOC:** State of Charge (battery)
+* **TCO:** Total Cost of Ownership
+* **TL:** Truckload
+* **ULSD:** Ultra-Low Sulfur Diesel
+* **VNR/VNL:** Volvo truck model designations
+* **X15N:** Cummins 15-liter natural gas engine
 
 <!-- page: 18 -->
-Executive Summary title page and acknowledgments.
+
+> **Photograph**
+> Decorative photograph of a Joyride Logistics LLC Class 8 tractor-trailer driving on a highway.
+
+# TERRAIN, TECHNOLOGY, AND TELEMATICS: The Messy Middle Operations Report
+
+Run on Less – Messy Middle measured real-world performance over 73,000 validated miles of 14 Class 8 tractors operated by 13 participating fleets across four energy pathways — diesel/renewable diesel/biodiesel, CNG/RNG, battery electric, and hydrogen fuel-cell. See pages 4 and 5 for the list of fleets.
+
+The fleets in the Run span the full technology maturity spectrum, from the operational baseline of optimized diesel to the earliest stages of hydrogen commercialization. The findings reveal consistent themes that inform technology selection decisions.
+
+Run on Less – Messy Middle applied a standardized and transparent methodology to collect, validate, and analyze operational data across all participating fleets. Data collection combined high-resolution telematics capture with qualitative operational context gathered through driver interviews, fleet manager consultations, and site visits.
+
+Thirteen fleets participated in Run on Less – Messy Middle sharing what they are doing to decarbonize their operations. As in previous Run on Less demonstrations, the technology is either commercially available or representative of the vehicle manufacturer’s plans.
+
+While long-haul represents a small portion of the total trucking industry, it contributes a significant portion of emissions. If we are going to decarbonize trucking, we need to better understand the options available to fleets operating in that duty cycle and help them determine the powertrain solution that is best for their specific application. Also, given the challenges of long haul and in particular over-the-road irregular routes, this decarbonization will likely take decades, allowing for multiple phases for many fleets. Fleets can decarbonize by dramatically improving their diesel MPG, then use either bio or renewable diesel or natural gas before completing the journey with battery or fuel cell electric trucks.
+
+### ACKNOWLEDGMENTS
+
+**NACFE Report Team:**
+* **Mike Roeth**, NACFE Executive Director
+* **Dean Bushey**, Lead Author, NACFE Director of Programs
+* **Rick Mihelic**, NACFE Director of Emerging Technologies, and President of Mihelic Vehicle Consulting
+* **Yunsu Park**, NACFE Director of Engineering
+* **James Brown**, Producer/Director, JBM Creative Inc.
+* **Denise Rondini**, NACFE Communications Director, and President of Rondini Communications
+
+***
+
+© 2026 North American Council for Freight Efficiency. All rights reserved. The contents of this document are provided for informational purposes only and do not constitute an endorsement of any product, service, industry practice, service provider, manufacturer, or manufacturing process. Nothing contained herein is intended to constitute legal, tax, or accounting advice, and NACFE assumes no liability for use of the report contents. No portion of this report or accompanying materials may be copied, reproduced, or distributed in any manner without express attribution to the North American Council for Freight Efficiency.
 
 <!-- page: 19 -->
 Sponsors page (Title Sponsors, Event Sponsors, Supporter Sponsors).
 
 <!-- page: 20 -->
-Participating Fleets page 3 (showing 4Gen, Albert Transport, Frito-Lay, JoyRide, Kleysen, Mesilla Valley Transportation, Nevoya, Penske).
+
+# PARTICIPATING FLEETS
+
+* **4Gen Logistics**
+  * **Powertrain:** ELECTRIC
+  * **Vehicle:** Volvo
+  * **Location:** Rialto, CA
+
+* **Albert Transport Incorporated**
+  * **Powertrain:** DIESEL
+  * **Vehicle:** Freightliner
+  * **Location:** Laredo, TX
+
+* **Frito-Lay**
+  * **Powertrain:** DIESEL/BIODIESEL
+  * **Vehicle:** Volvo
+  * **Location:** Topeka, KS
+
+* **Joyride Logistics LLC**
+  * **Powertrain:** ELECTRIC
+  * **Vehicle:** Windrose
+  * **Location:** Phoenix, AZ
+
+* **Kleysen Group Ltd.**
+  * **Powertrain:** NATURAL GAS
+  * **Vehicle:** Kenworth
+  * **Location:** Edmonton, AB
+
+* **Mesilla Valley Transportation**
+  * **Powertrain:** DIESEL
+  * **Vehicle:** International
+  * **Location:** El Paso, TX
+
+* **Nevoya**
+  * **Powertrain:** ELECTRIC
+  * **Vehicle:** Freightliner
+  * **Location:** Colton, CA
+
+* **Penske**
+  * **Powertrain:** FUEL CELL
+  * **Vehicle:** Hyundai
+  * **Location:** Lancaster, TX
 
 <!-- page: 21 -->
-Participating Fleets page 4 (showing Pilot, Saia, Schneider, UPS, Wegmans) and California Climate Investments note.
+
+# PARTICIPATING FLEETS
+
+* **Pilot**
+  * **Powertrain:** FUEL CELL
+  * **Vehicle:** Hyundai
+  * **Location:** Bloomington, CA
+
+* **Saia LTL Freight**
+  * **Powertrain:** ELECTRIC
+  * **Vehicle:** Tesla
+  * **Location:** Stockton, CA
+
+* **Schneider**
+  * **Powertrain:** DIESEL/RENEWABLE DIESEL
+  * **Vehicle:** International
+  * **Location:** Phoenix, AZ
+
+* **UPS**
+  * **Powertrain:** NATURAL GAS
+  * **Vehicle:** Kenworth
+  * **Location:** Salt Lake City, UT
+
+* **Wegmans**
+  * **Powertrain:** NATURAL GAS
+  * **Vehicle:** Peterbilt
+  * **Location:** Rochester, NY
+
+Some of the vehicle-manufacturer pairings that participated in Run on Less – Messy Middle are part of California Climate Investments, a statewide initiative that puts billions of cap-and-trade dollars to work reducing greenhouse gas emissions, strengthening the economy, and improving public health and the environment — particularly in disadvantaged communities.
 
 <!-- page: 22 -->
 Executive Summary page 5, featuring Figure ES1: Class 8 Tractors Across Duty Cycle.
@@ -112,7 +277,30 @@ Executive Summary page 9, featuring Figure ES5: Hydrogen Key Performance Themes.
 > Notes: Combined fleet: 5,897 miles, 30 active days, 2 XCIENT FCEVs.
 
 <!-- page: 27 -->
-Executive Summary page 10.
+
+and duty cycle. JoyRide’s 705 kWh Windrose sleeper achieved an average of 393 miles per active day with an 875-mile validated maximum — approaching conventional diesel team-driver capabilities when charging and duty cycle align. Saia’s 500-mile Tesla Semi averaged 361 miles per day with multiple days above 500 miles. In contrast, regional BEV deployments like Nevoya (173 miles/day) and 4Gen (189 miles/day) operated within tighter envelopes matched to their battery capacity and infrastructure access. The spread between best-case BEV productivity and regional operational realities underscores that battery capacity and charging infrastructure jointly determine operational viability.
+
+Hydrogen fuel cell fleets showed moderate daily productivity constrained primarily by the XCIENT platform’s 56 mph governed speed. Pilot averaged 272 miles per active day with a 427-mile maximum, while Penske’s highly structured return-to-base operation produced 121-mile daily averages. These results reflect platform design choices (regional optimization rather than long-haul specification) and infrastructure positioning rather than fundamental technology limitations. Future hydrogen platforms designed for higher sustained speeds could approach diesel daily productivity while maintaining hydrogen’s refueling-speed advantage over BEV.
+
+### Technology-Specific Operational Envelopes
+
+Diesel, renewable diesel and biodiesel are best suited for long-haul transcontinental operations, mountain corridor freight, high-daily-mileage requirements, weight-sensitive heavy loads, and any application where infrastructure flexibility and operational simplicity are paramount. The diesel fleets in this Run demonstrated that optimized conventional operations could achieve nearly double typical industry efficiency while maintaining full operational flexibility.
+
+CNG/RNG are best suited for highway-dominant regional and long-haul operations with predictable lanes and corridors where CNG infrastructure already exists or can be strategically positioned. The Cummins X15N engine demonstrated diesel-competitive pulling power and durability across demanding applications including heavy-haul tanker and triple-trailer configurations.
+
+BEVs are best suited for regional distribution, drayage, urban delivery, and predictable corridor operations with favorable terrain and accessible charging infrastructure. With larger battery packs (565 to 705+ kWh) and strategic charging access, BEVs are now demonstrating viability in selected long-haul corridors where terrain, infrastructure, and duty cycles align. Zero direct emissions and lower energy/maintenance costs create compelling economics where daily mileage requirements match platform capability.
+
+Hydrogen fuel cells are best suited for regional operations with structured refueling access, applications requiring zero direct emissions, and weight-sensitive freight where hydrogen’s mass advantage over batteries preserves payload capacity. When infrastructure aligns, hydrogen can maintain diesel-like operational patterns without extended charging dwell.
+
+### Four Powertrain Conclusions
+
+Run on Less – Messy Middle confirms that freight decarbonization is not a simple technology swap but rather a complex, multi-decade transition requiring operational adaptation, infrastructure development, and technology-specific deployment strategies. The 13 fleets and 14 trucks demonstrated that each powertrain technology has a legitimate operational envelope where it can deliver competitive performance today — and equally, boundaries beyond which it struggles to match conventional operations. See Figure ES 6.
+
+Diesel remains the benchmark for operational flexibility,
+
+> “Most fleets are not a monolith...we find that there are buckets of duty cycles that are more appropriate for certain fuel types, mixed almost within every fleet that we work with.”
+>
+> – Brendan Wiggins, Data Scientist/Strategic Lead, Geotab
 
 <!-- page: 28 -->
 Executive Summary page 11, featuring Figure ES6: Technology Positioning Matrix.
@@ -135,7 +323,38 @@ Executive Summary page 12, featuring Figure ES7: Run on Less – Messy Middle Op
 > Notes: Lists 11 key findings.
 
 <!-- page: 30 -->
-Executive Summary page 13.
+
+built over decades. BEV’s 50% utilization reflects operational buffers that operators maintain against charging uncertainty.
+
+5. **Infrastructure density constrains alternative-powertrain productivity more than vehicle capability in many applications.** JoyRide’s 875-mile BEV maximum shows substantial single-day capability. The 279-mile BEV fleet average reflects the gap between what vehicles can do under optimal conditions and what operations achieve routinely. Closing this gap requires infrastructure investment, operational learning, and acceptance of constraints that may persist.
+
+6. **Cross-technology comparisons showed that duty cycle often influenced productivity as much as technology selection.** Saia’s two Tesla Semi deployments — 79 mi/day (LTL) versus 361 mi/day (linehaul) — illustrate 4.6x productivity variation with identical technology. The data suggests that matching powertrain to duty cycle matters at least as much as powertrain selection itself.
+
+7. **Technology determines where a fleet can operate; operations determine how well it performs there.** The physics governing freight movement do not change with the propulsion system — only the way each energy system manages those forces.
+
+## Factors for Fleet Decision-Making
+
+Run on Less – Messy Middle produced 11 findings relevant to fleet technology decisions.
+
+1. **Diesel remains the operational benchmark.** The diesel fleets achieved efficiency levels nearly double the typical long-haul fleet average — up to 11.8 MPG compared to the approximately 6 MPG while maintaining 500 to 800+ mile daily productivity across varied terrain. This performance, combined with ubiquitous infrastructure, establishes context for evaluating alternative powertrains. Renewable diesel provides a near-term decarbonization option (50% to 80% carbon intensity reduction) using existing assets and infrastructure.
+
+2. **Terrain is the most significant performance variable.** Diesel demonstrated terrain resilience with approximately 30% efficiency variation between flat corridors and mountain passes. BEVs showed greater sensitivity, with efficiency variations of 50% to 70% on comparable terrain differences, translating directly to range variation. Route-specific terrain analysis is essential before deployment decisions.
+
+3. **CNG/RNG serves specific duty cycles well.** The Cummins X15N natural gas engine demonstrated diesel-competitive pulling power across demanding applications including heavy-haul tanker and triple-trailer configurations. CNG/RNG efficiency favors highway-dominant duty cycles with predictable infrastructure access. RNG sourced from organic waste can achieve carbon-negative operations.
+
+4. **BEV technology is expanding beyond regional applications.** Battery-electric trucks with 565 to 705+ kWh battery packs achieved 350 to 500+ mile daily operations, with an 875-mile validated single-day maximum on favorable terrain. Terrain sensitivity, charging infrastructure requirements, and payload constraints require corridor-specific evaluation before deployment.
+
+5. **Hydrogen fuel cells demonstrated operational characteristics but face significant barriers.** Fuel cell trucks showed quick refueling and weight advantages over BEVs. However, infrastructure scarcity, high fuel costs, and energy pathway efficiency concerns present substantial challenges for commercial-scale deployment.
+
+6. **Real-world operational data complements specifications.** Across all technologies, actual operational performance varied based on terrain, duty cycle, payload, and driver behavior. Specification sheets provide important baseline information; validated operational data helps fleet operators understand performance in specific applications and set realistic expectations.
+
+> **Photograph**
+> Type: photograph
+> Notes: Headshot of Matt Harris, Fleet Maintenance Manager, Wegmans Food Markets.
+
+> “Natural gas has proven itself winter after winter for us in New York...hauling very heavy doubles through hilly country and seeing diesel-like performance…”
+> 
+> – Matt Harris, Fleet Maintenance Manager, Wegmans Food Markets
 
 <!-- page: 31 -->
 Executive Summary page 14, featuring Figure ES8: Deployment Readiness Assessment.
@@ -148,13 +367,114 @@ Executive Summary page 14, featuring Figure ES8: Deployment Readiness Assessment
 > Notes: Five Dimensions to Evaluate Before Technology Commitment. Comprehensive TCO analysis will be addressed in a separate NACFE report.
 
 <!-- page: 32 -->
-Executive Summary page 15.
+
+• Mountain freight corridors with sustained grades
+• Variable-demand operations requiring dispatch flexibility
+• Heavy-payload applications
+
+Factors that need to be considered when choosing diesel-powered vehicles include the following.
+• Emissions sensitivity — burning diesel brings with it NOx, particulate and carbon emissions
+• Renewable diesel provides 50% to 80% carbon intensity reduction with no operational changes
+• Fuel price volatility affects operating economics
+• Regulatory requirements vary by state and are evolving
+• Operational optimization (aerodynamics, driver training, speed management) influences efficiency
+
+During the Run trucks powered by CNG/RNG achieved 4.5 to 6.7 MPGe and traveled between 400 and 700 miles daily. 
+• Favorable applications for CNG/RNG vehicles include the following.
+  • Low vehicle NOx, particulate or carbon emissions and net zero capability when using renewable sources
+  • Highway-dominant duty cycles (greater than 80% highway miles)
+  • Regional operations with CNG infrastructure access
+  • Flat-to-moderate terrain corridors
+  • Operations with private fueling or reliable public station access
+
+Factors that need to be considered when choosing CNG/RNG vehicles include the following. 
+• Urban operation showed significant efficiency degradation in this Run
+• An infrastructure assessment is needed before expanding to new corridors
+• RNG provides additional carbon intensity reduction; it can achieve carbon-negative operations
+• The Cummins X15N engine now provides diesel-competitive power for demanding applications
+
+During the Run, BEVs achieved 0.44 to 0.71 mi/kWh and operated 170 to 875 miles daily depending on the platform, terrain and duty cycle. 
+
+Favorable applications for BEVs include the following.
+• Zero vehicle NOx, particulate or carbon emissions
+• Regional return-to-base operations with depot charging
+• Flat-to-moderate terrain corridors 
+• Terminal-to-terminal linehaul with predictable daily mileage
+• Operations in emissions-regulated zones
+• Corridors with established high-power charging infrastructure
+
+Factors that need to be considered when choosing BEVs include the following.
+• Terrain sensitivity requires corridor-specific range validation
+• Charging infrastructure positioning is critical to operational success
+• Battery weight reduces available freight capacity
+
+During the Run hydrogen fuel cell trucks achieved 7.5 to 7.8 mi/kg and operated between 120 and 430 miles daily. Quick refueling time.
+• Favorable characteristics for hydrogen fuel cell vehicles include the following.
+  • Zero vehicle NOx, particulate or carbon emissions
+  • Quick refueling time compared to BEV charging
+  • Weight advantage over BEVs enables greater payload capacity
+
+> **Figure — Photo of Mike McHorse**
+> Type: photograph
+> Notes: Headshot of Mike McHorse, Industry Engagement Manager, NACFE.
+
+“Having a variety of powertrian options means that instead of pushing a square peg into a round hole, you’re giving them a chance to find that square hole to put it in.”
+– Mike McHorse, Industry Engagement Manager, NACFE
 
 <!-- page: 33 -->
-Executive Summary page 16.
+
+• Zero direct emissions at point of use
+
+Factors that need to be considered when choosing hydrogen fuel cell vehicles include the following.
+• Infrastructure scarcity severely limits deployment options
+• High fuel costs result in operating costs 3x to 5x higher than BEV per mile
+• Energy pathway efficiency compares unfavorably to BEV
+• Hydrogen production pathway affects lifecycle emissions
+• Commercial-scale viability depends on infrastructure development and cost reductions
+• Availability of long distance, on-highway vehicle specifications still is needed.
+• Current platform speed governed at 56 mph by operator choice
+
+## Conclusions
+
+The data from Run on Less – Messy Middle confirm that freight decarbonization involves matching technologies to appropriate applications rather than finding a single solution for all duty cycles.
+
+• Diesel continues to serve as the operational benchmark.
+• CNG and RNG serve specific applications well.
+• Battery-electric technology demonstrated viability beyond regional applications.
+• Hydrogen fuel cells face significant challenges.
+• Fleets navigating technology transitions benefit from:
+  • Matching technology to duty cycle based on route characteristics, infrastructure access, and operational requirements
+  • Conducting route-specific analysis before deployment, particularly for technologies sensitive to terrain
+  • Evaluating infrastructure realistically including current availability, development timelines, and backup options
+  • Investing in operational factors like driver training, maintenance capability, dispatch optimization that affect performance across all technologies
+  • Maintaining flexibility as technologies evolve, infrastructure develops, and costs change
+  • Using operational data not just specifications to inform deployment decisions.
+
+Visit www.RunOnLess.com to download this and other Run on Less reports
 
 <!-- page: 34 -->
-Section 1 Introduction (Purpose & Context, Run On Less Heritage).
+
+Terrain, Technology, and Telematics: The Messy Middle Operations Report
+
+# 1 INTRODUCTION
+
+In the fall of 2025, 14 Class 8 tractors rolled out of depots across North America carrying a simple mandate: work. Not to prove a point. Not set a record. Just to haul freight — groceries to supermarkets, pallets between terminals, tankers across prairies, packages through mountain passes. For 18 days in September, these trucks did precisely what they were designed to do, operating in conditions their manufacturers couldn't control, and on routes their engineers didn't choose.
+
+They represented four different powertrains — diesel, renewable diesel and biodiesel, compressed and renewable natural gas (CNG/RNG), battery electric (BEV), and hydrogen fuel cell (FCEV) — each operating under the same measurement protocols, validation standards, and operational transparency that have defined every Run on Less demonstration since its inception in 2017.
+
+What the 2025 Run revealed was neither a single winner nor a technology hierarchy. Instead, the data painted a more nuanced picture: a freight industry in transition, where the right powertrain depends on where you're going, what you're hauling, and what infrastructure exists along the way. This is the Messy Middle and understanding it is the first step toward navigating it.
+
+## 1.1 Purpose & Context
+
+Run on Less – Messy Middle, organized by the North American Council for Freight Efficiency (NACFE), provides real-world insight into how multiple decarbonization solutions perform in today's heavy-duty freight operations. The study focused on Class 8 tractors operating across diverse duty cycles, powertrains, and fleet strategies — reflecting the transitional Messy Middle between diesel dominance and zero-emission futures [1].
+
+Run on Less is NACFE's rolling, real-world demonstration that surfaces what works in freight efficiency by measuring trucks in normal operation and openly sharing insights. After earlier Runs highlighted high-efficiency diesel and early zero-emission applications, the 2025 edition expands the lens to long-distance freight. It featured many fuels, with one goal to gather real-world performance data across decarbonization pathways.
+
+This report builds on that history with an expanded fleet roster, enhanced telematics normalization, verified hydrogen usable-mass corrections, and updated cross-fleet analytics from the 2025 dataset. While centered on technologies operating today, the report also previews how automation, AI-optimized routing and charging, and expanding charging and hydrogen infrastructure will shape freight efficiency in the years ahead.
+
+## 1.2 Run On Less Heritage
+
+Since 2017, NACFE's Run on Less series has documented how real fleets achieve measurable efficiency gains using production technology. Each demonstration builds on the last, expanding the scope and technology coverage with each iteration. See Figure 1.
 
 <!-- page: 35 -->
 Section 1 continued, featuring Figure 1: NACFE's Run on Less series.
@@ -167,7 +487,36 @@ Section 1 continued, featuring Figure 1: NACFE's Run on Less series.
 > Notes: Overview of NACFE's Run on Less series from 2017 to 2025.
 
 <!-- page: 36 -->
-Section 1 continued (Study Objectives, Demonstration Scope, Why the Messy Middle Matters).
+
+Terrain, Technology, and Telematics: The Messy Middle Operations Report
+
+* Documenting infrastructure dependencies and how they shape operational viability across different powertrain technologies.
+* Capturing driver and fleet perspectives that explain telematics outcomes through day-to-day operational context.
+* Providing fleets, policymakers, and manufacturers with validated operational data — not projections or manufacturer claims — to support powertrain selection decisions.
+
+These objectives support NACFE's fuel-agnostic mission to improve freight efficiency through unbiased data and transparent demonstration.
+
+## 1.4 Demonstration Scope
+
+Run on Less – Messy Middle was conducted over 18 days in September 2025. NACFE tracked 14 vehicles on active freight routes, including fully commercialized production models alongside emerging platforms in limited or early production availability — the Tesla Semi and Windrose Technologies sleeper on the BEV side, and the Hyundai XCIENT on the hydrogen fuel cell side. Consistent with NACFE's principle, Run on Less showcases operational technology in real freight service, not demonstration prototypes. Collectively, the demonstration logged more than 73,000 validated miles in revenue freight service across four powertrain technologies.
+
+This demonstration includes enhanced data-quality steps used throughout the report:
+
+* Midnight Eastern Standard Time (EST) day bins for consistent time segmentation
+* Trip-based attribution logic for assigning energy consumption to specific operating periods
+* Verified hydrogen usable mass based on actual tank capacity verified by the manufacturer
+* Probable Maximum Range (PMR) alignment for standardized range comparisons
+* Consistent speed-band and grade-band structures for operational analysis
+
+The significance and methodology of each data-quality element is detailed in Section 2.
+
+As in all Runs, Run on Less – Messy Middle was non-competitive. Each fleet contributed to a shared understanding of operational efficiency and technology readiness.
+
+## 1.5 Why the Messy Middle Matters
+
+Freight decarbonization is not a single shift but a continuum. The Messy Middle reflects a period where fleets deploy multiple energy solutions — each chosen for where it fits best by lane, region, payload, and infrastructure availability. See Figure 2. Several factors define this transitional era.
+
+March 15, 2026 Page 36
 
 <!-- page: 37 -->
 Section 1 continued, featuring Figure 2: The Messy Middle is a period where fleets deploy multiple energy solutions.
@@ -180,7 +529,25 @@ Section 1 continued, featuring Figure 2: The Messy Middle is a period where flee
 > Notes: The Messy Middle is a period where fleets deploy multiple energy solutions.
 
 <!-- page: 38 -->
-Section 1 continued (What This Report Will Show) and Section 2 Methodology & Data Collection.
+
+Terrain, Technology, and Telematics: The Messy Middle Operations Report
+
+* **Diesel remains the productivity and flexibility benchmark.** The diesel fleets achieved efficiency levels approaching double the industry average — up to 11.8 MPG — while maintaining 500 to 800+ mile daily productivity across varied terrain [6]. This performance, combined with ubiquitous infrastructure, establishes the operational standard that alternative powertrains must approach for broad adoption.
+* **CNG/RNG is a mature bridge technology.** The newly available Cummins X15N natural gas engine demonstrated diesel-competitive pulling power across demanding applications including heavy-haul tanker and triple-trailer configurations [8]. CNG/RNG delivers its best performance in highway-dominant duty cycles with predictable infrastructure access.
+* **BEV technology is at an inflection point.** Battery-electric trucks have moved past the demonstration phase for regional applications and are entering viable long-haul service in selected corridors. With appropriate battery capacity (565+ kWh) and strategic charging placement, BEVs achieved 350 to 500+ mile daily operations and demonstrated an 875-mile single-day maximum. However, terrain sensitivity and infrastructure dependence require corridor-specific validation.
+* **Hydrogen shows operational promise but faces infrastructure barriers.** Fuel cell trucks demonstrated stable efficiency and weight advantages across both deployments. Refueling infrastructure varied significantly. Penske relied on a mobile dispenser at its Texas depot while Pilot used California's fixed-station corridor network. Vehicle specifications also need to improve for more challenging on-highway uses. Infrastructure scarcity, refueling throughput variability, and hydrogen cost currently limit deployments to demonstration scale requiring significant fleet and infrastructure coordination.
+* **Real-world data differ from manufacturer specifications.** Across all technologies, advertised ranges, efficiency figures, and operational capabilities consistently diverged from validated operational results. This report provides the kind of real-world performance data that fleets need to make informed procurement decisions.
+* **Daily productivity matters as much as efficiency.** Technology viability depends not only on energy efficiency but on daily mileage capability — the ability to complete freight assignments within hours-of-service windows. This report tracks both metrics across all fleets to provide a complete operational picture.
+
+The goal of this analysis is not to declare a technology winner but to map where each technology fits today — and equally, where it does not. Fleets navigating the Messy Middle need validated operational data to match technologies to appropriate applications while infrastructure matures and costs decline.
+
+## 2 METHODOLOGY & DATA COLLECTION
+
+Run on Less – Messy Middle applied a standardized and transparent methodology to collect, validate, and analyze operational data across all participating fleets. The approach balanced analytical rigor with operational realism, ensuring that results reflect actual fleet behavior in revenue freight service rather than controlled testing environments. This methodology builds on procedures refined across four previous Run on Less demonstrations while incorporating enhancements specific to the multi-powertrain scope of Run on Less – Messy Middle [2] [3] [4] [5].
+
+Data collection combined high-resolution telematics capture with qualitative operational context gathered through driver interviews, fleet manager consultations, and site visits. This dual approach enabled both
+
+March 15, 2026 Page 38
 
 <!-- page: 39 -->
 Terrain, Technology, and Telematics: The Messy Middle Operations Report

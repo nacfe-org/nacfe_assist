@@ -2,7 +2,19 @@
 Cover page.
 
 <!-- page: 2 -->
-Title page / Abstract / Quote.
+
+# RUN ON LESS ELECTRIC DEPOT REPORT
+
+**ABSTRACT** This report documents the planning, execution and findings from the NACFE Run on Less – Electric DEPOT (RoL-E DEPOT) commercial battery electric vehicle (BEV) production vehicle demonstration involving 10 fleets and 22 vehicle models from 11 manufacturers located in California, New York and British Columbia, Canada.
+
+Vehicles represented four market segments, Class 3, 4 and 5 vans and step vans, Class 6 box trucks, Class 8 terminal tractors, and Class 8 regional haul tractors.
+
+The demonstration period was September 11 through September 30, 2023, with continuous tracking of vehicle parameters via Geotab.
+
+> “The main thing about any new equipment is don’t be scared. It’s just another learning process.”
+> — Jimmy Huynh, Lead Technician, US Foods
+
+© 2024 North American Council for Freight Efficiency. All rights reserved. The contents of this document are provided for informational purposes only and do not constitute an endorsement of any product, service, industry practice, service provider, manufacturer, or manufacturing process. Nothing contained herein is intended to constitute legal, tax, or accounting advice, and NACFE assumes no liability for use of the report contents. No portion of this report or accompanying materials may be copied, reproduced, or distributed in any manner without express attribution to the North American Council for Freight Efficiency.
 
 <!-- page: 3 -->
 Authors & Acknowledgements / 2024 Fiscal Support.
@@ -26,19 +38,94 @@ Table of Figures (Part 1).
 Table of Figures (Part 2).
 
 <!-- page: 10 -->
-Executive Summary (Part 1).
+
+> **Photograph**
+> Decorative photograph of electric commercial trucks parked at a depot with a bridge in the background.
+
+# ELECTRIC TRUCK DEPOTS ARE EVOLVING: How 10 Fleets Grew Their BEV Populations
+
+Run on Less – Electric DEPOT (RoL-E DEPOT) was a three-week demonstration of production-level battery electric commercial vehicles in real-world operations at 10 fleet depots across North America, operating in market segments identified as high potential for employing battery electric trucks. Four segments were included: vans and step vans, medium-duty box trucks, terminal tractors, and heavy-duty tractors in regional haul. Depot has become the common nomenclature for a site where trucks are domiciled and begin their routes and then return to the same location at the completion of their routes. Early adoption of battery electric trucks is at depots where fleets can be more confident in the use of electric charging infrastructure since trucks can charge at the depots every day.
+
+The initial goal for the Run was to engage eight unique fleets in different regions of North America that were operating at least 15 production-level BEVs at one location from a variety of manufacturers. The fleets agreed to allow real-time data collection from their vehicles over the course of the demonstration. Additionally, the participants identified their own driver(s), route(s), and loads as part of their normal daily operations. The fleets, manufacturers, and other stakeholders were interviewed on-site at their respective operations during the three months prior to the Run for the purposes of hearing from the participants and capturing video for NACFE. The data collection process was reviewed with each fleet.
+
+### ACKNOWLEDGMENTS
+
+**NACFE Report Team:**
+* **Mike Roeth**, Executive Director, NACFE
+* **Rylie Buch**, Lead Author, Juris Doctor Candidate, Santa Clara Univeristy School of Law
+* **Yunsu Park**, Director, Engineering, NACFE
+* **Denise Rondini**, Director, Communications, NACFE
+* **Kim Ehrenhaft**, Design Director, NACFE
+
+© 2024 North American Council for Freight Efficiency. All rights reserved. The contents of this document are provided for informational purposes only and do not constitute an endorsement of any product, service, industry practice, service provider, manufacturer, or manufacturing process. Nothing contained herein is intended to constitute legal, tax, or accounting advice, and NACFE assumes no liability for use of the report contents. No portion of this report or accompanying materials may be copied, reproduced, or distributed in any manner without express attribution to the North American Council for Freight Efficiency.
 
 <!-- page: 11 -->
-Executive Summary (Part 2 - Sponsors).
+
+[Sponsors page listing Executive Sponsor, Title Sponsors, Event Sponsors, and Supporter Sponsors.]
 
 <!-- page: 12 -->
-Executive Summary (Part 3 - Fleets, OEMs & Drivers).
+
+# FLEETS, OEMS & DRIVERS
+
+**Frito-Lay** operating two Ford E-Transits driven by Arnel Sencion and Gary LaBush.
+
+> **Photograph — Frito-Lay**
+> Decorative photographs showing the Frito-Lay depot, drivers Arnel Sencion and Gary LaBush, and vehicle charging.
+
+**OK Produce** operating an Orange EV e-TRIEVER and a Freightliner eCascadia driven by Johnny Saenz and Robert Garcia.
+
+> **Photograph — OK Produce**
+> Decorative photographs showing the OK Produce depot, drivers Johnny Saenz and Robert Garcia, and Freightliner eCascadia truck.
+
+**Penske** operating a Ford E-Transit, a Freightliner eCascadia, a GM BrightDrop ZEVO 600, and an International eMV driven by John Leroux.
+
+> **Photograph — Penske**
+> Decorative photographs showing the Penske depot, driver John Leroux, and vehicle charging.
+
+**PepsiCo Beverges** operating three Tesla Semis driven by Rhianna Castro, Hernesto Sandoval, and Casey Thijon.
+
+> **Photograph — PepsiCo Beverages**
+> Decorative photographs showing the PepsiCo Beverages depot, drivers Rhianna Castro, Hernesto Sandoval, and Casey Thijon, and Tesla Semis.
 
 <!-- page: 13 -->
-Executive Summary (Part 4 - Fleets, OEMs & Drivers).
+
+# FLEETS, OEMS & DRIVERS
+
+**Performance Team Logistics** operating two Volvo VNRs driven by Francisco Cervantes and Jesus Tejada.
+
+> **Photograph — Performance Team Logistics**
+> Decorative photographs showing the Performance Team Logistics depot, drivers Francisco Cervantes and Jesus Tejada, and Volvo VNR truck charging.
+
+**Purolator** operating a Ford E-Transit and a Motiv EPIC driven by Alfred Hou and Lisa Ashton.
+
+> **Photograph — Purolator**
+> Decorative photographs showing the Purolator depot, drivers Alfred Hou and Lisa Ashton, and Ford E-Transit charging.
+
+**Schneider** operating two Freightliner eCascadias driven by Marty Boots.
+
+> **Photograph — Schneider**
+> Decorative photographs showing the Schneider depot, driver Marty Boots, and Freightliner eCascadia charging.
+
+**UPS** operating a Freightliner eCascadia and a Freightliner Custom Chassis Corporation MT50e driven by Sal Larios and Eddie Barrios.
+
+> **Photograph — UPS**
+> Decorative photographs showing the UPS depot, drivers Sal Larios and Eddie Barrios, and Freightliner eCascadia truck.
 
 <!-- page: 14 -->
-Executive Summary (Part 5 - Fleets, OEMs & Drivers).
+
+# FLEETS, OEMS & DRIVERS
+
+**US Foods** operating two Freightliner eCascadias driven by Richard Rodriguez.
+
+> **Photograph — US Foods**
+> Decorative photographs showing the US Foods depot, driver Richard Rodriguez, and Freightliner eCascadia charging.
+
+**WattEV** operating a BYD 8TT and a Nikola Tre BEV driven by Ivan Nava and Sergio Nava.
+
+> **Photograph — WattEV**
+> Decorative photographs showing the WattEV depot, drivers Ivan Nava and Sergio Nava, and vehicle charging.
+
+Some of the vehicle-manufacturer pairings that participated in Run on Less – Electric DEPOT are part of California Climate Investments, a statewide initiative that puts billions of cap-and-trade dollars to work reducing greenhouse gas emissions, strengthening the economy, and improving public health and the environment—particularly in disadvantaged communities.
 
 <!-- page: 15 -->
 Executive Summary (Part 6 - Selecting the Fleet Depots).
@@ -61,7 +148,38 @@ Executive Summary (Part 7 - What Was Measured).
 > Notes: None
 
 <!-- page: 17 -->
-Executive Summary (Part 8 - Methodology & Findings).
+
+to heating and other inefficiencies. In addition, there has been great progress with charging infrastructure, such as the versatility in the use of portable chargers and the variety of configurations of permanent chargers that can suit many different vehicles in a fleet. 
+
+NACFE also estimated the total depot BEV energy. For depots that are scaling to 15 or more trucks, estimating daily energy demand can be much more complicated. The combination of duty cycles and applications add complexity well beyond just the increase in the number of electric trucks. In order to get a complete picture of the energy demand at a depot, the ideal scenario is to collect data from every vehicle and charger at that location. For a number of reasons, this was not possible during RoL-E DEPOT. NACFE used several ways to calculate and validate total depot energy.
+
+### The Drivers
+
+The drivers’ insights and firsthand experiences have been crucial to documenting the effectiveness of new and evolving technologies. These drivers have volunteered to participate in the more complicated process of being interviewed, photographed, filmed, and having every minute of their working shift tracked for the three weeks of the Run. The drivers who volunteered to participate in RoL-E DEPOT are a diverse group with a variety of experience levels, ethnicities, ages, and genders.
+
+### Findings
+
+For three weeks in September 2023, NACFE showed what electrification looks like at depots operating 15 or more BEVs spanning four different market segments. RoL-E DEPOT proved that truck depots can operate battery electric vehicles in large numbers in a variety of use cases.
+
+Initial findings were validated by the data collected throughout the entire 18 days of the Run. NACFE expects this will give fleets confidence in moving toward wider deployment of battery electric vehicles.
+
+> **Figure 1 — OK Produce Depot**
+> Type: photograph
+> Notes: Photograph showing battery electric trucks parked and charging at an OK Produce facility.
+
+### METHODOLOGY
+
+This conclusions in this were generated through visits to 10 fleet depots between June 5, 2023 and July 17, 2023 along with the data collection and calculations from Run on Less – Electric DEPOT. Twenty-two vehicles at 10 fleet depots were tracked via Geotab devices during the three weeks of the Run.
+
+The vehicle operations were continuously digitally tracked, and their metrics updated daily via a public website with the ability to view results by day or over a span of days. Metrics such as daily range, speed profiles, state of charge, charging events, amount of regenerative braking energy recovery, weather and number of deliveries were shown in near real time. Information on weather conditions was also obtained.
+
+One key finding was that the fleets in RoL-E DEPOT were a good representation of the current state of the trucking industry. A total of 850 trucks were operated out of the 10 depots of which 291 were BEVs. The depots had a total of 139 chargers and 1044 MWh of power were used as the trucks traveled 446,831 miles over the three weeks of the Run.
+
+Another key finding was that small depots are ready for electrification now. NACFE defines a small energy depot as ones that require less than 10 MWh of power per day because of the small number of trucks and/or low number of miles those trucks travel in a day. There is less cost in energizing these depots.
+
+> “We do see customer adoption across the US in different segments of the industry, but there are clearly demands for electric trucks outside of California as well.”
+> 
+> – **Christopher Matheis, Fleet Account Manager, Peach State Freightliner**
 
 <!-- page: 18 -->
 Executive Summary (Part 9 - Next Steps).

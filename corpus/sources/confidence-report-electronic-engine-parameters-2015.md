@@ -11,7 +11,39 @@ Table of Contents (Part 1).
 Table of Contents (Part 2).
 
 <!-- page: 5 -->
-Executive Summary page 1.
+
+# TRUCKING EFFICIENCY CONFIDENCE REPORT: Electronic Engine Parameters
+## Executive Summary
+
+The tractor-trailer industry’s fuel costs have been swiftly and steadily rising over the past decade. In 2013 diesel fuel costs reached $0.65 per mile, costing the industry more annually than the combined costs of drivers’ wages and benefits. Despite recent fuel cost decreases, all indications are that fuel price volatility will continue, forcing the industry to find solutions that reduce its fuel dependency to stay profitable.
+
+Fortunately, myriad technologies that show strong potential for achieving cost-effective fuel efficiency gains for Class 8 trucks are readily available on the market today. Unfortunately, multiple barriers have stymied industry adoption of such technologies, including both a lack of data about the true performance gains offered by these technologies and a lack of confidence in the data that does publicly exist today. To overcome those barriers and facilitate the industry’s trust in and adoption of the most promising fuel-efficiency technologies, the North American Council for Freight Efficiency (NACFE) partnered with Carbon War Room (CWR) to form Trucking Efficiency.
+
+### Engine Parameter Utilization
+
+Electronic engine parameters, often simply called engine parameters or programmable parameters, are software settings available for the diesel engines of trucks; end users can customize parameters to improve efficiency and performance. This Confidence Report focuses on the programmable parameters specifically designed to reduce fuel consumption.
+
+Programmable engine parameters first entered the commercial trucking world with the advent of electronically controlled diesel engines in the mid-1980s. From fewer than two dozen parameters in those early days, the options available to fleets have ballooned into the hundreds. Rather than catalogue all of the parameters available today from all of the different engine manufacturers, this report assesses the way fleets are using parameters today, in order to identify room for improvement and additional fuel savings, highlight and share best practices, and dispel any misconceptions that might be uncovered.
+
+> This report assesses the way fleets are using parameters today, in order to identify room for improvement and additional fuel savings, highlight and share best practices, and dispel any misconceptions that might be uncovered.
+
+### METHODOLOGY
+
+This report’s conclusions were generated through desk research, conversations at a variety of trucking industry events around the country, and a series of structured interviews with engine manufacturers, vehicle OEMs, fleets, and truck dealer sales personnel.
+
+Trucking Efficiency conducted confidential, over-the-phone interviews with nine NACFE-affiliated large fleets, all of whom had significant experience with the optimization of programmable engine parameters.
+
+Insights from medium and smaller fleets were garnered via an online collaboration with the Michelin Fleet Forum—45 fleets participated and 41 had first-hand knowledge of parameter settings and processes.
+
+#### Trucking Efficiency Confidence Reports to date:
+
+1. Tire Pressure Technologies (August 2013)
+2. 6x2 Axle Systems (January 2014)
+3. Idle Reduction Technologies (June 2014)
+4. Electronically Controlled Transmissions (December 2014)
+5. Electronic Engine Parameters (February 2015)
+
+Visit www.truckingefficiency.org to download these and other reports
 
 <!-- page: 6 -->
 Executive Summary page 2.
@@ -33,7 +65,29 @@ A sample of programmable parameters related to idle reduction
 | Idle Shutdown Manual Override Inhibit Zone — Feature Option | Enable/Disable | Disable |
 
 <!-- page: 7 -->
-Executive Summary page 3.
+
+# ENGINE PARAMETERS EXECUTIVE SUMMARY
+
+### Barriers to Optimization
+
+While the fuel-economy benefits are great, optimizing parameters is unnecessarily complex. In particular, eight discrete issues arise at three specific points during the optimization process.
+
+#### Understanding Parameters:
+
+1. **The large number of parameters:** The sheer plethora of parameters available today requires extra effort to fully understand (and new ones are still being regularly created to take advantage of emerging technologies such as global positioning systems).
+2. **Interrelations between multiple parameters and/or between parameters and other systems on the truck:** In order to optimize their parameters, fleets must understand how changing one parameter may necessitate a change in others, and will moreover need to tailor all of those parameters to the overall specifications of an individual truck, including its duty cycles, drivetrains, rear axle ratios, and additional installed technologies.
+
+#### Selecting and Ordering Parameters:
+
+3. **Variation in OEM terminology and precise functionality:** Each engine OEM has its own terminology and brand names for its parameters, and even some slight differences in how they function. Even within a single OEM there will be differences from one engine model to the next. Furthermore, the majority of fleets have multiple years and models of engines in active operation, sometimes from multiple OEMs.
+4. **Variation in ordering tools required to set parameters on new trucks:** The tools and methods that dealers must use to communicate a fleet’s desired parameter settings to the OEM vary greatly between one OEM and the next.
+5. **Incorrect initial parameters settings:** Even once a fleet has chosen its parameters and a dealer salesperson has placed the order, there are often persistent issues with the parameters for a new truck being set incorrectly or incompletely by any one of a few different actors.
+
+#### Maintaining Parameters:
+
+6. **Variation in service tools and lack of telematics:** Changes in duty cycles or even insights from new truck performance data may indicate that a certain parameter should be altered on a group of trucks. But right now changing parameters requires someone physically connecting with the truck. This can be a time-consuming task for a large fleet. Telematics technology would allow for parameters to be updated remotely.
+7. **Negative reactions from drivers:** Fleets must communicate the benefits of parameters to their drivers, as often a driver’s initial reaction to anything that places restrictions on vehicle operation is quite negative. Drivers or maintenance technicians have sometimes subverted or tampered with parameters, although this has diminished through advances in things like password protection for engine parameters.
+8. **Parameter records maintenance:** Technology for keeping records of parameter settings is likewise scattershot at present. If programmable parameters are to truly be optimized for fuel efficiency, it is critically important that fleets keep records of how parameters were initially set on a given truck model and any changes that were later made to them, so that parameters’ effects on fuel consumption can be understood. Record keeping is equally critical in the unlikely, but not impossible, case that maintenance or systems failure cause the settings to be erased.
 
 <!-- page: 8 -->
 Executive Summary page 4.
@@ -46,7 +100,8 @@ Executive Summary page 4.
 > Notes: Programmable Parameters highlighted in green in the top right quadrant (High Confidence / 1 Year Payback).
 
 <!-- page: 9 -->
-Executive Summary page 5.
+
+[About Us page describing Trucking Efficiency, Confidence Reports, Carbon War Room, and NACFE.]
 
 <!-- page: 10 -->
 # 1 Introduction
@@ -77,13 +132,70 @@ Executive Summary page 5.
 ## 1.1 Trucking Efficiency’s Confidence Reports
 
 <!-- page: 13 -->
-## 1.2 Methodology
+
+additional investment, particularly by fleets that may be lagging behind the overall industry when it comes to certain widely-adopted technologies. However, in the course of conducting the studies, it became clear that some technologies are still only being adopted by the most progressive or innovative of fleets in spite of their showing strong potential for achieving cost-effective gains in fuel efficiency. In order to facilitate the wider industry’s trust in and adoption of such technologies, NACFE and CWR formed Trucking Efficiency and began this series of reports, called “Confidence Reports,” which will take an in-depth look at those most-promising but least-adopted technologies one-by-one.
+
+Confidence Reports provide a concise introduction to a promising category of fuel efficiency technologies, covering key details of their applications, benefits, and variables. The reports are produced via a data mining process that both combs public information and collects otherwise-private information (which is shared with Trucking Efficiency for the purpose of the reports), in order to centralize an unparalleled range of testing data and case studies on a given technology set.
+
+The *optimization of electronic engine parameters for fuel economy* is one such technology set. Compared to other technologies covered in the Confidence Report series, this report does not simply look at adoption, as all trucks come with engine parameters installed. However, not all fleets are choosing to truly optimize that software for fuel efficiency, and therefore the goal of this Confidence Report differs slightly from the rest in the series, as it was recognized from the study’s inception that it would not be feasible to catalogue all of the parameters available today from all of the different engine manufacturers, nor to assign reliable estimates of potential performance gains to each of them. Rather, this report seeks to assess the way fleets are *using* parameters today, in order to identify room for improvement and additional fuel savings, highlight and share best practices, and dispel any misconceptions which might be uncovered.
+
+The core objective of this Confidence Report is to provide the leadership of fleets with a comprehensive overview of selecting, setting, and ensuring the optimization of electronic engine parameters for improved fuel efficiency. Visit www.truckingefficiency.org to view this and other completed reports on tire pressure systems, 6x2 axles, idle reduction and electronically controlled transmissions.
+
+### 1.2 Methodology
+
+Trucking Efficiency’s Confidence Reports are researched by an unbiased team of trucking industry experts. For this electronic engine parameters report the core study team included: Dave Schaller, Consultant, Schaller LLC; Robert Weimer, Consultant; and Mike Roeth, NACFE Executive Director and CWR Trucking Efficiency Lead.
+
+In September 2014, this study team began assessing the current state of the optimization of electronic engine parameters for improving the fuel efficiency of Class 8 tractor trailers. The team used a “360°” technique to gather existing data on the programing of parameters, in order to uncover any points of industry-wide agreement or areas of confusion. The study team started this research by meeting with heavy duty engine suppliers, dealer sales personnel, and fleets over the course of the autumn months.
+
+Following these general discussions the study team conducted targeted deep-dive interviews with four of the industry’s engine manufacturers, and for the first time ever, four truck and engine dealerships,
 
 <!-- page: 14 -->
-### 1.2.1 Preliminary study questions used in study team interviews
+
+relating to test data, feature nomenclature and availability, compatibility issues, and the process by which engines are programmed, whether for new trucks or in the field on existing trucks.
+
+Nine large fleets were also confidentially interviewed by the study team. All nine had significant processes in place to optimize their engine parameters, usually for dozens of specific duty cycles (via templates), as well as relatively robust processes to ensure their new trucks are programmed correctly and that the parameters remain as desired over time. Finally, the study team collaborated with the Michelin Fleet Forum to survey medium and smaller fleets about their perceptions of and experiences with programming engines specifically for reducing fuel consumption; 45 fleets participated in that survey, of which 41 had first-hand knowledge of parameter settings and processes.
+
+The study team presented its initial findings, drawn from these interviews and surveys, to a group of fleets, manufacturers and others – participants in a Trucking Efficiency Workshop held in mid-November, 2014, in Allentown, PA. These workshops are quarterly, regional meetings where small groups discuss and even debate the findings of Trucking Efficiency’s reports. A schedule of upcoming workshops can be found at www.truckingefficiency.org.
+
+#### 1.2.1 Preliminary study questions used in study team interviews
+
+Sample Questions for Fleets:
+
+• Which of the fuel economy related programmable parameter groups do you use on your vehicles?
+• Are the programmable parameters in your fleet’s trucks all set identically?
+• How difficult is it to change parameter settings across your fleet when you decide to change some of the settings (such as maximum vehicle speed or idle temperature settings)?
+• Do you monitor trucks to insure the parameters are set the way you intend them to be set?
+• What is your fleet’s biggest challenge with programmable parameters?
+• Has your fleet had the engine manufacturer visit to help optimize the values of your programmable engine parameters?
+• Does your fleet have procedures to ensure you have a “master file” of engine settings that is the latest version, and that this master file set is on all new truck orders?
+
+Sample Questions for OEMs and Suppliers:
+
+• Is any standardization sought with other OEMs in the names and terms for parameters?
+• What is the most effective way to train fleet personnel on programmable parameters?
+• Which parameters provided the greatest improvements in fuel economy? Where could fleets do a better job of obtaining fuel savings with parameters?
+• When working with fleets on improving their parameters, what types of improvements in fuel economy are typical, and what is the most extreme improvement available?
+• How many generations of engine controllers & parameters do you currently have in the field? In the next 5 years, what percentage increase in the number of programmable parameters is foreseen? (Perhaps due to other technologies such as automated transmissions, GPS smart terrain, safety systems, CSA, etc.)
 
 <!-- page: 15 -->
+
+Sample Questions for Dealer Sales Personnel:
+
+• How well-understood are each of the fuel economy related programmable parameter groups for your customers?
+• What significant issues have your customers encountered with programmable parameters?
+• Do most fleets appear to have tight controls on the master list of programmable parameters?
+• How often do your customers change some aspect of how the programmable parameter settings?
+• Have you and/or your factory representative worked with any of your fleets to help optimize the values of your programmable engine parameters? (What was the fuel economy improvement that resulted?)
+• Can you or any of your sales teammates change a vehicle’s parameters with your laptop?
+• How often does your OEM train you on parameters, and how do they provide that training?
+
 # 2 Overview of Electronic Engine Parameters
+
+Electronic engine parameters, often simply called engine parameters or programmable parameters, are customizable software settings available for the diesel engines of trucks, with which end users can tailor the operation of those engines for improved efficiency and performance. Some engine parameters are specifically designed to lower fuel consumption, and this subset of parameters are the focus of this Confidence Report.
+
+Programmable engine parameters first entered the commercial trucking world with the advent of electronically controlled diesel engines in the mid-1980s. Programmable parameters provide yet one more way for the trucking industry to highly customize an already complex product – the engine.
+
+Although they were first introduced with only two dozen or so specific features, there are now over 100 different parameters on any engine being operated in the North American Class 8 truck market. All of these settings are invisible to users, as they exist simply as software housed inside the engine’s ECM (Electronic Control Module). In many cases even the ECM is hidden behind the frame rail and under the hood of a truck. ECMs are highlighted on the cutaway display engines in the photos below.
 
 <!-- page: 16 -->
 > **Figure 4 — Location of Engine Control Modules**
@@ -101,7 +213,27 @@ Executive Summary page 5.
 > Notes: None
 
 <!-- page: 17 -->
+
+software programmable features on their televisions or cell phones. We are likely to seek out a particular setting only when we find a need for it, and otherwise to leave all of the other features in whatever default mode the manufacturer selected. In this, as the Confidence Report research confirmed, the trucking industry is analogous to the individual consumer – setting a few parameters and leaving the rest with the defaults. In other ways, the situation of a trucking fleet is much more complicated. Most of us only carry one personal cell phone, and we often stick with the same brand when we upgrade specifically because we are familiar with its functions. Fleets, on the other hand, purchase trucks and engines in a variety of makes and models from a variety of OEMs over time.
+
 ## 2.1 Categories of Fuel Economy Parameters
+
+Out of the hundreds of programmable parameters available today this Confidence Report focuses only on those most directly capable of enhancing fuel economy for highway tractors which are advertised and orderable in most Class 8 engines.
+
+Given the large quantity of parameters, and the diversity of features and terms used to describe them, this report is not structured to replace the OEM-generated materials a fleet will have to consult to understand how to optimize each OEM’s particular set of parameters when placing a new truck order. Rather, this report discusses the broad pathways by which engine parameters can be used to improve fuel economy. Readers should note that additional parameters for some of the engines are only alterable at a dealership level, and that there may even be parameters which are entirely proprietary and confidential, and can only be altered by highly trained OEM personnel.
+
+The Confidence Report breaks down the parameters which can impact fuel economy into six categories, according to the aspect of fuel use that the parameters address or the mechanism by which they address it, though there is some overlap between them. Those categories of parameters are:
+
+1. Vehicle Speeds
+2. Vehicle Configuration Information
+3. Engine Speed and Torque Limits
+4. Idle Reduction
+5. Driver Rewards
+6. Miscellaneous MPG-Related Features
+
+See Figure 6 for more general details on these. For an expanded listing of the engine parameters available from engine manufacturers for each of these categories, see the Appendix and Tools portion of this report package.
+
+February 14, 2015 17
 
 <!-- page: 18 -->
 | PARAMETER GROUP | SAMPLE PARAMETERS IN THIS GROUP |
@@ -121,10 +253,55 @@ Executive Summary page 5.
 > Notes: None
 
 <!-- page: 19 -->
+
 ### 2.1.1 Vehicle Speed
 
+Using programmable parameters to optimize vehicle speeds for maximum fuel efficiency is much more complicated than simply saying “the truck will not be allowed to go faster than XX mph.” As such, there are a variety of parameters which fall into the category of controlling vehicle speeds in different ways under different circumstances. Not every manufacture’s engine will have all of these, but all engines will have more than one.
+
+The most generic and widely available parameters that fall within the category of controlling vehicle speed in various situations or under certain conditions are:
+
+* Accelerator Maximum Vehicle Speed
+* Accelerator Lower Droop
+* Maximum Cruise Control
+* Gear Down Protection
+* Global Maximum Vehicle Speed
+* Driver Reward Best Speed
+* Road Speed Governor Drop
+* Reserve Speed Increase Delta
+
+The most commonly used out of the programmable parameters is one that sets a limit on what speed can be obtained by fully depressing the accelerator pedal on level ground. . While this feature may seem like it should be straightforward in function (limiting road speed) and value (decreasing overall drag of the vehicle and forcing operation in the engine’s sweet spot for fuel economy), fleets specifying engines today encounter a range of names and even slight variations in functionality from OEMs for this parameter, including:
+
+* Accelerator Maximum Vehicle Speed (Cummins)
+* Max Road Speed (Detroit)
+* Customer Vehicle Limiting Speed (Mack)
+* Max Accelerator Vehicle Speed (Navistar)
+* Maximum Accelerator Pedal Vehicle Speed (PACCAR)
+
+The key words for understanding this parameter are “accelerator” and “level,” because a vehicle could go faster in certain situations depending on how other related parameters have been set. Establishing this is absolutely critical to fuel efficiency, so that the powertrain can then be set up to operate in the sweet spot of the engine’s fuel map (the amount of fuel required under different speed, torque and other inputs). Thus the rest of the parameters in this category will need be set based on whatever decision is made by the fleet regarding its maximum vehicle speed parameter. Mainly, every fleet must establish whether any of the parameters will allow operation above the flat ground accelerator maximum, as all of the other parameters in the above list can be set to allow operation above the Accelerator Maximum Vehicle Speed under one or another condition.
+
+For example, if the Accelerator Maximum Speed were set to 62 MPH, but the Accelerator Lower Droop parameter were set to 3 MPH, then the vehicle could actually reach 65 MPH on a downhill run, in order to build momentum for the next hill. A fleet who decided to set these two parameters set thusly would
+
+February 14, 2015 19
+
 <!-- page: 20 -->
-*(Continuation of section 2.1.1)*
+
+then need to ensure that the drivetrain gearing of their trucks was specified to be able operate efficiently not at the theoretical “max speed” of 62 MPH, but at the higher speed of 65 MPH.
+
+All decisions about engine parameters will have a close interrelationship with decisions about other physical specifications of the vehicle. For example, if a fleet aims to encourage drivers to use cruise control to improve fuel efficiency, they could set the Maximum Cruise Control parameter to operate at a higher speed than the maximum accelerator pedal parameter would allow on flat ground (such as a cruise speed maximum of 63 MPH versus an accelerator pedal maximum of 62 MPH). But other fleets may choose to handle this parameter differently, setting their maximum cruise control speed slightly lower than their maximum vehicle speed, to allow the driver to depress the pedal and accelerate for passing.
+
+Some engines also have a “Pass Smart” feature that allows the driver to pump the accelerator pedal twice to attain an additional programmed amount of vehicle speed for passing situations. This opens up another group of parameters not only on the amount of speed, but also possibly the time duration and frequency with which a driver can utilize this benefit.
+
+Once the top vehicle speed has been determined, a fleet must ensure that the vehicle is in top gear when it is traveling at its maximum speed. The Gear Down Protection parameter ensures that drivers cannot cruise in a lower gear setting while traveling at top vehicle speed, which would jeopardize overall fuel economy. The name “gear down protection” is occasionally misunderstood, and in reality has absolutely nothing to do with preventing down shifting.
+
+Another parameter related to vehicle speeds which is sometimes misunderstood due to its name is that of Global Maximum Vehicle Speed. This is not a parameter to set the vehicle speed in other countries. It is an overall limit to what the vehicle can accomplish in terms of vehicle speeds, hence it is global in nature over all of the other parameters.
+
+Finally, vehicle speed parameters can interact with the settings of parameters from other categories, such as idle reduction, to reward a fleet’s best drivers with higher speeds. For example, a driver who attains their fleet’s set targets of 7.0 MPG and 10% idle time, as recorded by the electronics in their engines, could activate a “Driver Reward Best Speed” parameter that raises their maximum speed by 2 MPH, or whatever value the fleet selects – in the case of the Cummins ISX engine, the parameter can be set all the way to 20 MPH above the Accelerator Maximum Vehicle Speed.
+
+In terms of the physical specifications of the truck, aspects of the transmission, rear axle ratios and tires should all be selected with a consideration of whatever has been set as the vehicle’s top operating speeds in mind, in a variety of possible conditions, in order to create a vehicle that operates at the most fuel efficient engine RPM while still maintaining proper gradeability and startability.
+
+Figure 7, below, illustrates how all of the parameters governing vehicle speed might be set at different levels. This illustration is not meant to show any recommendation for settings for an actual truck, but merely the range of speeds that the parameters might allow for.
+
+February 14, 2015 20
 
 <!-- page: 21 -->
 > **Figure 7 — Vehicle Speed**
@@ -198,9 +375,26 @@ Executive Summary page 5.
 ### 2.1.5 Driver Reward Parameters
 
 <!-- page: 27 -->
+
+Each of these levels can be set with different stringencies for fuel economy (i.e. 7.8 MPG might equal “best” and 7.0 MPG might equal “good”) and for idling times, and each of the levels can offer a different degree of reward in terms of the extra MPH a driver is allowed to go above the vehicles’ speed limiting parameters. These systems are even capable of being programmed to penalize drivers who are not attaining the “Expected” levels.
+
+There are many additional nuances and settings within the category of Driver Reward Parameters which can be programmed into an engine so that the truck will behave differently in different scenarios.
+
 ### 2.1.6 Miscellaneous MPG Parameters
 
+There are a variety of other parameters that have at least some influence on driver behavior and fuel economy. For instance, one OEM offers a programmable option that will illuminate a light in the instrument cluster when the driver should make an upshift to better match RPM with road speed for fuel economy.
+
+More commonly, depending on the engine model, one or more parameters focused on the operation of the engine brake may be available. Usually if an engine brake is set to the “on” position the engine brake will activate and begin to decelerate the vehicle once the accelerator pedal is released. A programmable parameter with a name such as “Service Brake Enable Engine Brakes” would change this, making it so that the engine brake will not activate until the service (air) brakes have also been applied by the driver through the brake pedal. This is thought to boost fuel economy by promoting coasting until the engine brake is actually desired and the vehicle must be slowed. Although this feature is set up slightly differently from one OEM to the next, any iteration of such a parameter would offer similar benefits.
+
+Engines may also include parameters that govern the operation of the engine brake while in cruise control. Some engines can be programmed to enable the engine brake while in cruise control to limit how far in excess of the vehicle’s maximum top speed can be obtained before the engine brake is activated to slow the vehicle. This feature provides the benefit of tighter control of overall vehicle speed going downhill, but does take away some of the fuel saving benefits a Class 8 tractor-trailer can enjoy thanks to gravity.
+
 ## 2.2 Programming Methods and Tools
+
+After completing all of the work to select the appropriate settings for the various engine parameters, each new truck must be actually programmed with those settings. Programming can occur at the end of the truck assembly plant, at a truck dealership, or at another modification center where the OEM or the end user has authorized the performance of this service. Crucially, electronic engine parameters can be changed at any point during the service life of the truck.
+
+---
+February 14, 2015
+27
 
 <!-- page: 28 -->
 > **Figure 13 — Participants in Engine Parameter Optimization**
@@ -211,18 +405,54 @@ Executive Summary page 5.
 > Notes: Continuous loop engine parameter optimization.
 
 <!-- page: 29 -->
+
+Today, engine parameters should ideally be managed as part of a continuous dialog, including training and systems support, from the OEMs to their dealerships. This interaction should then extend to the fleets, with the dealership taking the lead, supported by the relevant OEM. Internally, a fleet must have consensus around how the programmable parameters will govern the fleet’s vehicles. All service personnel and drivers must then be trained so that they too understand what the electronic engine systems are doing and how they benefit everyone. Other participants in this system may include “modification centers” that take vehicles from the OEM production line and prep them for fleet delivery with decals, fire extinguishers, and in some cases engine parameter programming.
+
+Along with all of these key actors, fleets require information tools to optimally select and manage their engines’ programmable parameters. The following are three such tools, the last two of which were developed by the study team for this report.
+
 ### 2.2.1 OEM Software Tools
+
+The vehicle OEMs offer fleets (and dealerships) very distinct software tools with which to order vehicles and select engine parameters. Some of those systems require the dealer sales person to convert the parameter name and desired setting through a look-up table into a sales code. Other systems require that a blank be filled in with an appropriate number for each parameter.
+
+Just as every OEM offers its own ordering tool for specifying parameters on a new truck from a dealer, they all also offer their own variation of service tool which fleet’s must use to maintain and manage parameters over the life of the truck.
+
+Since every North American truck OEM offers Cummins engines in at least some of their model portfolio, the Cummins PowerSpec tool may be one of the more commonly referenced tools for engine parameters. Downloading this software should be highly useful for anyone looking to learn more details about programmable parameters; see the section entitled “Feature Descriptions” from the main menu, where a wide variety of information on all parameters, functionality and setting options is offered.
+
+The names of the ordering and service tools names for each OEM are listed in Appendix B along with a contact point for any fleet that needs assistance in getting their parameters optimized to find support in doing so. They are also available as separate downloadable files on the website www.truckingefficiency.org.
 
 ### 2.2.2 Manufacturer Parameter Name Comparison Tool
 
+Given the variation in parameter naming conventions between the engine manufacturers, this report contains a tool in Appendix C that compares the specific brand names of the various fuel economy parameters available from engine manufacturers. Software definitions are the true descriptions for these parameters, and the study team used the publicly-available documentation from OEMs, dealerships, and fleets to create this comparison. A detailed industry-wide effort at creating an exhaustive, regularly updated version of this tool would be extremely valuable towards the overall goal of improving the degree to which fleets are able to truly optimize their engine parameters for their own operations. This tool is also available as separate downloadable files on the website
+
+---
+February 14, 2015
+29
+
 <!-- page: 30 -->
+
+www.truckingefficiency.org. Disclaimer: this tool may not be 100% accurate, as the parameters of each OEM change over time.
+
 ## 2.3 Legislation and Programmable Parameters
+
+Legislation has started to impact programmable parameters in at least two of their key categories of functionality: idle shutdown timers and maximum road speed limiters. Some examples for certain geographies are given below, but such legislation exists in many places across North America.
 
 ### 2.3.1 Idle Reduction
 
+California has a five minute maximum idling law for vehicles with a GVWR over 14,000 pounds. Exemptions exist for certified clean idle engines, trucks with power take-off operation, engine temperatures below 60 degrees Fahrenheit, and exhaust catalyst regeneration. Effective in 2008 the exemption for sleepers was eliminated. Also beginning in 2008 a new rule came into effect which mandates that unless a “Clean Idle” engine is purchased, a five minute maximum idle shutdown is to be “hard programmed” for all conditions and temperatures. A parameter that is hard programmed cannot be reset for the life of the truck and is explicitly tamper resistant. Details of these requirements are documented in title 13, California code of regulations (CCR), section 1956.8(a)(6)(A) through (D).
+
 ### 2.3.2 Vehicle Speed
 
+At the beginning of 2009 Ontario, Canada began enforcing legislation stating that all commercial vehicles must have a vehicle speed parameter set no higher than 105 KPH (65 MPH). Law enforcement officials can now connect a tool to any truck’s data link connector and confirm compliance. This legislation was enacted to reduce the fuel consumption of heavy trucks by roughly 100 million liters of diesel fuel per year, which would also avoid approximately 280,000 tonnes of greenhouse gas emissions. Effective with Canada’s 2014 greenhouse gas regulations, it is possible to earn credits by purchasing a truck with the speed limit hard programmed to below 65 MPH for the life of the vehicle.
+
 ## 2.4 Perspectives on Future Programmable Parameters
+
+The number of parameters has grown significantly since they were first introduced in the mid-1980s. Every engine OEM that spoke to the study team for this report expects that the number will continue to increase as we move into the future, and moreover that ongoing developments in other aspects of truck design and operation will impact the way fleets should optimize their engine parameters.
+
+Looking further to the future, as more new systems come onboard that interact with the engine, and vehicles gain features such as platooning, GPS (Global Positioning System)-based terrain controls, and lane departure systems, it is reasonable to expect innovative engine engineers to create new programmable parameters capable of improving fuel economy even further. For example, with respect to smart terrain controls, the introduction of such technologies will require the creation of parameters
+
+---
+February 14, 2015
+30
 
 <!-- page: 31 -->
 > **Figure 14 — GPS Technologies for Vehicle Speed**
@@ -233,7 +463,24 @@ Executive Summary page 5.
 > Notes: Intelligent Controls leverage vehicle improvements to achieve further fuel efficiency gains. Auxiliary Integration maximizes use of free energy. Powertrain Management minimizes fuel use.
 
 <!-- page: 32 -->
+
+test groups of vehicles with different parameters to determine maximally optimal settings for fuel economy see how much they can improve fuel economy. It is likely that one day soon fleets will change their settings based on their confidence in a given driver, or the route geography, or loads, or weather conditions. None of these options are reasonable today given the need to physically touch the vehicle to make the changes, but that limitation should be lifted in the very near future thanks to telematics.
+
 # 3 Fuel Economy Benefits
+
+In theory, programmable engine parameters should be far and away the most attractive pathway for a fleet to improve its fuel economy today. As opposed to nearly every other efficiency technology, electronic parameters weigh nothing, being simply software, and they cost nothing to adopt, as they are included in every engine made today. Plus, if set thoughtfully and correctly when the truck is purchased, they will require zero regular maintenance. No other technology that Trucking Efficiency has studied offers such significant cost savings with zero upfront cost and minimal management costs.
+
+Given their long track-record in the industry, it is clear and well-proven that this technology can have a significant impact on fuel economy, among other areas of vehicle performance, particularly so when the parameters are not just set but are actually optimized. No testing was done in conjunction with this Confidence Report, although fleets and engine OEMs both provided insights into the fuel economy benefits offered by optimizing programmable parameters.
+
+Specifically, engine manufacturers reported that when they sent one of their experts to a fleet to optimize the settings of parameters, they nearly always found fuel economy opportunities. One OEM reported a typical improvement of about 0.5 MPG, but for drivers with poor driving habits the results could be over 1 MPG. Another OEM reported typical improvements of 1% in fuel economy with 12% cited as the most extreme improvement produced from programmable parameter changes alone. A third OEM reported they monitor how much each fleet improves after a visit by their corporate team to adjust parameters and it usually ranges from 0.5 to 1 MPG improvement with their all-time record being a 1.7 MPG enhancement. Of these numbers, they estimate that about 70% of the improvement comes from the parameter setting optimization and 30% from additional driver training.
+
+When NACFE fleets were asked about OEM support in optimizing their parameters, two fleets had enjoyed results of nearly 5% improvements in fuel economy. Others had accessed OEM support but seen little to no gains. One NACFE fleet noted an actual decrease in fuel economy after support from a consultant on engine parameters who was hired because the fleet was having difficulty getting an OEM to come in and support their efforts with parameters. In some extreme cases, gains to the MPGs of certain individual trucks of as great as 20% were reported to the study team.
+
+The Michelin Fleet Forum produced a variety of different feedback points. On the low end were responses of no improvement while the high end was a report of 12% - 14% improvement in fuel economy. The most common answer was a 3 - 5% improvement from programmable parameter optimization.
+
+---
+February 14, 2015
+32
 
 <!-- page: 33 -->
 > **Figure 15 — Fuel Economy via Parameter Setting**
@@ -248,28 +495,111 @@ Executive Summary page 5.
 # 4 Challenge of Complexity
 
 <!-- page: 34 -->
+
+1. The large number of parameters
+2. Interrelations between multiple parameters, and/or between parameters and other systems
+3. Variation in OEM terminology and precise functionality
+4. Variation in the tools dealers must use to set parameters on new trucks
+5. Incorrect initial parameters settings
+6. Lack of telematics for parameter maintenance
+7. Negative reactions from drivers
+8. Parameter records keeping
+
+Some of these issues are quite straightforward, while others merit substantial discussion, given below.
+
 ## 4.1 Understanding Parameters
+
+The first point in the optimization process is at the purely technical level, when a fleet is merely trying to understand parameters. Two challenges may arise at this point:
 
 ### 4.1.1 The large number of parameters
 
+The sheer plethora of parameters available today requires extra effort to fully understand (and new ones are still being regularly created to take advantage of emerging technologies such as automated manual transmissions and global positioning).
+
 ### 4.1.2 Interrelations between multiple parameters, and/or between parameters and other systems on the truck
 
+In order to optimize their parameters, fleets must understand how changing one parameter may necessitate a change in others, and will moreover need to tailor all of those parameters to the overall specifications of an individual truck, including its duty cycles, drivetrains, rear axle ratios, and additional installed technologies.
+
+The example given in chapter 2 from the vehicle speed category demonstrates this issue. A fleet may set its “Accelerator Maximum Speed” as one value, but the settings assigned to other parameters such as “Accelerator Lower Droop” could make a vehicle’s actual maximum speed even higher under certain conditions. All of those conditions would need to be considered in order to ensure that the drivetrain gearing of a truck was specified to be able operate efficiently at the true highest speeds. Or in another example from the idle reduction category, the installation of something like a battery HVAC system would influence how idle-related parameters should be set. Extrapolating this sort of interrelatedness and cascading impact over hundreds of parameters makes the complexity of optimizing parameters quite clear.
+
+---
+February 14, 2015
+34
+
 <!-- page: 35 -->
+
 ## 4.2 Selecting and Ordering Parameters
+
+The next step in the process comes once a fleet has determined the technical specifications and parameters desired for their new truck order, and must actually work with a dealer to select the right options from a particular OEM for delivery. The three challenges in the “new truck ordering” phase are:
 
 ### 4.2.1 Variation in OEM terminology and precise functionality
 
+Each engine OEM has its own terminology and brand names for their parameters, and even some slight differences in how they function. Even within a single OEM there will be differences from one engine model to the next. To make matters worse, the majority of fleets have multiple years and models of engines in active operation, sometimes from multiple OEMs.
+
+The cell phone analogy is again apt – by and large all smart phones have the same capabilities of texting, taking photos, surfing the web, and using aps, but there are different manufacturers (Samsung, Apple, Motorola), different operating systems (Android, Windows, Apple), and different models (iPhone 4, iPhone 5, Galaxy, Droid), all within unique interfaces and names for their proprietary functions that a user must understand.
+
 ### 4.2.2 Variation in ordering tools
 
+The tools and methods that dealers must use to communicate a fleet’s desired parameter settings for a new vehicle order to the OEM vary greatly between one OEM and the next. Some tools such as the Cummins PowerSpec software have extensive guides on parameter definitions, modes of operation, and default settings. Some of the other tools available today appear to be less detailed, but given that they are proprietary and require training to use this report will not attempt a comparison.
+
+It is notable that some vehicle ordering systems allow the dealership salesperson to directly enter a numerical value into an electronic template for each parameter desired, while others require the salesperson to use a table provided by the OEM to convert the desired value for a given parameter into a sales code which can then be entered into the vehicle ordering system.
+
+It also appears that some parameters have limited selection options in the dealer’s sales tool, when in reality they are not as restricted when they are accessed using the service department’s diagnostic and programming system. For example, the study team saw listed sales options for one engine’s idle temperature parameters that were limited to 5 degree increments, but the engine could in fact be adjustment by single degrees using the service department’s tools.
+
+Finally, even dealers who are well-versed in how to use the parameter selection tool may falter including parameter optimization in their sales-pitches. By their very nature parameters are an integral part of an engine controller, are so they are not always a focus area for new truck specifying and procurement. There is little chance that an opposing salesperson will challenge that they can set up parameters better than whatever a fleet may be currently implementing. Because programmable parameters are “free,”
+
+---
+February 14, 2015
+35
+
 <!-- page: 36 -->
+
+it is quite likely that little time is spent discussing how to optimize the “investment” made in them. And since they are integrated and have no weight, there is no reason to have a discussion on whether to take them off of a vehicle to see how the truck runs without them.
+
 ### 4.2.3 Incorrect initial parameters settings
+
+Even once a fleet has chosen their parameters and a dealer salesperson has placed the order, it was made apparent in the industry interviews conducted during this research that there are persistent issues with the parameters for a new truck being set incorrectly or incompletely by any one of a few different actors who may be responsible for doing so.
+
+Discussions with fleets and engine manufacturers have revealed that there are at least four reasons that programmable parameters may not be set to the values at which a fleet believes they should be set. The vast majority of issues fall into one of the first two categories, which are both unintentional.
+
+1. Vehicle OEM failed to properly or fully program the vehicle to desired values on or after the production line
+2. Service work on the vehicle that changed or eliminated the fleet’s settings from the ECM
+3. Tampering with the settings by either a driver or a mechanic
+
+While gathering input for this report, some fleet professionals mentioned receiving a vehicle that was not properly programmed at the vehicle OEM’s factory. To counteract this, some dealers check that the vehicle is programmed to the customer’s desires during their vehicle prep procedures. Many fleets also reported that they spot check new vehicles to see that they are programmed to their specifications. At least one vehicle OEM appears to require either the dealer or fleet to program every new vehicle with the fleet’s password since it is not an option that can be requested for vehicle assembly plant programming on normal orders.
 
 ## 4.3 Maintaining Parameters
 
+The third point of complexity in the process occurs even after a fleet has placed its new trucks into operation with the desired initial parameters set properly. Three challenges are preventing fleets today from accomplishing the ongoing parameter management required to achieve true optimization:
+
 ### 4.3.1 Lack of telematics and variation in service tools
 
+Changes in duty cycles or even insights from new truck performance data may indicate that a certain parameter should be altered on a group of trucks. But right now changing parameters requires someone physically connecting with the truck – which can be a time-consuming task for a large fleet. Telematics technology which allows for parameters to be updated remotely would be a true game changer.
+
+At present, the tools for programming an individual vehicle’s engine after it is in operation also vary depending on the brand of the engine. Some OEMs allow fleet maintenance staff to change parameters
+
+---
+February 14, 2015
+36
+
 <!-- page: 37 -->
+
+with in-house tools, but at least one brand of engine requires taking a download from the engine, sending it to the engine OEM with the desired parameter settings, and then uploading a new file from the OEM onto the engine.
+
+The current state of maintenance technology means that there are indirect costs to using and optimizing programmable parameters. For one, they cannot be validated or reprogrammed without electronic hardware (service tool or laptop) with which to access the electronics on the engine via a data link. Furthermore it takes a well-trained staff to know how to change the parameters at all, and even more extensive training for them to know how to set them for optimal fleet productivity. These service tools and training add costs to fleet budgets.
+
 ### 4.3.2 Negative reactions from drivers
+
+As a general rule, drivers do not like being restricted in the way they operate a commercial vehicle, and electronic engine parameters, particularly those which can improve fuel economy, will do just that. Although advances in things like password protection for engine parameters has limited this, instances of drivers or maintenance technicians subverting or tampering with parameters were reported in the interviews and surveys conducted for this Confidence Report. Even if they are not able to physically tamper with the parameters, drivers who feel negatively about parameters may otherwise not drive as efficiently, not treat their trucks with as much respect, or experience higher driver turn-over rates.
+
+Fleets must consciously include engine parameters in driver training and other communications with drivers to explain how engine parameters actually function, and to obtain buy-in from their drivers. For example, data often demonstrates that capping a vehicle’s maximum speed actually raises its overall average speed, or otherwise does not measurably impact drive time – but this is counterintuitive. Moreover, optimized fuel economy and profitable operations allow for better driver pay and performances. Some fleets provide monetary bonuses for safe driving, fuel efficient driving, reduced idle time or all three. Driver reward programmable parameters an additional pathway for incentivizing good driving.
+
+The challenge of optimizing fuel economy via parameters is not always an issue of older experienced drivers that can drive with maximum efficiency versus younger inexperience drivers that are not as well disciplined. The combination of lower engine operating RPMs on new engines, better cab/sleeper interior noise reduction, quieter engine operation, and driver hearing loss can mean that an experienced driver (who shifts based on their hearing) is actually operating in higher engine RPMs than would be ideal for maximal fuel economy. As one OEM employee stated: “engines used to scream at the drivers, but now they whisper.”
+
+Overall, parameters provide boundaries of operation to assist drivers in becoming fuel efficient and profitable employees for their company. With proper settings and training, the parameters play a significant role in establishing a fence to keep operations within a desired area of performance. Like any other actual fence, the parameters need to be monitored to ensure that no one has broken the fence, whether intentionally or unintentionally.
+
+---
+February 14, 2015
+37
 
 <!-- page: 38 -->
 ### 4.3.3 Parameter records maintenance

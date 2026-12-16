@@ -5,7 +5,36 @@ Cover page: Run on Less Report
 Acknowledgements and sponsors page.
 
 <!-- page: 3 -->
-Title block and Executive Summary.
+
+February 28, 2018
+
+# RUN ON LESS by NACFE (North American Council for Freight Efficiency)
+
+> **Figure 1 — Decorative photograph**
+> Type: photograph
+> Notes: Decorative image of a white Class 8 tractor-trailer driving on a open road at golden hour.
+
+## CONFIDENCE REPORT: EXECUTIVE SUMMARY
+## RUN ON LESS
+
+This report documents the Run on Less cross-country roadshow by the North American Council for Freight Efficiency (NACFE), a first-of-its-kind demonstration of high mpg using currently available technologies. The report shares the methods used to select the participating fleets, the routes, and the equipment deployed, and to determine the efficiency of the fleet of seven participants and puts the results in context. It is hoped that this work encourages end-user fleets to explore and adopt more of the technologies and practices, manufacturers to improve their products for quicker return on investment, and others to better support the efforts of the trucking industry. Thanks to all of those who contributed to this important work.
+
+Run on Less by NACFE was a joint effort between NACFE and Carbon War Room, which is now a part of Rocky Mountain Institute. The mission of the initiative is to double the freight efficiency of North American goods movement through the elimination of market barriers to information, demand, and supply.
+
+### ACKNOWLEDGMENTS
+
+**NACFE Report Team:**
+* Yunsu Park, NACFE
+* Mike Roeth, Executive Director, NACFE
+* Denise Rondini, Communications Director, NACFE
+* David Schaller, Industry Engagement Director, NACFE
+* Bianca Wachtel, Marketing Manager, Transportation Programs, RMI
+
+***
+
+© 2018 North American Council for Freight Efficiency. All rights reserved. The contents of this document are provided for informational purposes only and do not constitute an endorsement of any product, service, industry practice, service provider, manufacturer, or manufacturing process. Nothing contained herein is intended to constitute legal, tax, or accounting advice, and NACFE assumes no liability for use of the report contents. No portion of this report or accompanying materials may be copied, reproduced, or distributed in any manner without express attribution to the North American Council for Freight Efficiency.
+
+RUN ON LESS PAGE 1
 
 <!-- page: 4 -->
 ## EXECUTIVE SUMMARY

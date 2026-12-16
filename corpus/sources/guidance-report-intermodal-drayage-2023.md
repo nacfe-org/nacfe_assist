@@ -2,7 +2,21 @@
 Cover page: NACFE Guidance Report "Intermodal & Drayage: an opportunity to reduce freight emissions" with photo of port and rail yard.
 
 <!-- page: 2 -->
-Abstract, quote by Mike Roeth, and copyright notice.
+
+ABSTRACT This report is a primer on drayage and intermodal freight. These two all-inclusive terms encompass a broad range of actual, real-world freight operations including significant regional variations and many differing perspectives.
+
+The intent of this report is to illuminate the many interpretations of intermodal and drayage with respect to freight sustainability decision making. 
+
+Key findings are presented with respect to applicability of different zero-emission and near zero-emission powertrain technologies across multiple transportation modes.
+
+> **Figure 1 — Photograph of Mike Roeth and a container port terminal**
+> Type: photograph
+> Axes: none
+> Series: none
+> Values: none
+> Notes: Quote by Mike Roeth, Executive Director, NACFE: “Like a lot of things in life, intermodal and drayage are more complex than we first think. There are many different duty cycles, aspects of operations and business models that are not the same and in order to decarbonize this sector, we need to understand the differences.” Cover photo by Rick Mihelic.
+
+© 2023 North American Council for Freight Efficiency. All rights reserved. The contents of this document are provided for informational purposes only and do not constitute an endorsement of any product, service, industry practice, service provider, manufacturer, or manufacturing process. Nothing contained herein is intended to constitute legal, tax, or accounting advice, and NACFE assumes no liability for use of the report contents. No portion of this report or accompanying materials may be copied, reproduced, or distributed in any manner without express attribution to the North American Council for Freight Efficiency.
 
 <!-- page: 3 -->
 Authors & Acknowledgements and 2023 Fiscal Support.
@@ -26,10 +40,74 @@ Table of Figures (Part 2).
 Table of Figures (Part 3).
 
 <!-- page: 10 -->
-Glossary.
+
+# GLOSSARY
+
+Some terms relating to Drayage and Intermodal Freight may be unfamiliar, so we have included a glossary to help understand these terms.
+
+**Class I, II, III Railroads:** A categorization of railroads according to annual revenue set by the Surface Transportation Board (STB). Class I railroads are Burlington Northern Santa Fe, CSX Transportation, Canadian National Railway, Canadian Pacific Kansas City Limited, Norfolk Southern Railway and Union Pacific. The STB has adjusted these revenue amounts for inflation. In 2021, the most recent adjustment increased the revenue thresholds to $943,898,958 for Class I carriers and $42,370,575 for Class II carriers. Class III carriers are railways with less than $42,370,575 in revenue [A1].
+
+**Consist:** The arrangement of rail car with or without locomotives on a train. Consists can total more than 100 car lengths with multiple locomotives, often with a total crew of only two.
+
+**Detour Rights:** A practice that allows competing railroads to move their equipment on each other’s rail lines to avoid outages, accidents, etc.
+
+**Double-stack Railcar:** Intermodal freight transport in which railway cars carry two containers stacked on top of each other.
+
+**Forty Equivalent Unit (FEU):** A 40-equivalent unit is a shipping container whose internal dimensions measure about 40’ long, 8’ wide and 8’ tall.
+
+**Interchange Rights:** One railroad pays a fee to take over shipments at specified terminals from a competing railroad and move them on their own rail lines.
+
+**Long Combination Vehicles (LCVs):** Tractors pulling multiple trailers.
+
+**Mis-location:** Containers in the wrong places.
+
+**Open Routing:** A discontinued practice that allowed shippers to force a railroad to carry freight between virtually any two points on its system.
+
+**Piggy Backing:** Carrying truck trailers on flat bed rail cars.
+
+**Precision Scheduling Railroading:** A controversial model, designed to increase efficiency and reduce costs, that works to balance the rail network to ensure the right resources are in the right place.
+
+**Ramps:** Today this is a slang terminal for an intermodal terminal where freight containers are transferred between trains and trucks. Originally the term referred to structures that trailers were driven off of or onto a railroad flatcar.
+
+**Sidings:** A short railway track beside the main track. A train can be parked here to allow another train to pass.
+
+**Twenty Equivalent Unit (TEU):** The 20-equivalent unit is a unit of cargo capacity. For example, a 40’ container is just twice the length of the 20’, one so represents 2 TEU.
+
+**Ton Miles:** Freight weight times the miles the freight is carried.
+
+**Tracking Rights:** A situation where a competing railroad negotiates a fee that allows its trains to use the competing railroad’s rail line.
+
+**Traffic Rights:** Allow a railroad to pay a fee to pick up and deliver on the competing railroad’s rail line.
+
+**Transloading:** Moving cargo between freight modes, but not necessarily the container that the cargo is in.
+
+**Work-In-Process Inventory:** In the context of this report, the description of partially finished goods awaiting completion or finished products in process of shipment for delivery. Finished products may also be defined as pipeline stock or finished goods to differentiate those in process of being made.
+
+---
+A1. RailState website. https://www.railstate.com/the-ultimate-guide-to-railroad-classes-defining-class-i-class-ii-and-class-iii-railroads/.
 
 <!-- page: 11 -->
-Executive Summary title page with overview text and acknowledgments.
+
+> [Photograph: Container terminal with container trains and port cranes in the background]
+
+# INTERMODAL & DRAYAGE: AN OPPORTUNITY TO REDUCE FREIGHT EMISSIONS
+
+Ships, trains, planes, barges, trucks, even bicycles — odds are your latest package delivery traveled on all of these to get to you. That is a broad way of describing intermodal freight — whatever combination of transportation methods are needed to get the package delivered.
+
+Intermodal is immutably linked to drayage — trains and trucks have to operate as partners. Yet often rail and road are cast as diehard competitors. Moving freight is a symphony of complementary elements, but over decades rail has continuously moved to second chair where trucking has solidly become first. Systemic efficiency gains and sustainability improvements in moving freight in North America require the partnership between truck and rail to improve, optimizing both with new zero-emission technologies, to deliver a cohesive, robust, reliable shipping system.
+
+### ACKNOWLEDGMENTS
+
+**NACFE Report Team:**
+* **Mike Roeth**, NACFE executive director
+* **Rick Mihelic**, lead author, NACFE director of emerging technologies, Mihelic Vehicle Consulting
+* **Nocona Sanders**, RMI senior associate, Carbon-free Transportation
+* **Denise Rondini**, NACFE communications director, Rondini Communications
+* **Kim Ehrenhaft**, NACFE design director
+
+---
+
+© 2023 North American Council for Freight Efficiency. All rights reserved. The contents of this document are provided for informational purposes only and do not constitute an endorsement of any product, service, industry practice, service provider, manufacturer, or manufacturing process. Nothing contained herein is intended to constitute legal, tax, or accounting advice, and NACFE assumes no liability for use of the report contents. No portion of this report or accompanying materials may be copied, reproduced, or distributed in any manner without express attribution to the North American Council for Freight Efficiency.
 
 <!-- page: 12 -->
 > **Figure ES1 — INTERMODAL FREIGHT ALTERNATIVES AND CONSIDERATIONS. SOURCE: UNION PACIFIC**
@@ -42,7 +120,36 @@ Executive Summary title page with overview text and acknowledgments.
 Executive Summary text: Confusion Abounds, Freight Movement and Environmental Accountability, An Historical Perspective.
 
 <!-- page: 13 -->
-Executive Summary text (continued).
+
+there is a somewhat hidden operation inherent in the supply chain. That is one of several potential bottlenecks for freight, but also an opportunity for flexibility enabling transportation alternatives.
+
+Where trucks freely share highways and streets, rail is much more compartmentalized as there are no national rail networks but a consortium of six major railroads and more than 600 minor ones, and complex rules for transferring freight and locomotives between them. Each connection point between these can add significant delays and costs to moving freight in North America.
+
+While multiple freight modes compete, they also must work in concert — a complex interdependence. Intermodal is not one mode preferentially used, but an integral system of modes working together to efficiently and reliably transport products from the point of origin to the consumer.
+
+## Freight Movement and Environmental Accountability
+
+Freight is moving toward greater environmental accountability and responsibility, with more attention being paid to reducing carbon and particulate emissions. Concurrently, freight increasingly is addressing reducing the harmful impacts of transportation on communities, particularly low-income areas near heavily used freight corridors, railyards and depots.
+
+Can freight haulers and shippers improve their net sustainability equations with greater optimization of intermodal transportation modes? For example, can more freight be hauled in the middle mile on trains between major urban centers rather than long-haul diesel trucks, and then have zero-emission regional and urban trucks make last mile deliveries?
+
+While the potential is there for reduced net emissions through optimizing intermodal use, that opportunity has a great deal of complexity and history.
+
+Freight is inescapably intermodal in nature, dating back to the dawn of market-based economies. Getting products from the point of origin to the ultimate customer typically involves multiple modes of transportation over the product’s complete life cycle. Today, intermodal seems focused on ships delivering containers to ports, and then disseminating those products along sometimes circuitous supply chains that can include transloading to other containers or trailers, then a combination of heavy-duty truck and trains to get to distribution centers, where medium- and light-duty trucks deliver to stores, or directly to homes or businesses.
+
+There have been a number of freight challenges since 2020. A 25-month supply chain back-up that started in October 2020 saw well over 100 vessels waiting at the Ports of Los Angeles and Long Beach. Many additional supply chain challenges snowballed from there.
+
+The potential is real for intermodal operations using containers to be tools for reducing carbon emissions, however, there are also significant operational, economic and regulatory challenges versus alternative modes of transportation like trucking. A key element of those constraints has been the reliability and speed of the North American rail systems.
+
+## An Historical Perspective
+
+Understanding the future potential for rail intermodal transportation to reduce emissions requires some perspective on the history of railroads in North America. The story of trains is one of successes and failures in an endless pursuit of profitability. That pursuit often has impacted customer service metrics.
+
+Operating a railroad comes with significant infrastructure capital and maintenance requirements as unlike the highway and road systems, the rails are not generally publicly owned or operated. Railways have dedicated track largely exclusively running their own trains so the entire burden for building and maintaining the transportation network falls on them.
+
+> “Truck and rail are partners, not competitors. Reducing costs and emissions requires railroads and trucking to optimize freight hauling as a system of both, rather than one versus the other.”
+>
+> — **Rick Mihelic, Director of Emerging Technologies, NACFE**
 
 <!-- page: 14 -->
 > **Figure ES2 — FREIGHT-TON MILES BY MODE. SOURCE BUREAU OF TRANSPORTATION STATISTICS/NACFE.**
@@ -55,7 +162,34 @@ Executive Summary text (continued).
 Executive Summary text (continued): Truck or Train?, Methodology.
 
 <!-- page: 15 -->
-Executive Summary text (continued): New Technologies Improve Environmental Impact, The Market Chooses the Mode.
+
+modes which is the definition of multimodal transport, and final mile and first mile for intermodal are typically in trucks.
+
+One of the challenges facing trains is that their asset service life can be 30 to 50 years whereas trucks may only have service lives of seven to 15 years. Trucks have a greater opportunity to evolve more quickly than trains.
+
+Comparing emissions from rail and trucks is somewhat an exercise in comparing apples and oranges. The macro level comparison highlights that trains are relatively small contributors to overall national carbon emissions.
+
+Rails’ portion of national GHG emissions in the US is less than 2%, while in Canada, rail contributes less than 5%, and in Mexico less than 1%. Medium- and heavy-duty trucking’s share of transportations emissions in the US are estimated at 58%, Canada 24%, and Mexico 29%. The significant differences are primarily due to greater use of trucks in hauling freight tonnage versus trains in all three countries, with secondary influences being the generally lower emissions locomotives have versus trucks in freight ton-miles per gallon efficiencies.
+
+> While multiple freight modes compete, they also must work in concert — a complex interdependence. Intermodal is not one mode preferentially used, but an integral system of modes working together to efficiently and reliably transport products from the point of origin to the consumer.
+
+The freight commodity to be carried can factor into the selection of transportation modes, but Bureau of Transportation Statistics (BTS) data shows that trucks remain a primary delivery mode for all commodities. Rail has historically been a significant carrier for raw fossil fuels such as coal and oil. As demand for fossil fuels decreases with greater national focus on reducing emissions, rail has the opportunity to expand intermodal traffic on the existing rail network.
+
+Rail and trucking did share in early partnership successes after deregulation in the 1980s. They were able to work together toward a customer focus — initially increasing intermodal market share and greater use of piggybacking trailers on flatcars.
+
+Precision scheduling railroading (PSR) is a term capturing a major railroading trend. PSR focuses on cost reduction which includes reducing headcount, consolidating infrastructure, and reducing capital budgets. The focus of this effort is improving margins and profitability which makes investors happy through greater asset utilization. However, that is not necessarily the actual outcome of using PSR. It can, in some instances, lead to inefficiencies.
+
+## New Technologies Improve Environmental Impact
+
+As new technologies enter production, such as battery electric and fuel cell electric powertrains, there is a significant potential to improve the environmental impact of both rail and truck transport. Interim energy solutions such as renewable natural gas, renewable diesel, and green hydrogen also may keep vehicles moving on internal combustion engines, while concurrently reducing the impact of their emissions as technologies and regulations evolve.
+
+The opportunity to reduce emissions by proportionally moving more freight by rail versus trucks is a complex challenge. Increasing rail intermodal use by capturing market share from trucking’s long-haul segment would inherently increase regional and short urban haul truck market share.
+
+As an example, a 100-railcar unit consist (The arrangement of rail car with or without locomotives on a train.) with 200 double-stacked 53’ domestic containers would use at least 200 truckloads in first-mile service delivering the containers to an embarkation terminal railyard, then use at least 200 other truckloads in last-mile service distributing the containers from the destination terminal. Those 400 truckloads might travel fewer net miles than the non-intermodal alternative of 200 truckloads just doing long-haul, but that depends on many geographic factors and is not always an obvious win for intermodal. In supply and demand economics, decreasing demand for long-haul trucks also tends to increase price competition making trucking more affordable and attractive to fleets.
+
+## The Market Chooses the Mode
+
+The market ultimately decides how it ships products. The market has been preferentially choosing trucking as a priority over intermodal, although rail has made some inroads on specific lanes. The explanation for the shift is complex. Many factors have contributed relating to service parameters such as time-to-market for shipped products, differences in in-process-inventory required for different modes of transport, reliability to deliver as scheduled, convenience, extent of customer-centric operation, and more. See Figure ES3.
 
 <!-- page: 16 -->
 > **Figure ES3 — FREIGHT MODE SELECTION FACTORS. SOURCE; TRANSPORTATION GEOGRAPHY/ TIOFA GROUP**
@@ -68,30 +202,122 @@ Executive Summary text (continued): New Technologies Improve Environmental Impac
 Executive Summary text (continued).
 
 <!-- page: 17 -->
-Executive Summary text (continued): Replacing Diesel Drayage Tractors With Zero-Emission Ones, Recommendations. Quote by Rob Reich.
+
+wire electric trains and alternative fuels such as renewable natural gas or green hydrogen used in internal combustion engines. Rail also has immediate opportunities to implement renewable diesel directly in current diesel locomotives.
+
+Rail and trucks share similar needs for infrastructure when transitioning to zero-emission and near-zero emission powertrains. Utilities need to have a vision into all the technology paths of all intermodal modes, including truck, rail, ship and aircraft as they combine to place new demands on the electric infrastructure. Whether using electricity directly in the case of a battery electric vehicle, or using a range of alternative fuels, all require additional electric power, for example in compressing gases, movement of fuels or processing the fuels.
+
+## Replacing Diesel Drayage Tractors With Zero-Emission Ones
+
+The nature of port container routing includes fleets that travel shorter distances and fleets with longer distances. National Renewable Energy Laboratory (NREL) found that New York and New Jersey ports had routes on which diesel units could be directly replaced with battery electric ones, other routes were achievable with minor operational changes to allow en route charging, and still others that required more significant operational changes or future battery technology innovations improving energy density and/or charging speeds.
+
+Drayage fleets are populated with smaller owner-operator fleets with as few as one truck. These fleets tend to purchase and operate older technology trucks. Irrespective of the type of new powertrain technology, the drayage market is inherently a laggard adopter.
+
+Making the zero-emission trucks available and providing infrastructure for their use alone will not alter the drayage market. Policies and incentives to retire aging vehicles are required to expedite transition to newer technologies. Somewhat to this end, California has instituted policies to encourage a paradigm shift in drayage truck purchasing, with both incentives and regulations in a carrot-and-stick approach to fundamentally alter the market.
+
+This carrot-and-stick approach to facilitating zero-emission vehicle adoption is critical. The Advanced Clean Fleet (ACF) rule enacted in April of 2023 requires any drayage trucks entering California ports to be a 2010 or newer model year. The carrot side of California’s efforts include a number of grants, incentives and the low carbon fuel standard (LCFS) credit system. Some of the funding includes requirements to scrap a previously operating diesel vehicle in exchange for funding for a new zero-emission one.
+
+Battery technologies for heavy-duty trucks are expected to improve with time as they have for automotive applications over the last decade. Increased energy density, lower cost and reliability are moving targets for modeling replacing diesel drayage trucks with BEVs, with the industry’s well-established history of continuous improvements in truck development.
+
+## Recommendations
+
+As result of its work, the study team has three significant opportunities to reduce freight-related emissions.
+
+• Shift more market share from regional and long-haul trucking to intermodal rail.
+• Replace traditional diesel drayage tractors with zero-emission and near-zero emission tractors.
+• Replace traditional diesel terminal tractors with zero-emission and near-zero emission tractors.
+
+Trucks are quicker than locomotives to transition to new technologies because the useful asset life of a truck may be less than 15 years whereas locomotives may have asset lives of 50 years. However, the aging North American locomotive fleet offers opportunity to
+
+> “Schneider is a leader in Intermodal, giving customers the flexibility to leverage solutions that help reduce the carbon impact of their shipments. Moving freight by rail has significant environmental benefits – one ton of freight can be shipped 500 miles by rail on the equivalent of a single gallon of fuel. That’s why one of our sustainability goals is to double the size of our Intermodal business by 2030. Our new 92 battery electric vehicle fleet conducting Intermodal drayage in Southern California will reduce the carbon impact of Intermodal freight even further. This report will help everyone in the industry better understand the potential to improve sustainability efforts through the increased use of Intermodal.”
+>
+> — **Rob Reich, Executive Vice President, Chief Administrative Officer, Schneider**
 
 <!-- page: 18 -->
-Executive Summary text (continued): Conclusions. Quote by Jonathan Starks.
+
+make significant steps in new zero-emission locomotive technology once it becomes available.
+
+Increasing intermodal rail freight from long-haul on-highway operations on select routes can reduce net emissions, but the opportunity may be tempered if the required drayage trucking demands at both ends of the rail line have significant mileage requirements.
+
+Rail must improve its customer service focus, refining on-time reliability and shortening time in transit to better compete with trucking.
+
+Many trucking companies can share one highway, where most Class I rail lines are dominated by their primary owner. This leads to challenges in providing competitive rail services to customers located on or near those rail lines. Improved flexibility with reciprocal switching could increase customer demand for rail services through greater rail company competition.
+
+## Conclusions
+
+Railroading and trucking are intertwined freight segments that both compete and complement each other. Both are viable alternatives for moving freight but differ in focus, with trucks generally being faster and more flexible. Railroads can offer lower costs and greater volumes on specific lanes.
+
+1. The competitive relationship between rail and trucking has seen trucking take the lion’s share of market. The two, however, are linked as shipping rates are tied to supply and demand on the two transportation modes. Greater use of one invariably drives volume down in the other and hence drives market rates down making them more attractive to shippers. If rail or trucking assets are operating at capacity, the other mode has opportunities to capture market share because the freight must move.
+
+2. Intermodal railroading and drayage trucking are a subset of the relationship between rail and trucking, wrapped inside the ubiquitous shipping container. Growth in intermodal rail operations inherently means growth in regional and urban short-haul trucking as trains do not go everywhere that trucks can. For this reason, predicting the net emissions benefits of greater intermodal use is much more complex than just replacing a long-haul truck with a train over a common distance.
+
+3. Intermodal terminals are not located everywhere. Six major Class I railroads have differing service networks in North America. Freight generally must be moved both to and from these terminals by drayage trucks, and some of these may go extreme distances. Intermodal operations do not supplant trucks, they only migrate their usage to different routes and distances.
+
+4. Overly simplistic comparisons of emissions savings of using rail versus trucks abound. New low- and zero-emission technologies in trucking are also greatly shortening the emissions gap between rail and trucking.
+
+5. Intermodal rail combined with zero-emission drayage vehicles are capable in combination of reducing freight emissions versus traditional diesel long-haul trucking on specific shipping lanes, but are not necessarily better on all lanes due to the trackage limitations and market segmentation of the six Class I railroads.
+
+> “Moving freight to intermodal has a sustainability benefit, but balancing the competing values of speed and cost is even harder once you add in the complexities of efficiency and carbon footprint of both the trucking and rail components of intermodal moves.”
+>
+> — **Jonathan Starks, CEO, FTR Transportation Intelligence**
 
 <!-- page: 19 -->
+
 # 1 INTRODUCTION
-[Body text]
+
+Ships, trains, planes, barges, trucks, even bicycles — odds are your latest package delivery traveled on all of these to get to you. That is a broad way of describing intermodal freight — whatever combination of transportation methods are needed to get the package delivered. Beginning in 2021, the phrase “supply chain” became a household word because of the ramifications of the worldwide focus caused by the confluence of the 2020-2022 COVID pandemic, the ongoing conflict in the Ukraine, a string of global natural disasters, and endless other factors.
+
+More precisely, the rallying cry was the term “supply chain shortage” as everything from fuel, computer chips, toilet paper, baby formula, eggs, workers, money, customers and more saw periods of significant shortages. Like the old song Dem Bones [1], the world found out that everything seems connected, so a shortage in one region, one commodity, one market or one resource could have a domino effect causing shortages in many other markets and creating back-ups and bottlenecks in the ever-critical supply chain.
+
+Intermodal simply means transporting by multiple modes, or as Merriam-Webster describes it, “being or involving transportation by more than one form of carrier during a single journey [2].” The term gets freely and loosely bandied about to describe a broad range of freight operations, transportation modes and vehicle duty cycles.
+
+Drayage is another much abused term that focuses on freight transfer. Merriam-Webster somewhat circularly describes “drayage” as, “the work or cost of hauling by dray [2].” They go on to clarify, “dray” as “a vehicle to haul goods,” but mired in Victorian terms of “a strong cart or an open sided wagon [2].”
+
+Armed with these clearly non-specific definitions for intermodal and drayage, it’s only natural that these two terms get freely appropriated for a wide range of interpretations by the public, by freight industry groups, regulators and researchers.
+
+Communication is the fine art of clearly conveying a message from one party to another. Using catchphrases like intermodal and drayage inevitably leads to misunderstandings where the two parties are using the same words but misunderstanding each other’s interpretation.
+
+Regulators also have attempted to formally define these terms in legal statutes. Drayage is sometimes described as truck haulage of containers from or to shipping ports where the vehicles do not travel more than a 50-, 100-, or possibly 150-mile radius from the port. That description can fall apart in multiple ways.
+
+For example, trucks hauling shipping containers are often seen hundreds of miles from the nearest shipping ports. Turns out “ports” need to be defined too, as they are not just where ships dock, but perhaps where railyards or airports are located. Even then, trucks hauling shipping containers are still seen hundreds of miles from even this expanded definition of ports.
+
+Additionally, the term “container” has some significant nuances. Containers used on ocean-going ships come in 20’ and 40’ lengths. Containers primarily used on trains are typically 53’ in length. Trucks may carry any one of these, but the majority of units seen on the US highways are 53’ containers. Somewhere between the ship and the train or truck, cargo has been transferred between the two types of containers, an operation termed transloading [3]. Transloading is where the cargo is moved between
 
 <!-- page: 20 -->
-[Body text continued]
+
+freight modes, not necessarily the container that the cargo is in. The containers used on airplanes generally vary as well, with payloads transloaded at warehouses near airports into different truck-borne container types.
+
+Where does “drayage” stop or start for all this cargo? If a 40’ container is transloaded after arriving at the Port of Houston into a 53’ container, and then trucked to Oklahoma City, is it still drayage when it gets there? Or is drayage only that part of the trip in and around the Port of Houston before embarking on the truck on highway to Oklahoma City? What is the transportation called in the hundreds of miles while on the road between Houston and Oklahoma City? Or does drayage stop when the 40’ container was transloaded back in the Port of Houston?
+
+Intermodal is equally confusing since the rail industry has adopted it as the description for trains hauling containers, including a necessary allowance for trucks to move the containers at both ends of the rail line. Technically, containers also can be hauled on ocean-going ships, river-, lake- and sea-going barges, trains, trucks, in rare cases on aircraft, and even occasionally pulled by pick-up trucks using flatbed trailers. All those freight systems are technically intermodal if more than one mode of transportation is used in the move.
+
+The challenge with rail’s definition of intermodal is that 53’ containers do not go on ocean-going ships, a nuance that means cargo must be transloaded between 20’ or 40’ ocean-going containers somewhere. This means there is a somewhat hidden operation inherent in the supply chain. That is one of several potential bottlenecks for freight, but also an opportunity for flexibility enabling transportation alternatives.
+
+The port’s definition of drayage tends to focus on truck duty cycles, largely in the realm of day cab operations where the truck stays near the port during its work shift, is parked overnight off shift, and the driver never sleeps in the vehicle. And yet, gate video from most ports in the US and Canada show that a high percentage of the vehicles servicing ports are sleeper cabs, vehicles designed for long distance operations where the driver may sleep in the unit. This is another area where terms like “drayage truck” can be misunderstood by different parties.
+
+Another frequent misunderstanding is in the vintage of drayage trucks. In many ports, drayage operations servicing container ships were where used trucks went to die. They were the last use before scrapping. The low-margin operations required low-cost vehicles, purchased or leased as well-worn used vehicles. In some ports today, as in California, regulations have forced a shift toward newer vehicles, where rules are in place requiring MY2010 or newer trucks for the Ports of Los Angeles and Long Beach. These rules are ramping up to require zero-emission vehicles (ZEVs) in the future.
+
+The nascent ZEV truck market does not have a supply of used trucks yet, nor has the market even figured out what the used ZEV market actually will be. New ZEVs are capital intensive, with list prices exceeding 2X or 3X that of comparable new diesel trucks. Incentives, grants and other mechanisms are being put in place to help get the “out the door” price of these ZEVs to be comparable to that of the diesels they are replacing, but that still means the drayage fleet is focused on buying new trucks in markets that previously were the realm of used trucks.
 
 <!-- page: 21 -->
+
+Ships, trains and planes also are beginning to migrate to zero-emission and near-zero emission powertrains, as they too are integral to freight sustainability needs. There are a range of terms inherent in these operations too that require definition.
+
 # 2 SCOPE
-[Body text]
+
+The goal of this report is to help bring clarity to the complex world of intermodal and drayage freight operations in the supply chain. The report includes insights into current and historical factors that may influence decision making on transportation modes. Key to this is understanding the suitability of intermodal modes to becoming zero emission and how combinations of modes may influence emission reduction opportunities.
 
 # 3 NACFE’S MISSION
-[Body text]
+
+The North American Council for Freight Efficiency’s (NACFE) overriding principle in reporting on technologies is to provide an unbiased perspective. NACFE recognizes that it also has vested interests and an agenda. NACFE’s mission is simply to improve the efficiency of North American goods movement. Improving efficiency inherently reduces harmful emissions. NACFE pursues industry efficiency gains by improving the quality of the information flow and by highlighting successful adoption of technologies.
 
 # 4 REPORT METHODOLOGY
-[Body text]
+
+This report was compiled from interviews, information obtained at conferences, and extensive research from available public and private information sources diligently documented in the reference section. (See Section 9.)
 
 # 5 INTERMODAL FREIGHT SYSTEM
-[Body text]
+
+Intermodal can include freight transported by ship, barge, train, truck or airplane. There are tradeoffs for each mode for each shipper and fleet. The Union Pacific (UP) condenses these alternatives and considerations in the graphic shown in Figure 1 [112]. However, companies often use multiple modes in the process of getting products from their origin to their destination, so these shipping “alternatives” may just represent sequential steps along a journey.
 
 <!-- page: 22 -->
 > **Figure 1 — Intermodal freight alternatives and considerations (UP) [112]**
@@ -104,24 +330,36 @@ Executive Summary text (continued): Conclusions. Quote by Jonathan Starks.
 [Body text continued]
 
 <!-- page: 23 -->
+
 > **Figure 2 — Decked trucks heading to dealership (Mihelic/NACFE)**
 > Type: photograph
-> Axes: none
-> Series: none
-> Values: none
-> Notes: Photo by Mihelic/NACFE.
+> Photograph with no data.
 
-[Body text continued]
+This transportation concert — this interdependence of transport modes — has many variables. Markets have shifted tremendously during the last 100 years, a complex combination of factors that include both globalization and domestication of factories, massive changes in technologies including containerization, dieselization, creation of the interstate highway system, e-commerce, regulation and deregulation of all transportation modes, wars and conflicts, awareness of the need for sustainability and social justice, and much more.
+
+Freight is moving toward greater environmental accountability and responsibility, with more attention being paid to reducing carbon and particulate emissions. Concurrently, freight increasingly is addressing reducing the harmful impacts of transportation to communities, particularly low-income communities nearby heavily used freight corridors and depots.
+
+Can freight haulers and shippers improve their net sustainability equations with greater optimization of intermodal transportation modes? For example, can more freight be hauled in the middle mile on trains between major urban centers rather than long-haul diesel trucks, and then have zero-emission regional and urban trucks make last mile deliveries? 
+
+While the potential is there for reduced net emissions through optimizing intermodal use, that question has a great deal of complexity. This report aims to provide insights into that complexity.
 
 <!-- page: 24 -->
-# 5.1 HISTORY OF INTERMODAL FREIGHT
-[Body text]
 
-# 5.2 HISTORY OF CONTAINERS
-[Body text]
+## 5.1 HISTORY OF INTERMODAL FREIGHT
 
-## 5.2.1 Shipborne Containers
-[Body text]
+Freight is inescapably intermodal in nature, dating back to the dawn of market-based economies. Getting products from the point of origin to the ultimate customer typically involves multiple modes of transportation over the product’s complete life cycle. Today, intermodal seems focused on ships delivering containers to ports, and then disseminating those products along sometimes circuitous supply chains that can include transloading to other containers or trailers, then a combination of heavy-duty truck and trains to get to distribution centers, where medium- and light-duty trucks deliver to stores, or directly to homes or businesses. Bulk materials like grains, sand, ores, oil, etc. are a somewhat different story, which can include ocean- and river-going barges, along with trucks, trains, pipelines, silos and tanks.
+
+This report concentrates on domestic intermodal, which starts primarily with a shipborne container arriving at a port. A review of the history of containers is appropriate.
+
+## 5.2 HISTORY OF CONTAINERS
+
+Shipping containers are a fairly recent innovation in international shipment of freight. While there were earlier experiments with containerization in World War 1, Malcolm McLean is typically credited as the first person to successfully deploy containerized shipping in 1956, working with Roy Fruehauf and his company [49][50][51][52]. That first group of 58 Fruehauf containers measured 35’ in length.
+
+### 5.2.1 Shipborne Containers
+
+The market tried multiple container sizes before it standardized on 20’ and 40’ containers through the creation and adoption in 1968 of ISO 668, Series 1 freight containers — Classification, dimensions and ratings, last updated in 2020 [53]. A second standard, ISO 1496, Series 1 freight containers — Specification and testing — Part 1: General cargo containers for general purposes, clarifies the stacking strength requirements for the containers [54].
+
+The metric used for tracking volumes of shipborne freight transported is the “20-foot-equivalent container unit” or TEU. The 40’ container is just twice the length of the 20’, so represents 2 TEU, sometimes referred to as Forty-Foot Equivalent or FEU. An example port facility is shown in Figure 3. Figure 4 illustrates the geometry of various sea containers in various configurations [55].
 
 <!-- page: 25 -->
 > **Figure 3 — Shipping container operations dockside (Brown/NACFE)**
@@ -224,15 +462,28 @@ Railroad Container Transport
 [Body text continued]
 
 <!-- page: 33 -->
-> **Figure 14 — Example truck trailer on flatbed railcar (Berg) [88]**
+
+Intermodal & Drayage: An Opportunity to Reduce Freight Emissions
+
+> **Figure 14. Example truck trailer on flatbed railcar (Berg) [88]**
 > Type: photograph
 > Axes: none
 > Series: none
 > Values: none
-> Notes: Source: Berg [88].
+> Notes: Figure 14. Example truck trailer on flatbed railcar (Berg) [88]
 
-Truck Container Transport
-[Body text]
+## 5.2.5 Truck Container Transport
+
+There are practically no parallels of the massive containerships or rail consists in trucking. Regulations tend to prohibit what are called long combination vehicles (LCVs), those tractors pulling multiple trailers, from operating pulling multiple containers. LCVs pulling two 53' or two 40' containers are seen in other countries such as Australia.
+
+A 53' container is placed on a wheeled chassis, connected to a tractor and sent on the highway. A variety of chassis shown in Figure 15 show that those trucks can be pulling a chassis with 20', 40', 53' and several other types of containers with a range of weight ratings [61]. An example of a typical 53' domestic container chassis is shown in Figure 16. An example 20' container on a chassis is seen in Figure 17. Gross vehicle weights in some cases can be as much as 140,000 lbs. depending on state or provincial regulations and permitting allowances. An example heavy-duty chassis container carrier is shown on the highway in Figure 18.
+
+December 12, 2023
+
+NACFE
+NORTH AMERICAN COUNCIL FOR FREIGHT EFFICIENCY
+
+33
 
 <!-- page: 34 -->
 > **Figure 15 — Types of container chassis (Cheetah) [61]**

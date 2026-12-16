@@ -2,7 +2,19 @@
 Cover page.
 
 <!-- page: 2 -->
-Publisher copyright notice, acknowledgements, abstract, and cover photo attribution.
+
+> “Thermo King is pleased to see NACFE releasing this important report on eTRUs. We hope it will help the industry make progress toward developing standard electrical and connector specifications for shore power and battery charging infrastructure. These standards are critical for the successful deployment of electric-standby-capable TRUs and will ultimately support the broader industry goal of reducing carbon emissions.”
+> — Matt Srnec, Principal Engineer, Electrification, Thermo King
+
+### ABSTRACT
+
+This report represents NACFE’s first foray into truck refrigeration. It provides basic information about truck refrigeration units (TRUs) and electric truck refrigeration units (eTRUs) and identifies and discusses key challenges and opportunities facing the trucking industry and its support system as the California Air Resources Board eTRU rules come into effect, and as the industry begins to transition away from fossil-fuel-powered refrigeration.
+
+It focuses on the electrification of refrigeration in straight trucks and trailers, both when moving and parked.
+
+The report defines and briefly discusses other related areas — the need for common electrical standards, refrigeration in shipping containers and rail cars, alternatives to standard compression-based refrigeration and the use of hydrogen fuel cells rather than batteries to power eTRUs — but does not delve into them in detail.
+
+Cover photo by Dave Schaller
 
 <!-- page: 3 -->
 Authors & Acknowledgements and Fiscal Support.
@@ -20,7 +32,30 @@ Table of Contents (continued).
 Table of Figures.
 
 <!-- page: 8 -->
-Executive Summary page 1 (Title, intro text, acknowledgements, and copyright notice).
+
+> **Figure — Photograph of a refrigerated truck with "AMBOS" branding**
+> Type: photograph
+> Axes: none
+> Series: none
+> Values: none
+> Notes: Photo by Rob Graff. NACFE North American Council for Freight Efficiency.
+
+# DECARBONIZING TRUCK & TRAILER REFRIGERATION
+## Zero-Emission Temperature Control in Trucking
+
+Successful freight movement requires the timely delivery of goods from a vendor to a recipient, often using multiple carriers, and many shipments must be kept within a specified temperature range from the point of origin to the final destination. Careful temperature control — the cold chain — has enabled long-distance shipping of temperature-sensitive goods.
+
+Temperature-controlled vehicles — also known as reefers — ensure that freight is kept at the proper temperature throughout its journey. Reefers keep freight within a prescribed temperature range by providing refrigeration or heat as needed. While many loads — such as ice cream — require cooling to keep them in the correct temperature range, some loads — such as fresh produce, paint and pharmaceuticals — require heating to keep them above ambient temperature during freezing weather.
+
+### ACKNOWLEDGMENTS
+**NACFE Report Team:**
+**Rob Graff**, lead author, NACFE senior technical advisor
+**Rachel Ellenberger**, NACFE Industry Communications Manager
+**Mike Roeth**, NACFE executive director & RMI trucking lead
+**Denise Rondini**, NACFE communications director, Rondini Communications
+**Kim Ehrenhaft**, NACFE design director
+
+© 2024 North American Council for Freight Efficiency. All rights reserved. The contents of this document are provided for informational purposes only and do not constitute an endorsement of any product, service, industry practice, service provider, manufacturer, or manufacturing process. Nothing contained herein is intended to constitute legal, tax, or accounting advice, and NACFE assumes no liability for use of the report contents. No portion of this report or accompanying materials may be copied, reproduced, or distributed in any manner without express attribution to the North American Council for Freight Efficiency.
 
 <!-- page: 9 -->
 Executive Summary page 2 (Intro text, CARB regulations, Methodology, and Figure ES1).
@@ -65,10 +100,89 @@ Executive Summary page 4 (Types of TRUs continued, Environmental Impacts of TRUs
 > Notes: (CARB)
 
 <!-- page: 12 -->
-Executive Summary page 5 (Barriers continued, CARB and TRUs, Findings, and quote from Jeff Kennedy).
+
+* **Operator changes:** Operators of trucks supplied with eTRUs need to ensure they perform several duties differently than they do with diesel TRUs.
+* **Initial cost:** The initial cost of an eTRU is higher than that of a diesel-powered TRU. The “out the door cost” paid by a particular carrier will depend on a range of factors, such as federal, state, local, and utility incentives.
+* **Charging infrastructure and shore power cost:** CARB estimates the electric infrastructure cost for an all-electric TRU will range from $4,300 to $5,700. A facility may also face significant costs for getting electricity to a site that does not currently have sufficient electrical service.
+* **Availability:** The variety of eTRUs commercially available is significantly smaller than that of conventional TRUs. In addition, as of mid-2024, there is a lack of eTRUs that can serve multi-temperature operations.
+
+## CARB and TRUs
+
+CARB first identified the opportunity to reduce air pollution generated by the diesel-powered TRUs in 2002. CARB’s regulation of TRUs stems from its desire to address the toxic and harmful emissions from diesel-powered TRUs. In 2022, CARB voted in favor of phasing out all diesel-fuel self-powered TRUs for zero-emission TRUs with the goal of 100% replacement by 2030.
+
+## Findings
+
+Based on the research the study team came to the following conclusions.
+
+* Freight requiring transport in a specified temperature range encompasses about 15% of straight trucks and trailers. Refrigerated and frozen foods, pharmaceuticals, other grocery items and electronics are some of the commodities requiring refrigeration. Other freight, such as fresh produce and paints, require freeze protection during winters. This is a significant — but often unrecognized — portion of North American freight requiring special straight trucks and trailers with diesel-powered transport refrigeration units.
+* Regulations and heightened sustainability expectations are converging to require more sustainable solutions for moving refrigerated goods. CARB has been driving regulations that require zero-emission refrigeration and freeze protection for moving goods. This can be a large challenge as today’s diesel eTRUs run off the diesel truck’s engine or from dedicated engines
+
+> **Figure 1 — Photograph of electric refrigerated truck**
+> Type: photograph
+> Axes: none
+> Series: none
+> Values: none
+> Notes: Photo by Rob Graff
+
+“As an early adopter of multi-temperature eTRU solutions, we are excited about the transition to sustainable solutions in transport refrigeration. While reducing emissions is a key goal, the reliability and performance of these technologies in maintaining precise temperature control is equally important for the future of the industry.”
+
+— Jeff Kennedy, VP, Fleet and Sustainability, US Foods, Inc.
 
 <!-- page: 13 -->
-Executive Summary page 6 (Findings continued, quote from Jason Altwies, and photo attribution).
+
+integrated into the TRUs. These have long run 
+times for when the vehicles are in motion or sitting 
+at warehouses or stores to be loaded or unloaded.
+* New refrigeration units have been developed 
+to run with zero emissions using electricity.
+Many forms of eTRUs are available or under 
+development to respond to these expectations 
+and requirements. These include all-electric units 
+some with significant battery storage, systems that 
+accept plug-in shore power as a source and hybrid 
+units that run primarily on electricity but have diesel 
+or other powertrains to support long run times.
+* Other allied solutions are emerging to support 
+these eTRUs. Solutions include Increased 
+insulation or even incorporating cold plates into 
+the truck or trailer bodies, solar or axle-mounted 
+generators (eAxles) to deliver more power to the 
+batteries and other innovative solutions.
+* Moving and delivering refrigerated goods with 
+zero or significantly lower emissions while 
+maintaining quality is a large challenge. Although 
+independent of electric truck propulsions units, 
+these “cleaner” solutions compete for resources, 
+but also benefit from developments, such as 
+improved battery size, weight and cost. Delivering 
+reliable, durable and cost-effective solutions 
+quickly has many challenges. 
+* Activities are underway to plan for and harmonize 
+the connectors and power requirements for 
+charging electric trucks, charging eTRU batteries, 
+and providing shore power when electric reefers 
+are parked or idling. The broad efforts being 
+made to provide charging infrastructure for electric 
+trucks should be expanded to incorporate the 
+requirements of electric transport refrigeration 
+units.
+
+> **Figure — Photograph of a refrigerated truck with a Thermo King unit**
+> Type: photograph
+> Axes: none
+> Series: none
+> Values: none
+> Notes: Photo by Dave Schaller
+
+“ConMet eMobility is focused on helping fleets switch to cleaner 
+power solutions for refrigerated transport. NACFE’s latest report 
+does a great job of highlighting the challenges and opportunities 
+as the industry moves away from diesel-powered refrigeration. 
+Their insights will be really useful as we work together to adopt 
+more sustainable technologies.”
+
+— Jason Altwies, Director of Business Development and Customer Success, 
+ConMet eMobility
 
 <!-- page: 14 -->
 Decarbonizing Truck and Trailer Refrigeration: Zero-Emission Temperature Control in Trucking

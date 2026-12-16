@@ -2,7 +2,32 @@
 Cover page: Run on Less Regional Report.
 
 <!-- page: 2 -->
-Acknowledgements and participating fleets.
+
+# Acknowledgements:
+
+### Run on Less Regional Drivers and Participating Fleets:
+Louis Scaruffi, C&S Wholesale Grocers  
+Mark Casey, Hirschbach  
+Glen Williams, Hogan Transportation  
+Dustin Whitener, J.B. Hunt  
+Rita Bare, Meijer  
+Lou Martinez, PepsiCo  
+Travis Lauer, Ploger Transportation  
+Michael Tam, Schneider  
+Beau Smith, Southeastern Freight Lines  
+Darin Salgado, United Parcel Service  
+
+> Decorative image: Company logos for participating fleets (Hogan, Schneider, PepsiCo, Hirschbach, UPS, Meijer, C&S Wholesale Grocers, Southeastern Freight Lines, Ploger Transportation, J.B. Hunt).
+
+### Report Team:
+Rick Mihelic, Director, Emerging Technologies, NACFE  
+David Schaller, Director, Industry Engagement, NACFE  
+Yunsu Park, Director, Engineering, NACFE  
+Kevin Otto, Engineering Lead, NACFE  
+Mike Roeth, Executive Director, NACFE  
+Denise Rondini, Director, Communications, NACFE  
+
+June 16, 2020
 
 <!-- page: 3 -->
 Specific Run on Less Regional Sponsors.
@@ -17,7 +42,33 @@ Table of Contents.
 Table of Contents (continued) and Reference List.
 
 <!-- page: 7 -->
-Executive Summary / Run on Less Regional cover page.
+
+> **Figure 1 — Photograph of NACFE team and participants**
+> Type: photograph
+> Axes: not applicable
+> Series: not applicable
+> Values: not applicable
+> Notes: Group photograph of nine men standing and sitting outdoors, wearing branded "Run on Less" shirts and hats, with the NACFE logo in the lower left corner.
+
+# RUN ON LESS REGIONAL
+
+This report documents the *Run on Less Regional* roadshow by the North American Council for Freight Efficiency (NACFE), which was conducted in October of 2019. It shares the methods used to select the participating fleets, routes, and equipment deployed and to determine the efficiency of the fleet of 10 participants and puts the results in context. We hope that this work encourages end-user fleets to explore and adopt more of the technologies and practices, for manufacturers to improve their products for quicker return on investment, and for others to better support the efforts of the trucking industry. Thanks to all of those who contributed to this important work.
+
+Run on Less by NACFE is an ongoing effort by NACFE and Rocky Mountain Institute. Two have been completed as of 2020, the first in 2017 focused primarily on longer haul and a second, the subject of this report, in 2019 on regional haul. NACFE's mission is to double the freight efficiency of North American goods movement through the elimination of market barriers to information, demand, and supply. The goal is to conduct a Run on Less every other year.
+
+## ACKNOWLEDGMENTS
+
+NACFE Report Team:
+Mike Roeth, Executive Director, NACFE
+Rick Mihelic, Director, Emerging Technologies, NACFE
+David Schaller, Director, Industry Engagement, NACFE
+Yunsu Park, Director, Engineering, NACFE
+Kevin Otto, Engineering Lead, NACFE
+Denise Rondini, Director, Communications, NACFE
+
+---
+
+© 2020 North American Council for Freight Efficiency. All rights reserved. The contents of this document are provided for informational purposes only and do not constitute an endorsement of any product, service, industry practice, service provider, manufacturer, or manufacturing process. Nothing contained herein is intended to constitute legal, tax, or accounting advice, and NACFE assumes no liability for use of the report contents. No portion of this report or accompanying materials may be copied, reproduced, or distributed in any manner without express attribution to the North American Council for Freight Efficiency.
 
 <!-- page: 8 -->
 # EXECUTIVE SUMMARY

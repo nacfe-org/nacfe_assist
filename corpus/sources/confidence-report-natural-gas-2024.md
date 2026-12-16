@@ -2,7 +2,19 @@
 Cover page: NACFE Confidence Report "Natural Gas’ Role in Decarbonizing Trucking" featuring a photograph of trucks at a Clean Energy fueling station.
 
 <!-- page: 2 -->
-Abstract, quote from Steve Phillips, and copyright notice.
+
+> “Natural gas is a viable solution and it’s available now. You can cut your carbon footprint and even go negative if you use RNG.”
+> — Steve Phillips, Industry Consultant
+
+### ABSTRACT
+
+The purpose of this report is to explore the viability of using natural gas as a transportation fuel in terms of potential fuel and/or maintenance cost savings and to help truck fleets participate in the green energy use revolution.
+
+As the world focuses on decarbonization and reducing emissions, fleets are challenged with understanding new technologies and making business, financial, and sustainability decisions.
+
+This report shares key factors that a fleet needs to consider when exploring the use of natural gas as a fuel source for their commercial vehicles.
+
+It was written from interviews with subject matter experts at fleets, OEMs, research groups and industry organizations. Available public information has been referenced to support findings and conclusions.
 
 <!-- page: 3 -->
 Authors & Acknowledgements, and 2024 Fiscal Support.

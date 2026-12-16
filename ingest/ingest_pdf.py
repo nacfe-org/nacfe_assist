@@ -90,6 +90,14 @@ RETRY_DELAY_RE = re.compile(r"'retryDelay':\s*'(\d+)s'")
 RATE_LIMIT_MAX_WAIT = 65  # free-tier quotas are per-minute; don't wait past that pointlessly
 
 
+class DailyQuotaExceeded(Exception):
+    """The model's per-day request cap is used up. Waiting does not help (and every retry counts against the
+    cap), so callers should stop or switch to another model."""
+
+
+DAILY_QUOTA_RE = re.compile(r"per.?day|PerDay", re.IGNORECASE)
+
+
 def call_gemini(client, model, prompt, pdf_bytes, retries=6):
     last_err = None
     for attempt in range(1, retries + 1):
@@ -115,6 +123,8 @@ def call_gemini(client, model, prompt, pdf_bytes, retries=6):
         except Exception as e:  # noqa: BLE001 - real network/API errors, log and retry
             last_err = e
             is_rate_limit = "429" in str(e) or "RESOURCE_EXHAUSTED" in str(e)
+            if is_rate_limit and DAILY_QUOTA_RE.search(str(e)):
+                raise DailyQuotaExceeded(f"{model}: daily request cap reached") from e
             m = RETRY_DELAY_RE.search(str(e))
             if m:
                 wait = min(int(m.group(1)) + 2, RATE_LIMIT_MAX_WAIT)

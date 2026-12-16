@@ -2,7 +2,25 @@
 Cover page: NACFE Confidence Report "Messy Middle Powertrain Service & Maintenance"
 
 <!-- page: 2 -->
-Abstract, author biography, and copyright notice for the NACFE Confidence Report.
+
+ABSTRACT
+
+This report provides a comprehensive guide for OEMs, fleets, drivers, dealerships, service centers, and technicians navigating the growing complexity of truck and trailer maintenance in the industry's Messy Middle. It examines the expanding range of powertrains — internal combustion, renewable natural gas, batteryelectric, and hydrogen fuel cell — and the corresponding service requirements, including wheels, tires, brakes, and supporting infrastructure. 
+
+The report also highlights emerging training resources and outlines the evolving technical skills needed for technicians to effectively maintain and repair the diverse mix of vehicles now operating in fleet environments.
+
+Marcos Alvarez, NACFE's Maintenance Technology Consultant, has spent his life working with both machines and language. After serving in the U.S. Army and completing three combat tours, Marcos used his veteran education benefits to earn an English degree from University of California, Berkeley; a technical degree in electric vehicles and hydrogen fuel cell technology from Rio Hondo College in Whittier, CA; and a Professional MBA in General Management from University of California, Riverside.
+
+This report grew out of an MBA internship with NACFE, where he seeks to close the knowledge gap between advanced truck technology and the people who need to understand it. He transitioned from mechanic work to an R&D engineer role at UC Riverside's Center for Environmental Research and Technology (CE-CERT), while also leading Veteran Fleet Technologies, LLC. His vision is to help veterans and working professionals build careers in clean transportation technology.
+
+> **Figure 1 — Photograph of Marcos Alvarez**
+> Type: photograph
+> Axes: none
+> Series: none
+> Values: none
+> Notes: Photograph of Marcos Alvarez, NACFE's Maintenance Technology Consultant.
+
+© 2026 North American Council for Freight Efficiency. All rights reserved. The contents of this document are provided for informational purposes only and do not constitute an endorsement of any product, service, industry practice, service provider, manufacturer, or manufacturing process. Nothing contained herein is intended to constitute legal, tax, or accounting advice, and NACFE assumes no liability for use of the report contents. No portion of this report or accompanying materials may be copied, reproduced, or distributed in any manner without express attribution to the North American Council for Freight Efficiency.
 
 <!-- page: 3 -->
 Authors, Acknowledgements, and Fiscal Support page.

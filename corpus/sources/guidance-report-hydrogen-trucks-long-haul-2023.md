@@ -2,7 +2,20 @@
 Cover page: Hydrogen Trucks: Long Haul's Future? Guidance Report by NACFE.
 
 <!-- page: 2 -->
-Abstract and quote page.
+
+> **Figure 1 — Photograph of a semi-truck**
+> Type: photograph
+> Axes: none
+> Series: none
+> Values: none
+> Notes: Decorative photograph of a semi-truck with an abstract overlay.
+
+**ABSTRACT** This report focuses on using hydrogen-based powertrains for heavy-duty Class 8 long-haul freight routes pulling van trailers. These powertrains include a range of fuel cell battery electric types and internal combustion engines (ICE) based on the diesel cycle. While there are certainly many other load types that are hauled long distances by Class 8 trucks, such as bulk carriers, fuel tankers, flat beds, etc., NACFE’s focus is on van freight. The information in this report may also be of value to those other uses.
+
+“Most countries have committed to decarbonize and experts acknowledge and agree that hydrogen is necessary for decarbonizing the grid, so it is inevitable that low carbon hydrogen will be available.”
+— Alan Mace, Product Applications Manager, Ballard Power Systems
+
+© 2023 North American Council for Freight Efficiency. All rights reserved. The contents of this document are provided for informational purposes only and do not constitute an endorsement of any product, service, industry practice, service provider, manufacturer, or manufacturing process. Nothing contained herein is intended to constitute legal, tax, or accounting advice, and NACFE assumes no liability for use of the report contents. No portion of this report or accompanying materials may be copied, reproduced, or distributed in any manner without express attribution to the North American Council for Freight Efficiency.
 
 <!-- page: 3 -->
 Authors, acknowledgements, fiscal support, and contacts page.
@@ -23,10 +36,70 @@ Table of Figures (Part 1).
 Table of Figures (Part 2).
 
 <!-- page: 9 -->
-Executive Summary title page, introductory text, and acknowledgments.
+
+This report focuses on using hydrogen-based powertrains for heavy-duty Class 8 long-haul freight routes pulling van trailers. These powertrains include a range of fuel cell battery electric types and internal combustion engines (ICE) based on the diesel cycle. While there are certainly many other load types that are hauled long distances by Class 8 trucks, such as bulk carriers, fuel tankers, flat beds, etc., NACFE’s focus is on van freight. The information in this report may also be of value to those other uses.
+
+In December 2019, the North American Council for Freight Efficiency (NACFE) compared a range of alternative fuel heavy-duty truck technologies including hydrogen in the report Viable Class 7/8 Electric, Hybrid and Alternative Fuel Tractors. In December 2020 NACFE issued the in-depth hydrogen report, Making Sense of Heavy-Duty Hydrogen Fuel Cell Tractors. These two reports are a solid foundation upon which this new hydrogen report is built.
+
+Hydrogen is entering the marketplace as an energy source for zero-emission long-haul trucking. Two paths are emerging, fuel cell electric and new hydrogen internal combustion engines. Hydrogen is not optimum for all duty cycles. Hydrogen fuel cell tractors are, however, the only viable zero-emission solution currently proposed as a one-for-one replacement for diesel in the future of long-haul heavy-duty trucks.
+
+### ACKNOWLEDGMENTS
+
+NACFE Report Team:
+- Mike Roeth, NACFE executive director
+- Rick Mihelic, Lead Author, NACFE director of emerging technologies, Mihelic Vehicle Consulting
+- Kevin Otto, NACFE electrification technical lead
+- Dave Schaller, NACFE director of industry engagement
+- Yunsu Park, NACFE director of engineering
+- Rob Graff, NACFE/RMI senior technical advisor
+- James Brown, James Brown Media producer/director
+- Denise Rondini, NACFE communications director, Rondini Communications
+- Kim Ehrenhaft, NACFE design director
+- Ari Kahn, RMI manager, Carbon Free Transportation
+- Dave Mullaney, RMI principal, Carbon Free Transportation
 
 <!-- page: 10 -->
-Executive Summary: What NACFE Got Right And Wrong, and What's Changed?
+
+## What NACFE Got Right And Wrong
+
+NACFE’s 2020 *Making Sense of Heavy-Duty Hydrogen Fuel Cell Tractors* report had five major findings.
+
+* Hydrogen fuel cell trucks are just starting to see real-world use and their adoption is being driven by regional or national considerations that are much bigger than what exists for trucking fleets.
+* Battery electric trucks should be the baseline for hydrogen fuel cell electric vehicle (HFCEV) comparisons, rather than any internal combustion engine alternative.
+* As for all alternatives, fleets should optimize the specifications of HFCEVs for the job they should perform while expecting that the trade cycles will lengthen.
+* The future acceleration of HFCEVs is likely not about the vehicles or the fueling but more about the creation and distribution of the hydrogen itself.
+* Finally, the potential for autonomous fuel cell trucks to operate 24 hours a day adds significant opportunity for making sense of capital and operational investment in hydrogen.
+
+Those findings continue to be applicable in the rapidly evolving zero-emission commercial vehicle world.
+
+NACFE also attempted to categorize the multiple paths to making hydrogen by generally accepted colors. What NACFE did not foresee was the extensive marketing effort to change the hydrogen color narrative from “how hydrogen is produced” to “how much carbon intensity” each method has.
+
+NACFE forecasted trends in state and federal regulations that could hasten hydrogen adoption. The period 2021 to 2022 has seen significant acceleration of state and federal efforts.
+
+The initial NACFE report correctly outlined that a hydrogen economy cannot be built solely on the shoulders of long-haul trucking, as there simply is not enough there to get the scale needed for cost reduction.
+
+NACFE suggested that standardization will be critical to get volume cost reductions on designs of tanks, fuel systems, fuel cells, batteries, cables and connectors, etc. Individual OEMs will need to consider standardizing on generic system components with their competitors in order to increase demand and reduce unit costs.
+
+There is not one design for a fuel cell powertrain; rather there is a complete spectrum based on choices for sizing both the fuel cell and battery electric system on board a vehicle to meet performance objectives.
+
+NACFE did not forecast in the first report the development and deployment of hydrogen burning diesel-based engines.
+
+## What’s Changed?
+
+The pace of innovation, investment, regulation and awareness of hydrogen as a heavy-duty truck fuel has increased since the December 2020 NACFE report. In parallel, the topic of zero-emission trucks (ZETs) in general has seen significant focus.
+
+The 2021 to 2022 period has seen the oil industry significantly step-up publicizing and marketing their efforts to lower emissions. Companies like Shell and BP are actively promoting moves to hydrogen as the molecular fuel to replace gasoline, diesel and other fuels in a variety of industries and have publicly announced sustainability goals. The sea change in the oil industry to pursuing zero-emission markets is significant, reinforcing a path toward hydrogen as a fuel in trucks hauling freight. See Figure ES1.
+
+Efforts like COP27, the Infrastructure Investment Jobs Act, the U.S. National Blueprint For Transportation Decarbonization, the Department of Energy’s Clean Hydrogen Strategy and Roadmap, the EPA Clean Truck Plan, The Multi-State Zero Emission Medium- and
+
+***
+
+> **Photograph — Rob Reich**  
+> Type: photograph  
+> Notes: Decorative photograph of Rob Reich with no data.
+
+> “Hydrogen technology is coming faster than we expected. We will be testing a truck this year.”  
+> — **Rob Reich**, Executive Vice President, Chief Administrative Officer, Schneider
 
 <!-- page: 11 -->
 Executive Summary: Technology And Infrastructure Changes (continued).
@@ -69,7 +142,28 @@ Executive Summary: Optimum Duty Cycle Sweet Spot and Findings.
 > Notes: NACFE logo present.
 
 <!-- page: 15 -->
-Executive Summary: Findings (continued) and Conclusions.
+
+hydrogen plants increase. Large production requires multiple industries to increase demand for hydrogen. Trucking alone is insufficient to reach demand scale needed to justify large hydrogen plants.
+
+9. Hydrogen used for creating alternative fuels like renewable diesel will reduce net emissions but at the cost of delaying adoption of zero-emission alternatives.
+10. All the answers do not need to be known on day one of hydrogen. Production supply and market demand will evolve in lock step over time. Innovators will find market opportunities where there is an oversupply of hydrogen, creating new market demand.
+11. Hydrogen and electricity supply are inherently resilient as there are multiple methods of producing them, leading to competitive forces mitigating price and supply volatility.
+
+## Conclusions
+
+Hydrogen is a complex topic. Hydrogen for use in freight transportation is just in its infancy. Trying to summarize the topic in a few closing statements is akin to describing a child's potential impact on the world. NACFE presents four significant conclusions.
+
+* Hydrogen and battery electric are not an "either/or" but an "and" for the zero-emission freight future. Battery electric vehicles will inherently be the most economical and efficient choice for shorter distance zero-emission duty cycles, and hydrogen will be the only viable economic choice for long-haul zero-emission duty cycles. Ultimately fleets in the market will make decisions on which technology succeeds for which duty cycles.
+* Hydrogen fuel cell tractors are the only zero-emission solution for many duty cycles for heavy-duty tractors. Significant cost reduction across all cost elements is needed for these tractors to be cost effective. Supply chain companies from shippers, to carriers, to fuel suppliers and others along with government assistance, must share in higher costs for the benefits of zero emissions.
+* Alternative fuels like RNG, renewable diesel, and hydrogen used in internal combustion engines will be required to support the transition in the next two decades to help make progress toward zero-emission goals, while in parallel ramping up the hydrogen and battery electric infrastructure and manufacturing base.
+* Industry agreement is needed on whether hydrogen long-haul fuel cell tractors, and the transport of the hydrogen fuel itself, will be based on gaseous or liquid hydrogen. This is a core factor that can impact multiple infrastructure and manufacturing systems, and significantly impact market penetration and volume estimates for cost reduction potential.
+
+> **Figure — Photograph of Rick Mihelic**
+> Type: photograph
+> Axes: none vs none
+> Series: none
+> Values: none
+> Notes: Photograph of Rick Mihelic, Director of Emerging Technologies, NACFE, accompanied by the quote: "As we move to the zero-emissions freight future, in the long run, there are only two choices of power – battery electric and hydrogen fuel cell." — Rick Mihelic, Director of Emerging Technologies, NACFE
 
 <!-- page: 16 -->
 # 1 Introduction

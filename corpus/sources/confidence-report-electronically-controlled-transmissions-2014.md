@@ -11,10 +11,71 @@ Table of Contents (Part 1).
 Table of Contents (Part 2).
 
 <!-- page: 5 -->
-Executive Summary (Part 1).
+
+# TRUCKING EFFICIENCY CONFIDENCE REPORT: Electronically Controlled Transmissions
+## Executive Summary
+
+The fuel costs faced by the tractor-trailer industry have been swiftly and steadily rising over the past decade. By 2013 diesel fuel costs reached $0.65 per mile, costing the industry more per annum than the combined costs of wages and benefits for the drivers. And although fuel costs have recently declined, all indications are that fuel prices will continue to reshape the economics of trucking, forcing the industry to find solutions to stay profitable.
+
+Fortunately, myriad technologies that show strong potential for achieving cost-effective gains in fuel efficiency for Class 8 trucks are readily available on the market today. Unfortunately, numerous barriers have stymied the industry's uptake of such technologies. Central among those barriers is a lack of data about the true performance gains offered by these technologies, as well as a lack of confidence in the data that does publicly exist today. In order to overcome those barriers and facilitate the industry's trust in and adoption of the most promising fuel-efficiency technologies, the North American Council for Freight Efficiency (NACFE) has partnered with Carbon War Room (CWR) to form the Trucking Efficiency Operation. The Operation's work includes a series of Confidence Reports, of which the report on electronically controlled transmissions is the fourth.
+
+> **Figure — By 2013 diesel fuel costs reached $0.65 per mile, costing the industry more per annum than the combined costs of wages and benefits for the drivers.**
+> Type: photograph
+> Axes: not applicable
+> Series: not applicable
+> Values: not applicable
+> Notes: Decorative photograph showing a truck driving on a highway at sunset with a "Trucking Efficiency" logo overlaid.
+
+## Definitions
+
+A clear and commonly-understood set of terms is critical, as two types of electronically controlled transmissions are available to the industry today—automated manuals and automatics. Technically, the term "automatic" is reserved for torque converter hydraulic automatic transmissions, while "automated manual" (commonly abbreviated as AMT) is the term for a mechanical transmission that was automated by adding computers, sensors, and actuators to the shift forks and clutch.
+
+However, many people use the term "automatic" to refer to any transmission that has some degree of electronic control, including what are properly termed "automated manuals." This can lead to some confusion, as it erases the actual distinctions between the different transmissions. Therefore, for the purposes of this report, the term "automated manual transmissions" refers consistently to manual gearboxes that have their clutch actuation and gear shifts electronically controlled, while the term "automatic transmissions" refers only to those transmissions which feature a torque converter and planetary gearing with disc packs gear changes—what are now often called "fully automatics" by the industry. When the two types of transmissions are referred to collectively, the term "electronically controlled" is used.
+
+## METHODOLOGY
+
+Along with a technical overview of available technologies, the report's conclusions were generated through a series of interviews with transmission manufacturers, vehicle OEMs that integrate automated manual and/or automatic transmissions, and fleet owners that use these transmissions. In total, Trucking Efficiency conducted confidential interviews, either in-person or over the phone, with all 5 transmission manufacturers, 5 truck manufacturers, and 19 large fleet owners, all of whom had some experience with automated manual transmissions. Finally, medium and smaller fleets were surveyed about their perceptions of and experiences with the various transmission options via an online collaboration with the Michelin Fleet Forum. In total 59 fleets participated in that survey, of which 29 had first-hand knowledge with electronically controlled transmissions.
+
+### Trucking Efficiency Confidence Reports to date:
+
+1. Tire Pressure Technologies (August 2013)
+2. 6x2 Axle Systems (January 2014)
+3. Idle Reduction Technologies (June 2014)
+4. Electronically Controlled Transmissions (December 2014)
+
+Visit www.truckingefficiency.org to download these and other reports
 
 <!-- page: 6 -->
-Executive Summary (Part 2).
+
+TRANSMISSIONS EXECUTIVE SUMMARY
+
+> **Figure — (Photographs of transmission hardware and gear selectors)**
+> Type: photograph
+> Axes: not applicable
+> Series: not applicable
+> Values: not applicable
+> Notes: Photographs showing transmission components and Volvo gear selectors/dashboards.
+
+## Findings
+
+The report finds that fleets should expect to see an average 1-3% improvement in fuel economy when using automated manuals, and potentially higher gains from automatics in certain high-shifting duty cycles. With fuel costs of $0.65/mile, and an average 120,000 miles driven per year, a 3% increase in efficiency represents savings of $2,300/year per truck. Considering that about 22.38 pounds of CO2 are released for every gallon of diesel burned, at $4.00/gallon this represents nearly 13,000 pounds (5.8 metric tons) of greenhouse gas emissions per truck per year, that could be profitably avoided through the adoption of electronically controlled transmissions.
+
+Actual results will vary depending on duty cycle, the capability of the driver, and how well the driver has been trained to operate a truck with an electronically controlled transmission. Granted, the very best drivers will likely already be achieving similar fuel economies with manual transmissions as to those most drivers will get from electronically controlled systems. But since the majority of drivers will not be the very best drivers, these systems will offer overall gains to a fleet, and moreover will reduce the variability in fuel economy that occurs from one driver to the next using manuals, thereby reducing some uncertainty in operating costs.
+
+However, while the mission of the Trucking Efficiency Operation is to promote such fuel economy gains, this Confidence Report finds that fuel savings are not the only significant incentive for considering electronically controlled transmissions today. Fleets are specifying these transmissions because they improve driver recruitment and retention—opening the pool of available drivers significantly, encouraging drivers to sign on with a certain fleet, and helping to retain those drivers once hired. This is because trucks with electronically controlled transmissions are easier (less tiring) to drive, and many younger people have no prior experience with manual transmissions. Finally, such systems improve safety, as there is one less thing that can distract a driver from the road in front of them.
+
+Along with these benefits, the Confidence Report's research and interviews uncovered some key challenges which still stand in the way of the adoption of electronically controlled transmissions. Above all, the fact that the upfront cost of AMTs is anywhere from $3,000 to $5,000 more than for manual transmissions. Other challenges include potentially increased maintenance costs, lowered resale values, and the added overall complexity of specifying a truck with an electronically controlled transmission, as many other features will need to be considered and perhaps specified differently than they were in the past in order to ensure that a fleet is seeing the available benefit from the transmission. All of these barriers are addressed in more detail in the report.
+
+This report is timely in its focus as the industry is at a tipping point with regards to the dominant transmission technology. Since the dawn of trucking, the vast majority of transmissions have been manual, even for decades after electronically controlled transmissions were invented and became widely adopted in passenger vehicles. But in the last five years, the adoption of automated manual transmissions has accelerated rapidly, from 25% to 70%, of new tractors purchased, depending on the truck builder. Moreover, automatic transmissions, which until recently were predominately used by medium-duty vehicles or duty cycles with frequent starts-and-stops (like municipal buses), are now available in models appropriate for heavy-duty long-haul fleets.
+
+However, this increase in adoption by no means suggests that the entire industry is changing to automated shifting, whether due to lingering concerns about the technology's performance or a fear that its costs will outweigh any value it offers to a fleet's operations. This Confidence Report assesses both performance and cost, aiming to provide fleets with a comprehensive understanding of the benefits and challenges of electronically controlled transmissions, as well as best practices for adoption.
+
+> **Figure — Fleets should expect to see an average 1-3% fuel economy improvement, as well as lower driver turnover, which in turn reduces recruiting and training costs.**
+> Type: callout box / graphic
+> Axes: not applicable
+> Series: not applicable
+> Values: not applicable
+> Notes: Red callout circle containing text summarizing key findings.
 
 <!-- page: 7 -->
 Executive Summary (Part 3).
@@ -27,7 +88,45 @@ Executive Summary (Part 3).
 > Notes: Confidence rating low to high.
 
 <!-- page: 8 -->
-Executive Summary (Part 4).
+
+## OPERATION TRUCKING EFFICIENCY
+
+Operation Trucking Efficiency is a joint effort between NACFE and Carbon War Room to double the freight efficiency of North American goods movement through the elimination of market barriers to information, demand, and supply.
+
+Worldwide, heavy-duty freight trucks emit 1.6 gigatons of CO2 emissions annually—5.5% of society's total greenhouse gas emissions. These emissions are the result of the trucking sector's dependence on petroleum-based fuels. Truck manufacturing is also a growth market that will likely see up to 328,000 new Class trucks built in 2015. But this growth, though profitable, could result in massive increases in trucking's emissions—unless the trucking sector improves its fuel efficiency as fast as it expands.
+
+With fuel prices still commanding nearly 40% of trucking costs, the adoption of efficiency technologies by all classes of trucks and fleets offers significant cost savings to the sector while reducing emissions. For example, for a typical heavy-duty truck in the United States, a 5% reduction in fuel use gained through improved efficiency offers yearly savings of over $4,000. Technologies capable of conferring such gains are relatively cheap to implement and widely available on the market. Many have the potential to be retrofitted onto existing trucks.
+
+But in spite of the potential cost savings, even the most promising of these technologies are not yet being widely adopted by the North American trucking industry due to the following market barriers:
+
+* **Lack of confidence in the data on efficiency technologies:** New technologies abound, but fleet owners lack comparable, credible, and widely available data proving their potential performances. Often the only existing data are producer claims, in which fleet owners put low trust. Fleet owners worry that savings will be less than promised, and that technologies will negatively impact their operations.
+* **Information is not shared:** When fleets do independently test a technology, the tests are expensive and time-consuming, leading to 18-month average implementation times and low purchase quantities. Fleets tend to test in parallel, rather than sharing their test results or otherwise collaborating in obtaining performance data, resulting in an unnecessary duplication of cost and effort.
+
+This Confidence Report series from Operation Trucking Efficiency was born out of not only the identification of these barriers, but also conversations with the industry, which made it clear that the elimination of these barriers requires a credible and independent source of information on fuel efficiency technologies and their applications. The Confidence Reports aim to serve as the first such source on the market today.
+
+In order to generate confidence on the performance claims of efficiency technologies, Operation Trucking Efficiency, via these reports, is gathering and centralizing the multitude of existing sources of data about the performance results of different technology options when employed in a variety of vehicle models and duty cycles, and making all of that data openly accessible and more easily comparable. Furthermore, we are assessing the credibility of the available data, and providing an industry-standardized ranking of confidence in performance results, including ROI and efficiency gains.
+
+Operation Trucking Efficiency welcomes outside views and new partners in our efforts to help accelerate the uptake of profitable, emission-reducing trucking technologies.
+
+## CARBON WAR ROOM
+
+Carbon War Room is a global nonprofit, founded by Sir Richard Branson and a team of like-minded entrepreneurs, that accelerates the adoption of business solutions that reduce carbon emissions at gigaton-scale and advance the low-carbon economy. The organization focuses on solutions that can be realized using proven technologies under current policy landscapes.
+
+Working collaboratively in sectors where we have proven that profitable emission-reduction opportunities exist, Carbon War Room aims to create well-functioning, high-growth, and low-carbon marketplaces by launching Operations in those sectors. The War Room's current Operations include Maritime Shipping Efficiency, Green Capital for Energy Efficiency in the Built Environment, Renewable Jet Fuels, Smart Island Economies, and Trucking Efficiency.
+
+For more information, please visit www.carbonwarroom.com.
+
+## NACFE
+
+The North American Council for Freight Efficiency drives the development and adoption of efficiency-enhancing, environmentally-beneficial, and cost-effective technologies, services, and methodologies in the North American freight industry by establishing and communicating credible and performance-based benefits. The Council is an effort of fleets, manufacturers, vehicle builders, and other government and non-government organizations coming together to improve North American goods movement.
+
+For more information, please visit www.nacfe.org.
+
+## CONTACT US
+
+To engage with the Trucking Efficiency Operation, please contact Trucking Efficiency Operation Lead Mike Roeth at:
+
+mroeth@carbonwarroom.com or mike.roeth@nacfe.org
 
 <!-- page: 9 -->
 # 1 Introduction

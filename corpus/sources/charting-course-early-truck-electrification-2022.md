@@ -11,7 +11,18 @@ About Us
 Table of Contents
 
 <!-- page: 5 -->
-Executive Summary
+
+# Executive Summary
+
+Truck electrification is critical to reduce the ever-increasing emissions attributed to freight movement in the United States and Canada. In this report, we select the subset of trucks that will be the easiest to electrify using existing technology and assess the infrastructure that will be needed to power these vehicles. We also determine the emissions reductions that would result from early trucking electrification.
+
+We determine that, based on how vehicles are driven today, approximately 65% of medium-duty trucks (MDTs) and 49% of heavy-duty trucks (HDTs) stationed in California and New York are electrifiable, meaning they could be replaced with EVs based on current technology. These vehicles are responsible for about 30% of the vehicle miles traveled by trucks based in the two states. We also explore various charging scenarios for electric trucks and find that they produce dramatically fewer emissions than their internal combustion engine (ICE) counterparts regardless of the time of day they are charged. However, the technological challenges of trucking electrification, including optimizing charge schedules, remain difficult and fleets will likely need support to transition to electric.
+
+Additionally, we find that trucking electrification in compliance with the most stringent electrification regulation in the country, the Advanced Clean Trucks (ACT) regulation in California, would not result in tangible emissions reductions compared with today because demand for freight is projected to increase over the coming decades. As such, rapid electrification of medium- and heavy-duty trucks is essential to prevent emissions from freight from growing over the next decade.
+
+---
+Charting the Course for Early Truck Electrification
+rmi.org / 5
 
 <!-- page: 6 -->
 # Introduction

@@ -2,7 +2,28 @@
 Cover page of the report: "ELECTRIC TRUCKS HAVE ARRIVED: The Use Case for VANS & STEP VANS" (NACFE Run on Less Electric Report).
 
 <!-- page: 2 -->
-Copyright and abstract page.
+
+# RUN ON LESS ELECTRIC REPORT
+
+**ABSTRACT** This report contains information and findings on the three battery electric vans and step vans that took part in NACFE’s Run on Less – Electric (RoL-E) commercial battery electric vehicle production vehicle demonstration. Collectively, the duty cycles for these vans and step vans were highly representative of the overall market segment.
+
+The event included a total of 13 fleets and 13 vehicle models from 13 manufacturers located in eight states or provinces in the US and Canada. However, this report is only focusing on the battery electric vans and step vans segment of the market — a market NACFE believes is 100% electrifiable.
+
+If 100% of the vans and step vans in the US and Canada were electrified, it would require approximately 12,457 gWh of electricity for charging and result in the avoidance of 7,681,707 MT CO2e annually. (e equals carbon dioxide equivalent.)
+
+The Run took place from September 2 through September 19, 2021, with continuous tracking of vehicle parameters of the vehicles via a Geotab device.
+
+> **Figure 1 — Photograph of Mike Roeth**
+> Type: photograph
+> Description: Decorative headshot photograph of Mike Roeth, NACFE Executive Director.
+
+“As recently as five years ago, I would have questioned the feasibility of electrifying North American van and step van fleets. The transition to cost parity happened quicker than most of us expected, and I’m as surprised as many to announce today that the electric market has arrived.”
+
+— **Mike Roeth, NACFE Executive Director**
+
+***
+
+© 2022 North American Council for Freight Efficiency. All rights reserved. The contents of this document are provided for informational purposes only and do not constitute an endorsement of any product, service, industry practice, service provider, manufacturer, or manufacturing process. Nothing contained herein is intended to constitute legal, tax, or accounting advice, and NACFE assumes no liability for use of the report contents. No portion of this report or accompanying materials may be copied, reproduced, or distributed in any manner without express attribution to the North American Council for Freight Efficiency.
 
 <!-- page: 3 -->
 Authors, acknowledgements, contacts, technical advisory committee, and fiscal support page.
@@ -23,10 +44,41 @@ Table of Figures (part 1).
 Table of Figures (part 2).
 
 <!-- page: 9 -->
-Executive Summary title page and acknowledgments.
+
+> **Photograph**
+> Type: photograph
+> Notes: Decorative photograph of a white commercial van on a road with the "Run on Less Electric" logo.
+
+# ELECTRIC TRUCKS HAVE ARRIVED: The Use Case for Vans & Step Vans
+
+This report documents the two step vans and one cargo van that participated in the Run on Less – Electric (RoL-E) demonstration by the North American Council for Freight Efficiency (NACFE), which was conducted in September of 2021. It uses data from the Run, research and interviews with fleets, vehicle manufacturers and other industry experts about this market segment. The report shares key findings for electrifying vans and step vans — a market segment where electric vehicles are a perfect fit.
+
+It includes some basic information about vans and step vans and the size and scope of the market. It looks at duty cycle and charging considerations and presents the benefits and challenges of battery electric vehicles. It includes information on the manufacturers and fleets in the Run and provides details on what metrics were measured. There also is a discussion of total cost of operation and return on investment.
+
+We expect that this work will encourage fleets to explore the deployment of commercial battery electric vehicles (CBEVs) in their operations where they make sense; for manufacturers to improve their products for quicker return on investment; and for others to better support the efforts of the trucking industry to progress the use of CBEVs. Thanks to all of those who contributed to this important work.
+
+Run on Less by NACFE is an ongoing effort by NACFE and RMI. Run on Less – Electric is the third event in the series. The first, in 2017, focused primarily on long-haul, a second, in 2019, on regional haul and this one on CBEVs.
+
+NACFE’s mission is to double the freight efficiency of North American goods movement through the elimination of market barriers to information, demand, and supply. Run on Less is one way to do that, and the plan is to conduct a Run on Less every other year.
+
+### ACKNOWLEDGMENTS
+
+**NACFE Report Team:**
+* **Mike Roeth**, Executive Director, NACFE
+* **Jennifer Wheeler**, Lead Author, Senior Program Manager, NACFE
+* **Rick Mihelic**, Director, Emerging Technologies, NACFE
+* **Kevin Otto**, Electrification Technical Lead, NACFE
+* **David Schaller**, Director, Industry Engagement, NACFE
+* **Yunsu Park**, Director, Engineering, NACFE
+* **John Richardson**, Electrification Consultant, NACFE
+* **Denise Rondini**, Director, Communications, NACFE
+* **Kim Ehrenhaft**, Design Director, NACFE
+
+© 2022 North American Council for Freight Efficiency. All rights reserved. The contents of this document are provided for informational purposes only and do not constitute an endorsement of any product, service, industry practice, service provider, manufacturer, or manufacturing process. Nothing contained herein is intended to constitute legal, tax, or accounting advice, and NACFE assumes no liability for use of the report contents. No portion of this report or accompanying materials may be copied, reproduced, or distributed in any manner without express attribution to the North American Council for Freight Efficiency.
 
 <!-- page: 10 -->
-Sponsors page (Executive Summary section).
+
+[This page contains a list of event title sponsors, event sponsors, and supporter sponsors for Run on Less Electric.]
 
 <!-- page: 11 -->
 # EXECUTIVE SUMMARY – ELECTRIC TRUCKS HAVE ARRIVED: THE USE CASE FOR VANS & STEP VANS

@@ -28,11 +28,38 @@ Table of figures (pages 9 to 10 of the report).
 <!-- page: 10 (unnumbered) -->
 Table of figures (page 10 of the report).
 
-<!-- page: 11 (unnumbered) -->
-Executive summary cover page: "Medium-Duty Electric Trucks—Cost of Ownership".
+<!-- page: 11 -->
 
-<!-- page: 12 (unnumbered) -->
-Executive summary text covering context, methodology, and report goals.
+> **Figure — Graphic Illustration**
+> Type: Illustration of a medium-duty electric box truck plugged into a charging station. Decorative illustration with no data.
+
+# MEDIUM-DUTY ELECTRIC TRUCKS—COST OF OWNERSHIP
+
+Innovation and technological advances in commercial electric trucks are producing technologies and practices that could affect decisive, revolutionary, and potentially disruptive opportunities across the transportation industry. As novel concepts, new applications, and creative modes of behavior reach the market, fleets and manufacturers need information on the benefits, challenges, and risks so that everyone can profit in this evolving landscape. The North American Council for Freight Efficiency (NACFE) believes the first generation of production technologies will perform better and have higher return on investment when fleet managers, manufacturers, and others use insights from NACFE Guidance Reports.
+
+NACFE created this Guidance Report to help fleet owners understand the total cost of ownership (TCO) decision factors for North American medium-duty commercial battery electric vehicles (MD CBEVs). Battery electric technology exists as an option in competition with other powertrains; modern fleet managers must evaluate when and how to add MD CBEVs to their fleet. Also, we expect the multitude of manufacturers, truck builders—both established and start-ups—and component manufacturers to utilize the findings in this report to improve their initial and ongoing product offerings.
+
+© 2018 North American Council for Freight Efficiency. All rights reserved. The contents of this document are provided for informational purposes only and do not constitute an endorsement of any product, service, industry practice, service provider, manufacturer, or manufacturing process. Nothing contained herein is intended to constitute legal, tax, or accounting advice, and NACFE assumes no liability for use of the report contents. No portion of this report or accompanying materials may be copied, reproduced, or distributed in any manner without express attribution to the North American Council for Freight Efficiency.
+
+<!-- page: 12 -->
+
+Currently, these decisions must be made with little long-term field history; CBEVs lack significant historical operational, maintenance, or cost data that would typically support such investment decisions. Yet these unknowns are not stopping fleets from moving forward. Evolving emission regulations have created demand for zero- and near-zero-emission vehicles. At the same time, e-commerce is changing trucking. The rise of online purchases (and returns) has increased “last mile” delivery volume and demand for medium-duty trucks. These issues, combined with potential fuel price volatility, are forcing the industry to pursue emerging technologies.
+
+To support the industry’s adoption of the most promising fuel efficiency technologies, NACFE expanded its role with Guidance Reports—providing information on emerging technologies that may not yet be available in production. Widespread innovation and technological advances are producing technologies and practices that could affect decisive, revolutionary, and potentially disruptive opportunities across the transportation industry. As novel pioneering concepts, new applications, and original modes of behavior reach the market, fleets and manufacturers need information on the benefits, challenges, and risks so that everyone can profit in this evolving landscape.
+
+This Guidance Report on medium-duty electric trucks represents the second in a series that will be released in 2018 and 2019 by NACFE. The first, *Electric Trucks—Where They Make Sense*, was released in May 2018. Subsequent reports will focus on charging infrastructure and the cost of ownership of heavy-duty regional-haul tractors and heavy-duty long-haul electric-based tractors, resulting in five Guidance Reports in the series.
+
+The goals of this Guidance Report are to (1) provide insights on the known and unknown factors affecting the cost of MD CBEVs, (2) provide a foundation for using the NACFE TCO calculator to evaluate MD CBEVs, and (3) provide quality information to make sound business decisions on this emerging technology.
+
+## METHODOLOGIES
+
+This report’s conclusions were generated through interviews of people with firsthand knowledge of MD CBEVs at fleets, original equipment manufacturers (OEMs), industry groups, and agencies. NACFE researched an extensive list of over 300 references with the same diligence and thoughtful processes it uses for all of its Confidence Reports on existing technology. The complete list of references is available in the full report.
+
+NACFE developed a TCO calculator to compare diesel and gasoline truck investments against comparable battery electric trucks. The use of this calculator will support the monetizing of the many factors that exist when operating an electric truck versus a gasoline or diesel one. The calculator is available at www.nacfe.org.
+
+> **Figure — Photographs**
+> Type: Photographs of electric delivery vehicles (Motiv and AmeriPride Services). Decorative photographs with no data.
+> Notes: Image courtesy of Motiv; Image courtesy of AmeriPride Services
 
 <!-- page: 13 (unnumbered) -->
 ## SCOPE OF THIS report
@@ -46,14 +73,82 @@ The report focuses on MD CBEVs currently in production or planned for early prod
 > Values: < 6,000 lbs: Class 1 (< 6,000 lbs) [Light Duty < 10,000 lbs]; 6,001–10,000 lbs: Class 2 [Light Duty < 10,000 lbs]; 10,001–14,000 lbs: Class 3 [Medium Duty 10,001–26,000 lbs]; 14,001–16,000 lbs: Class 4 [Medium Duty 10,001–26,000 lbs]; 16,001–19,500 lbs: Class 5 [Medium Duty 10,001–26,000 lbs]; 19,501–26,000 lbs: Class 6 [Medium Duty 10,001–26,000 lbs]; 26,001–33,000 lbs: Class 7 [Heavy Duty > 26,001 / > 33,000]; > 33,001 lbs: Class 8 [Heavy Duty > 26,001 / > 33,001]
 > Notes: 1. Federal Highway Administration. NORTH AMERICAN COUNCIL FOR FREIGHT EFFICIENCY.
 
-<!-- page: 14 (unnumbered) -->
-Executive summary text covering vehicle configurations, TCO hard/soft costs, and evaluating electric for medium-duty fleets.
+<!-- page: 14 -->
 
-<!-- page: 15 (unnumbered) -->
-Executive summary text covering weight considerations, duty cycles, electric vehicle infrastructure costs, real estate, charging systems, adequate power supply, and business models.
+> **Figure — Photograph**
+> Type: Photograph of a Ryder zero-emission 100% electric step van. Decorative photograph with no data.
+> Notes: Image courtesy of Ryder System Inc.
 
-<!-- page: 16 (unnumbered) -->
-Executive summary text covering battery management and known/unknown factors in cost modeling.
+NACFE’s primary mission is making freight movement more efficient. Therefore, the primary configurations discussed in this report are box trucks and step vans, although the information is also largely relevant to flatbeds, stake-sides, utility trucks, and other configurations. These findings exclude vehicles with fifth wheels and trailers. They also exclude buses and trucks in applications other than goods movement, such as medium-duty refuse trucks, service vehicles, and vehicles like snowplows.
+
+This report compares the TCO of electric trucks to diesel- and gasoline-powered alternatives. NACFE concludes that these are the most pertinent comparisons facing medium-duty fleets. Other alternative fuel choices exist but are outside the scope of this report.
+
+TCO is determined by the relevant direct and indirect costs; known and estimated cost information is divvied into buckets directly linked to manufacturing or diffused in overhead. NACFE employed the terms “hard costs” and “soft costs” in an earlier Guidance Report. Put simply, hard costs are consistently tracked and directly measurable; soft costs are less capable of granular tracking, obscured deep in overhead, or not included. Some soft costs are generally known, whereas others are less certain. Soft costs can also be positive (monetized benefits of electric trucks) or negative (costs). It is easy to avoid change and overestimate the risks to negative costs when considering something as strikingly new as an electric truck over a diesel or gas one.
+
+## EVALUATING ELECTRIC FOR YOUR MEDIUM-DUTY FLEET
+
+The breadth of Class 3 through Class 6 duty cycles is significant. Based on vocation, medium-duty trucks have unique duty cycles influenced by their location, customers, truck type, and varying fleet business models. However, common factors make this class of vehicles more attractive for battery electric technology, at least in the short term.
+
+Medium-duty fleets typically operate from a fixed starting and return location, for example. These vehicles tend to be located in urban areas and have predictable daily mileage and stop-and-go driving patterns.
+
+Medium-duty vehicles with one-shift-per-day operations offer the most straightforward application for battery electric vehicles; as trucks sit idle for long enough periods of time, they can be charged at cost-effective rates and with fewer infrastructure demands. The operational complexity increases as the number of duty shifts increases. Remote charging or additional vehicles may be required for three-shift-per-day operations because there is little or no downtime between shifts.
+
+<!-- page: 15 -->
+
+Weight is not typically a factor when evaluating the fuel source for medium-duty vehicles. Both fleet and OEM interviews indicated that most medium-duty vehicles cube out before overloading becomes a constraint. However, NACFE did identify some weight-sensitive medium-duty applications, such as linen, paper, and beverage delivery.
+
+The duty cycles for medium-duty trucks have commonalities that make them attractive for battery electric technology, such as:
+• Low daily average speeds (< 35 mph)
+• Low average drive time (< 2.75 hours per day)
+• Predictable daily distances
+• Stop-and-go driving patterns
+• Fixed start and return locations, often near urban areas
+
+## ELECTRIC VEHICLE INFRASTRUCTURE COSTS
+
+Although trucks tend to get the brunt of media attention, the infrastructure for charging electric trucks is just as important to consider, especially when doing a TCO analysis. Because diesel- and gasoline-powered trucks have fueling infrastructure in place—or take advantage of public fueling stations—performing an equivalent cost analysis can be complicated. An inability or unwillingness to consider the infrastructure costs of diesel and gasoline trucks may bias the numbers in favor of internal combustion vehicles.
+
+Buying an electric truck involves significant planning, particularly compared to diesel or gasoline trucks. A major factor in battery electric truck operation is the need to charge the vehicle. Whereas diesel- and gasoline-based trucks may travel for days between fueling, MD CBEVs will need to be partially or fully charged after or during a shift. Significant infrastructure will be required, because electric charging systems are not as prevalent—or as standardized—as oil-based fueling stations.
+
+Electric vehicle infrastructure costs can vary widely depending on a range of factors. Typically, electric fleets require (1) dedicated time and real estate, (2) a charging system, (3) an adequate power supply, and (4) a battery management system. The needs and related costs generally multiply with the number of electric vehicles (a future report will address the charging infrastructure).
+
+### REAL ESTATE
+
+The footprint of individual charging stations is fairly minimal. However, there are operational implications when a vehicle must be colocated with charging equipment for an extended period of time to allow for charging. The ramifications are that specific parking spots or warehouse docks need to be dedicated to a vehicle for the time it takes to charge.
+
+### CHARGING SYSTEMS
+
+Getting electricity from the meter to a vehicle requires a connector. There are several automotive-based charging systems today, but the market has not yet evolved to any one standard. The reality is that trucks are being developed concurrently with charging systems. Both wired and wireless charging options are being explored, as are plugs, overhead, and in-ground conductive charging.
+
+Although extreme fast charging (XFC) has been cited as necessary for the rapid adoption of personal-use electric cars, the importance of XFC in the medium-duty vehicle class is still unknown. Importantly, the rate of charge can affect the cost of charging equipment, infrastructure, and electricity.
+
+### ADEQUATE POWER SUPPLY
+
+If a facility doesn’t have adequate power supply from a utility provider, additional grid work may be needed. Other “behind the meter” solutions also exist, such as on-site battery storage and solar- or wind-power generation. One of the benefits of electricity is that it can be produced, stored, and delivered in many ways.
+
+Unlike the well-established business models for diesel and gasoline fueling stations, the way charging systems are to be financed, owned, and operated is open to significant innovation. Charging system business models may include utilities, vehicle OEMs, third-party operators, site owners, municipalities, and others in addition to the fleet operator. Charging systems may be purchased outright, leased, rolled into the cost of electricity or the cost of the vehicle, or financed through other new approaches.
+
+<!-- page: 16 -->
+
+### BATTERY MANAGEMENT
+
+In addition to battery factors such as useful life, range, weight, cost, and safety, NACFE identified two key battery behaviors that fleets should understand: charging speed and battery cell balancing.
+
+The speed at which lithium-ion batteries recharge depends on their level of depletion (i.e., the state of charge). Smart charging capabilities can simplify charging system operations and improve battery life, furthering opportunities to reduce costs.
+
+Battery packs comprise hundreds of individual battery cells, each with their own “behavior.” Performance typically is defined by the worst-performing individual cell. Degradation occurs over time but is not uniform.
+
+Fleets can minimize downtime and extend battery life through established battery management practices and planning.
+
+## KNOWN AND UNKNOWN FACTORS IN COST MODELING
+
+Because the field history is minimal, TCO cost modeling for battery electric vehicles involves a number of projections, estimates, and guesses. NACFE has identified 20 generally unknown factors concerning modern fleets.
+
+Overwhelmingly, the uncertainties come from insufficient field data to establish a baseline for comparison against alternative truck types. In general, the lack of historical information makes TCO more difficult to calculate.
+
+> **Figure — Photograph**
+> Type: Photograph of an electric Mitsubishi Fuso truck connected to a charging station. Decorative photograph with no data.
+> Notes: Image courtesy of iStock by Getty Images
 
 <!-- page: 17 (unnumbered) -->
 > **Figure ES2 — Unknown Factors in Cost Modeling for Medium-Duty Electric Trucks**
@@ -63,20 +158,228 @@ Executive summary text covering battery management and known/unknown factors in 
 > Values: MARKET ISSUES: Predicting e-commerce, Experience dilemma, Vehicle life, Residual value of electric trucks, Residual value of diesel and gasoline baseline, Vehicle recycling/salvage, Diesel and gasoline fuel prices; BATTERY ISSUES: Maintenance and repair, Fire, Raw materials, Weight, Battery life, range, replacement, Battery second life, Battery climate sensitivity, High voltage security; REGULATORY ISSUES: Zero-emission zone mandate, Incentives, grants, vouchers, subsidies, tax breaks; POWER ISSUES: Energy sourcing, Electric grid readiness, Scaling
 > Notes: NORTH AMERICAN COUNCIL FOR FREIGHT EFFICIENCY
 
-<!-- page: 18 (unnumbered) -->
-Executive summary text covering uncertainties, total cost of ownership steps, cost risk, and cost calculators.
+<!-- page: 18 -->
 
-<!-- page: 19 (unnumbered) -->
-Executive summary text covering a lesson from diesel locomotives, historical technological changes, and quotes from Scott Phillippi (UPS).
+Many of the uncertainties are accompanied by opportunities for innovation and growth:
 
-<!-- page: 20 (unnumbered) -->
-Executive summary text covering conclusions and recommendations.
+• The future for medium-duty trucks to facilitate e-commerce is promising, but unknown. As demand for near-instant delivery increases, local delivery fleets may increase in size.
+• Emission regulations will force manufacturers to produce viable alternative technology platforms and encourage purchases of lower-emission vehicles. However, zero-emission mandates may apply only to specific municipalities, regions, or states.
+• It is difficult to predict future diesel and gasoline prices. However, politics, conflicts, innovation, natural disasters, and economics all play into oil pricing, whereas electricity-based vehicles are not tied to the economics of a single energy source.
+• Insufficient information exists to establish a baseline period of ownership or an expected vehicle life span. But it is reasonable to assume that battery electric vehicles, if they are more reliable, may lead to longer ownership periods.
 
-<!-- page: 21 (unnumbered) -->
-Executive summary text covering the full report table of contents overview.
+## TOTAL COST OF OWNERSHIP
 
-<!-- page: 22 (unnumbered) -->
-Executive summary text covering NACFE details, Rocky Mountain Institute details, and "Get Involved" contact information.
+When deciding whether to replace old technology on a vehicle platform, there are four steps to calculate the cost of the life-cycle replacement:
+
+1. First, identify costs that can directly carry over from prior designs. In the case of CBEVs, tires or headlamps may be the same for both electric and diesel vehicle designs.
+2. Second, define where costs will vary only slightly; these can be estimated as a percentage change from the known prior costs. For example, brake replacement parts and labor costs might be expected to be less on electric vehicles because of regenerative braking. So, the costs would be the same but would occur less frequently.
+3. Third, identify costs that must be projected using known sources rather than a historical baseline. For a battery electric truck, you might use the maintenance costs of an electric motor from another vehicle or machine type as a reference point.
+4. After the first three numbers are calculated, educated guesses come into play. A key example might be estimating the residual value of battery electric vehicles in 10 or 20 years or estimating the market for used batteries.
+
+Every value used in a TCO analysis includes risk. Where parts, warranty, maintenance, or disposal costs are well established, the risk is less. When dealing with new technologies, the risk is greatest due to the large number of unknowns. This is especially true with medium-duty battery electric trucks, where limited long-term field data exists. These risk values can be quantified in the cost groupings to provide an estimated range of possible total cost of ownership for a vehicle system.
+
+## COST CALCULATORS
+
+In preparing this report, NACFE surveyed a number of publicly available calculators and tools to help manufacturers measure TCO. About a dozen calculators, ranging from simple to complex, are highlighted in an appendix in the full report.
+
+NACFE considered the strengths and weaknesses of each calculator in developing its MD CBEV TCO calculator for comparing diesel and battery electric vehicles. The NACFE TCO calculator is intended to compare investment in one or several diesel- or gasoline-powered baseline trucks against an equivalent battery electric alternative. It accounts for the following criteria:
+
+• System scope
+• Duty cycle
+• Battery factors
+• Incentives (e.g., grants, rebates, and tax breaks)
+• Charging infrastructure
+• Residual value
+• Cash, lease, and loan options
+• Fuel and energy costs
+• Maintenance costs
+• Equivalent highway trust fund costs
+• Other indirect cost factors
+
+The downloadable calculator developed by NACFE is available at www.nacfe.org.
+
+> **Figure — Graphic Illustration**
+> Type: Decorative illustration of a delivery truck and eco-friendly leaves. Decorative graphic with no data.
+
+<!-- page: 19 -->
+
+## A LESSON TO BE LEARNED FROM DIESEL LOCOMOTIVES
+
+There are a number of parallels between the dieselization of locomotive engines, which primarily took place in the 1940s and 1950s, and today’s transition to CBEVs. For example, Jeffrey Schramm of Lehigh University documented one locomotive freight operator during this transition period. His case study highlights that simply substituting the new diesel-electric locomotive for the tried-and-true coal-steam locomotive was not a recipe for being a successful freight competitor. Fleets that adapted to optimize their operations for the attributes of the new diesel-electric technology were ultimately better positioned for success.
+
+> “The Lehigh Valley initiated dieselization to save money and effect higher operating efficiencies, but the change in motive power did not appreciably change the way that the railroad purchased locomotives or operated until well after complete dieselization was achieved. The railroad simply substituted diesels for steam locomotives and did not utilize the new motive power to reshape dramatically their operations. The railroad integrated diesels into the existing system instead of rebuilding the system around their different capabilities. The reasons for this failure to utilize fully the new diesel locomotive are many but include operational, labor, and business practices. The Lehigh Valley, while adopting a new technology, did not change its corporate culture or operating philosophy. In the broader historical context, this is a study of how large organizations built around a technological system, deal with the introduction of radically new technologies.” ^1
+
+Revolutionary technological change in freight has occurred many times in the past, such as wagon trains migrating to steam locomotives, the introduction of the internal combustion engine in urban and rural truck freight hauling, the dieselization of freight train services, the introduction of jet engine overnight freight transport, and the introduction of digital engine control modules.
+
+Electrification of freight trucks is just starting. Whether it revolutionizes the industry will depend on a number of factors, many of which are uncertain at this point in time, but the historical example of dieselization of locomotives can highlight how quickly significant changes can occur in the freight hauling space.
+
+---
+
+^1 Jeffrey Wilfred Schramm, *Black Diamonds No More: A Technological History of the Dieselization of the Lehigh Valley Railroad*, master’s thesis, Lehigh University, 1995; http://preserve.lehigh.edu/cgi/viewcontent.cgi?article=1349&context=etd.
+
+> “First, we are nearing upfront cost parity for MD electric trucks, and the total cost of ownership will be lower. Second, these powertrains will operate more efficiently, and third, with zero on-road emissions, quiet operation, and the cool technology employed, these trucks engage and excite employees, knowing they’re working for a company with a greater purpose.”
+> 
+> —Scott Phillippi, Senior Director of Maintenance and Engineering, UPS
+
+> **Figure — Photographs**
+> Type: Photographs: portrait of Scott Phillippi; UPS electric truck (Thor Trucks); DHL electric van. Decorative photographs with no data.
+> Notes: Image courtesy of Thor Trucks; Image courtesy of DHL
+
+<!-- page: 20 -->
+
+> **Figure — Graphic Illustration**
+> Type: Illustration of an electric medium-duty truck charging at an urban charging station. Decorative illustration with no data.
+
+## CONCLUSIONS AND RECOMMENDATIONS
+
+There are a large number of knowns and unknowns that influence the total cost of ownership for medium-duty commercial battery electric vehicles. More miles of fleet use are needed to predict performance, maintenance costs, residual markets, and other key factors with confidence.
+
+Emission rules, the growth of e-commerce, and other factors will continue to change trucking. OEMs and fleets will be challenged to meet increasing mandates on acceptable economic terms. Even so, CBEVs are a viable alternative for many operations and applications. The diversity of companies that could benefit from the electric truck marketplace may give the industry inertia that prior innovations didn’t have. Because CBEVs are not constrained to a single source of fuel, their development should not be affected by political and economic storms that can hinder internal combustion vehicles.
+
+CBEVs are no longer speculation. They are clearly entering the North American marketplace, with every major existing OEM and a number of new ones introducing products. Although they are not the solution for every market, they are a viable alternative for many urban operations with reasonably predictable daily ranges and return-to-base operations that permit economical overnight charging.
+
+Fleets choosing electric trucks today will get on the learning curve ahead of those that wait. Early adopters will expose flaws and omissions that OEMs and charging system suppliers will correct. They will validate or dismiss CBEV claims. They will also learn how to optimize their operations to make the most of electric vehicles for improving their company’s bottom-line financials. As CBEVs improve, these early adopters will be better positioned to rapidly take advantage of the improvements, and their experiences will drive innovation.
+
+<!-- page: 21 -->
+
+## THE FULL REPORT
+
+The full report is available at www.nacfe.org and includes 318 references; a robust, current, relevant bibliography of CBEV works; 173 figures; and 28 NACFE graphics, of which 23 are new. See the Table of Contents below for more information on the full report:
+
+1 Table of Contents 3  
+2 Table of Figures 7  
+3 Executive Summary 11  
+4 Introduction 23  
+5 Scope 24  
+6 NACFE’s Mission 24  
+7 Report Methodology 25  
+8 Medium-Duty Market Defined 25  
+8.1 Representative Duty Cycles 26  
+8.1.1 One-Shift-Per-Day Vehicle Duty Cycles 26  
+8.1.2 Two-Shift-Per-Day Vehicle Duty Cycles 27  
+8.1.3 Three-Shift-Per-Day Duty Cycles 27  
+8.1.4 Representative Duty Cycles 28  
+8.1.5 Baseline Diesel and Gas Vehicles 29  
+9 Charging Infrastructure ROI and Cost Modeling 29  
+9.1 Charging System Overview 30  
+9.2 Battery Charging 41  
+9.2.1 Battery Charging Speeds 41  
+9.2.2 Battery Cell Balancing 42  
+9.3 Charging Infrastructure Costs and Business Models 45  
+9.3.1 Charging Station Business Models 45  
+9.3.2 Electricity Business Models 46  
+9.3.3 Charging System Suppliers 46  
+10 Knowns & Unknowns for Medium-Duty CBEV Cost Modeling 46  
+10.1.1 Predicting E-Commerce 47  
+10.1.2 Experience Dilemma 52  
+10.1.3 Vehicle Life 54  
+10.1.4 Residual Value of Electric Trucks 54  
+10.1.5 Residual Value of Diesel and Gasoline Baselines 57  
+10.1.6 Zero-Emission Mandates 57  
+10.1.7 Incentives, Grants, Vouchers, Subsidies, and Tax Breaks 61  
+10.1.8 Maintenance and Repair 64  
+10.1.9 Fire 66  
+10.1.10 Raw Materials 70  
+10.1.11 Weight 76  
+10.1.12 Battery Life, Range, and Replacement 77  
+10.1.13 Battery Second Life 79  
+10.1.14 Battery Climate Sensitivity 81  
+10.1.15 Vehicle Recycling/Salvage 83  
+10.1.16 Energy Sourcing 83  
+10.1.17 Electrical Grid Readiness 86  
+10.1.18 Scaling 87  
+10.1.19 Diesel and Gasoline Fuel Prices 88  
+10.1.20 High Voltage Safety 89  
+11 TCO and Emissions Calculators 89  
+11.1 Capital Investment Comparison Methods 93  
+11.2 NACFE TCO Calculator Background 93  
+11.3 System Scope 94  
+11.4 Duty Cycle 96  
+11.5 Battery Factors 96  
+11.6 Grants, Incentives, Rebates, Tax Breaks, etc. 99  
+11.7 TCO Calculator Charging Infrastructure 99  
+11.8 Residual Value 99  
+11.9 Cash, Lease, or Loan 100  
+11.10 Fuel and Energy Costs 100  
+11.11 Maintenance Costs 101  
+11.12 Equivalent Highway Trust Fund Costs 101  
+11.13 Other Indirect Cost Factors 101  
+11.14 Thoughts on Mixed Technology Fleets 102  
+11.15 Net Present Value 102  
+12 Historical Perspective on Diffusion of Innovations 103  
+13 Electric Technology Timing 108  
+14 Summary Findings 110  
+15 Recommendations 112  
+16 Bibliography 114  
+17 Appendix A: MD CBEV Products and Relevant Others in Production or Near Production 137  
+17.1.1 Arrival 137  
+17.1.2 BYD 137  
+17.1.3 Chanje 138  
+17.1.4 Chevrolet 138  
+17.1.5 CityFreighter 138  
+17.1.6 Daimler 139  
+17.1.7 DHL 140  
+17.1.8 E-FORCE 141  
+17.1.9 Einride 141  
+17.1.10 Ford 142  
+17.1.11 Isuzu 142
+
+<!-- page: 22 -->
+
+17.1.12 Lightning Systems 143  
+17.1.13 Lion Electric Co. 145  
+17.1.14 MAN 145  
+17.1.15 Mitsubishi Fuso 146  
+17.1.16 Motiv 146  
+17.1.17 Renault 148  
+17.1.18 Thor 149  
+17.1.19 Volkswagen (Traton) 149  
+17.1.20 Volvo FL 150  
+17.1.21 Workhorse 151  
+17.1.22 Wrightspeed 152  
+17.1.23 XING Mobility 153  
+17.1.24 Zeem Solutions 154  
+18 Appendix B: Charging Infrastructure Suppliers 155  
+18.1 ABB 155  
+18.2 ChargePoint 155  
+18.3 Chateau Energy Solutions 155  
+18.4 ClipperCreek 156  
+18.5 Eaton 156  
+18.6 EV Connect 156  
+18.7 EVgo 156  
+18.8 GE 156  
+18.9 Rhombus Energy Solutions 156  
+18.10 Siemens 156  
+18.11 Tritium 156  
+19 Appendix C: Diesel Product Baselines 158  
+20 Appendix D: Calculators 159  
+20.1 CARB 159  
+20.2 EPA Greenhouse Gas Equivalencies Calculator 159  
+20.3 BSR Fuel Sustainability Tool 160  
+20.4 Argonne National Laboratory GREET 162  
+20.4.1 GREET 2012 Excel Version 162  
+20.4.2 GREET.NET 2017 Version 164  
+20.5 Argonne AFLEET Tool 166  
+20.6 ACT Research Truck Fuel Calculator 169  
+20.7 NREL Battery Second-Use Repurposing Cost Calculator 170  
+20.8 NREL Battery Lifetime Analysis and Simulation Tool 172  
+
+## NACFE
+
+The North American Council for Freight Efficiency (NACFE) is a nonprofit organization dedicated to doubling the freight efficiency of North American goods movement. NACFE operates as a nonprofit in order to provide an independent, unbiased research organization for the transformation of the transportation industry. Data is critical and NACFE is proving to help the industry with real-world information that fleets can use to take action. In 2014, NACFE collaborated with Carbon War Room, founded by Sir Richard Branson and now a part of Rocky Mountain Institute (RMI), to deliver tools and reports to improve trucking efficiency. These reports include a series of Confidence Reports that detail the solutions that exist, highlight the benefits and consequences of each, and deliver decision-making tools for fleets, manufacturers, and others. As of early 2018, NACFE and RMI have completed 16 such reports covering nearly all the 85 technologies available.  
+www.nacfe.org
+
+## ROCKY MOUNTAIN INSTITUTE
+
+Rocky Mountain Institute (RMI)—an independent nonprofit founded in 1982—transforms global energy use to create a clean, prosperous, and secure low-carbon future. It engages businesses, communities, institutions, and entrepreneurs to accelerate the adoption of market-based solutions that cost-effectively shift from fossil fuels to efficiency and renewables. RMI has offices in Basalt and Boulder, Colorado; New York City; Washington, D.C.; and Beijing.  
+www.rmi.org
+
+## GET INVOLVED
+
+Trucking Efficiency is an exciting opportunity for fleets, manufacturers, and other trucking industry stakeholders.
+
+Learn more at: www.nacfe.org  
+Or contact: Mike Roeth at mike.roeth@nacfe.org
 
 <!-- page: 23 (unnumbered) -->
 

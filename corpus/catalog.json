@@ -52,7 +52,7 @@
       "EPA PM/NOx emissions progress by year, 1988-2025+ (Figure 6)",
       "ICCT heavy-duty truck CO2 emissions progress by vehicle segment, 2010-2027 (Figure 7)"
     ],
-    "token_count": 47180,
+    "token_count": 51276,
     "ingested": "2026-07-28",
     "ingest_model": "gemini-3.5-flash-lite"
   },
@@ -121,7 +121,7 @@
       "Per-depot estimated total power/energy needs if fully electrified",
       "Electric DEPOT Bootcamp session attendance"
     ],
-    "token_count": 90820,
+    "token_count": 96967,
     "ingested": "2026-07-28",
     "ingest_model": "gemini-3.5-flash-lite"
   },
@@ -194,7 +194,7 @@
       "Dashboard metrics methodology across all four powertrains",
       "Example dashboard charts: weather, distance vs. state of charge, speed bands, gross vehicle weight, elevation, truck activity breakdown, fuel efficiency"
     ],
-    "token_count": 70416,
+    "token_count": 85587,
     "ingested": "2026-07-28",
     "ingest_model": "gemini-3.5-flash-lite"
   },
@@ -268,7 +268,7 @@
       "GPS-referenced digital elevation/terrain analysis by deployment",
       "Data validation methodology and technology-specific data-quality considerations"
     ],
-    "token_count": 304861,
+    "token_count": 321412,
     "ingested": "2026-07-28",
     "ingest_model": "gemini-3.5-flash-lite"
   },
@@ -335,7 +335,7 @@
       "Per-duty-cycle cost-per-mile breakdowns (fuel, maintenance, insurance, capital)",
       "Pre-analysis checklist for fleets computing their own bespoke TCO"
     ],
-    "token_count": 126420,
+    "token_count": 134910,
     "ingested": "2026-07-28",
     "ingest_model": "gemini-3.5-flash-lite"
   },
@@ -391,7 +391,7 @@
       "Per-vehicle energy demand and charger-cost tables by charging scenario",
       "Charger hardware+install cost assumption table ($10k-$222k by charger type)"
     ],
-    "token_count": 13100,
+    "token_count": 13545,
     "ingested": "2026-08-01",
     "ingest_model": "gemini-3.5-flash-lite"
   },
@@ -451,7 +451,7 @@
       "OEM battery/range/price comparison table for available electric box trucks",
       "Diesel-vs-electric fuel cost comparison calculator table"
     ],
-    "token_count": 29289,
+    "token_count": 36221,
     "ingested": "2026-08-02",
     "ingest_model": "gemini-3.5-flash-lite"
   },
@@ -511,7 +511,7 @@
       "OEM production-tractor spec comparison table (battery, range, charge time)",
       "Diesel-vs-electric TCO comparison table"
     ],
-    "token_count": 59718,
+    "token_count": 63377,
     "ingested": "2026-08-01",
     "ingest_model": "gemini-3.5-flash-lite"
   },
@@ -567,7 +567,7 @@
       "SOC/speed/distance dashboard data per fleet",
       "TCO and payback comparison figures"
     ],
-    "token_count": 27244,
+    "token_count": 27520,
     "ingested": "2026-08-03",
     "ingest_model": "gemini-3.5-flash-lite"
   },
@@ -624,7 +624,7 @@
       "Per-fleet vehicle spec tables",
       "Lessons-learned infographic (Figure ES6)"
     ],
-    "token_count": 30650,
+    "token_count": 31998,
     "ingested": "2026-08-03",
     "ingest_model": "gemini-3.5-flash-lite"
   },
@@ -760,7 +760,7 @@
       "CBEV-vs-diesel parity timeline matrices for Class 3-6 and Class 7/8",
       "10 fleet-concerns point-counterpoint summary table"
     ],
-    "token_count": 55367,
+    "token_count": 72887,
     "ingested": "2026-08-02",
     "ingest_model": "gemini-3.5-flash-lite"
   },
@@ -815,7 +815,7 @@
       "10-step charging implementation checklist",
       "Appendix directory of Level 2 EVSE 19.2kW+ providers"
     ],
-    "token_count": 37972,
+    "token_count": 42029,
     "ingested": "2026-08-03",
     "ingest_model": "gemini-3.5-flash-lite"
   },
@@ -917,7 +917,7 @@
       "DOE fuel-cell cost targets ($/kW) by year",
       "Timeline of federal/state ZEV regulations and incentives"
     ],
-    "token_count": 51716,
+    "token_count": 54284,
     "ingested": "2026-08-03",
     "ingest_model": "gemini-3.5-flash-lite"
   },
@@ -972,7 +972,7 @@
       "Per-company intermodal container/chassis/tractor counts and emissions goals",
       "Rail vs. truck emissions and market-share comparison figures"
     ],
-    "token_count": 49641,
+    "token_count": 58888,
     "ingested": "2026-08-03",
     "ingest_model": "gemini-3.5-flash-lite"
   },
@@ -1023,7 +1023,7 @@
       "Unknown-factors-in-cost-modeling diagram (market/battery/regulatory/power issues)",
       "Charging system connector, cost, and business-model comparisons"
     ],
-    "token_count": 95094,
+    "token_count": 101976,
     "ingested": "2026-08-03",
     "ingest_model": "gemini-3.5-flash-lite"
   },
@@ -1075,7 +1075,7 @@
       "Fleet operational experience / vehicle-count tables by alt-fuel type (fuel cell, CBEV, CNG, LNG, propane, hybrid)",
       "Bridge Technologies to Future roadmap diagram"
     ],
-    "token_count": 81953,
+    "token_count": 87658,
     "ingested": "2026-08-03",
     "ingest_model": "gemini-3.5-flash-lite"
   },
@@ -1132,7 +1132,7 @@
       "Regression model of MPG impact by condition (wind, temperature, weight, elevation)",
       "Tractor/trailer specification summary by fleet"
     ],
-    "token_count": 30143,
+    "token_count": 30706,
     "ingested": "2026-08-03",
     "ingest_model": "gemini-3.5-flash-lite"
   },
@@ -1204,7 +1204,7 @@
       "Daily telematics dashboards (miles, state of charge, charging rate, energy use)",
       "18-episode Stories from the Road video/topic index"
     ],
-    "token_count": 40422,
+    "token_count": 49615,
     "ingested": "2026-08-03",
     "ingest_model": "gemini-3.5-flash-lite"
   },
@@ -1268,7 +1268,7 @@
       "Directory of commercial electric vehicle depot case examples (Forum Mobility, WattEV, TeraWatt, and more)",
       "US National Zero-Emission Freight Corridor Strategy phase maps"
     ],
-    "token_count": 42566,
+    "token_count": 47220,
     "ingested": "2026-08-03",
     "ingest_model": "gemini-3.5-flash-lite"
   },
@@ -1329,7 +1329,7 @@
       "Regression model of MPG predictors (weight, speed, stops, terrain, wind)",
       "Daily results dashboard (miles, gallons/dollars saved, deliveries, payload) by fleet"
     ],
-    "token_count": 33667,
+    "token_count": 34475,
     "ingested": "2026-08-03",
     "ingest_model": "gemini-3.5-flash-lite"
   },
@@ -1468,7 +1468,7 @@
       "NACFE fleet survey results on idle-technology usage, preferred solutions, annual idle percentage, and ROI",
       "Matrix mapping energy sources (diesel, battery, shore power, off-board HVAC) to the idling benefits each addresses"
     ],
-    "token_count": 38687,
+    "token_count": 44131,
     "ingested": "2026-08-05",
     "ingest_model": "gemini-3.5-flash-lite"
   },
@@ -1515,7 +1515,7 @@
       "Weight Reduction Options tables for tractors (Figures 19a/19b) and trailers (Figure 24) listing lbs. saved per component",
       "Lightweighting price-category breakdown (No Cost/Some Cost/More Cost) for tractors and trailers"
     ],
-    "token_count": 29561,
+    "token_count": 45557,
     "ingested": "2026-08-05",
     "ingest_model": "gemini-3.5-flash-lite"
   },
@@ -1563,7 +1563,7 @@
       "LRR/wide-base tire adoption-rate trend charts, 2003-2018 (NACFE Annual Fleet Fuel Study)",
       "Total cost of ownership calculator example outputs and SmartWay CRR target/GHG Phase 2 rolling-resistance tables"
     ],
-    "token_count": 30605,
+    "token_count": 31150,
     "ingested": "2026-08-05",
     "ingest_model": "gemini-3.5-flash-lite"
   },
@@ -1612,7 +1612,7 @@
       "Tire pressure system adoption-rate trend chart, 2003-2018 (NACFE Annual Fleet Fuel Study)",
       "Classification chart of five tire pressure system technology categories and sub-types; federal legislation summary table"
     ],
-    "token_count": 47292,
+    "token_count": 47683,
     "ingested": "2026-08-05",
     "ingest_model": "gemini-3.5-flash-lite"
   },
@@ -1702,7 +1702,7 @@
       "Parameter usage-rate bar chart by fleet type (NACFE-interviewed fleets vs. large vs. small Fleet Forum fleets, Figure 18)",
       "Appendix B: OEM-by-OEM parameter name comparison table (Cummins, Detroit, Mack, Navistar, PACCAR, Volvo) and ordering/service tools contact table"
     ],
-    "token_count": 17240,
+    "token_count": 29146,
     "ingested": "2026-08-05",
     "ingest_model": "gemini-3.5-flash-lite"
   },
@@ -1747,7 +1747,7 @@
       "Manufacturer/OEM engine-transmission offering comparison table",
       "Route-simulation fuel economy data (Cummins downspeeding test)"
     ],
-    "token_count": 32795,
+    "token_count": 36368,
     "ingested": "2026-08-05",
     "ingest_model": "gemini-3.5-flash-lite"
   },
@@ -1924,7 +1924,7 @@
       "Fuel savings vs. separation-distance scatter plots (lead and follower trucks)",
       "SAE/FHWA levels-of-automation tables"
     ],
-    "token_count": 29188,
+    "token_count": 39746,
     "ingested": "2026-08-05",
     "ingest_model": "gemini-3.5-flash-lite"
   },
@@ -1969,7 +1969,7 @@
       "OEM accessory-technology availability matrix by truck builder",
       "Accessory fuel-consumption-by-component range table"
     ],
-    "token_count": 25533,
+    "token_count": 29775,
     "ingested": "2026-08-05",
     "ingest_model": "gemini-3.5-flash-lite"
   },
@@ -8059,7 +8059,7 @@
       "high-voltage safety check procedures (Appendix D)",
       "list of diesel/EV technician training programs (Appendix A)"
     ],
-    "token_count": 123460,
+    "token_count": 124062,
     "ingested": "2026-08-09",
     "ingest_model": "gemini-3.5-flash-lite"
   },
@@ -8186,7 +8186,7 @@
       "list of ~25 SAE/EPA/TMC test standards",
       "payback period charts vs. fuel price and device cost"
     ],
-    "token_count": 36129,
+    "token_count": 39297,
     "ingested": "2026-08-09",
     "ingest_model": "gemini-3.5-flash-lite"
   },
@@ -8346,7 +8346,7 @@
       "confidence matrix for low-viscosity engine oil adoption (Fig. 5)",
       "Messy Middle powertrain transition decision framework (Fig. 6)"
     ],
-    "token_count": 9893,
+    "token_count": 9944,
     "ingested": "2026-08-09",
     "ingest_model": "gemini-3.5-flash-lite"
   },
@@ -8507,7 +8507,7 @@
       "Health-impact modeling for 31 target counties (avoided mortality, morbidity, cost)",
       "NOx/SOx/PM criteria pollutant analysis by powertrain (Section 9.2)"
     ],
-    "token_count": 81971,
+    "token_count": 94177,
     "ingested": "2026-08-09",
     "ingest_model": "gemini-3.5-flash-lite"
   },
@@ -8572,7 +8572,7 @@
       "Appendix C: CNG/LNG fueling station maps for North America",
       "Figure 1: powertrain alternatives comparison table (Diesel/ICE Renewable/Natural Gas/Hydrogen ICE/BEV/H2FC)"
     ],
-    "token_count": 51872,
+    "token_count": 52099,
     "ingested": "2026-08-09",
     "ingest_model": "gemini-3.5-flash-lite"
   },
@@ -8623,7 +8623,7 @@
       "NACFE Annual Fleet Fuel Study MPG trend chart used for baseline context",
       "Run on Less 2017 and 2019 MPG distributions referenced as production benchmarks"
     ],
-    "token_count": 30871,
+    "token_count": 34066,
     "ingested": "2026-08-09",
     "ingest_model": "gemini-3.5-flash-lite"
   },
@@ -8731,7 +8731,7 @@
       "Tables 6-9: tire cost-per-mile calculations under 25%/50% wear-penalty scenarios",
       "Confidence rating grid (payback years vs. information availability) for 2013 report, 2016 tag axles, and 2017 liftable systems"
     ],
-    "token_count": 20689,
+    "token_count": 22144,
     "ingested": "2026-08-09",
     "ingest_model": "gemini-3.5-flash-lite"
   },
@@ -8818,7 +8818,7 @@
       "Figure 2: full tank-weight/fuel-consumed tables for lead (C1) and tail (B1) trucks vs. control, baseline and test-day T/C ratios",
       "Test segment map (Wendover/Salt Lake City route)"
     ],
-    "token_count": 3526,
+    "token_count": 3685,
     "ingested": "2026-08-09",
     "ingest_model": "gemini-3.5-flash-lite"
   },
@@ -8966,7 +8966,7 @@
       "Class 8 truck production mix by vehicle/cab type (Figure 22)",
       "ATRI motor carrier cost-per-mile breakdown, 2015-2024 (Figure 4)"
     ],
-    "token_count": 62952,
+    "token_count": 67619,
     "ingested": "2026-08-09",
     "ingest_model": "gemini-3.5-flash-lite"
   },
@@ -9023,7 +9023,7 @@
       "Truck flow map from Miami over a 7-day period (ATRI, Figure 7)",
       "Ten-trends infographic summarizing regional-haul growth drivers"
     ],
-    "token_count": 50866,
+    "token_count": 54217,
     "ingested": "2026-08-09",
     "ingest_model": "gemini-3.5-flash-lite"
   },
@@ -9074,7 +9074,7 @@
       "Driver turnover data for for-hire vs. private fleets, 2005-2012 (Figures 16-17)",
       "Technologies ranked by short-term fuel-savings potential (Figure 15)"
     ],
-    "token_count": 33623,
+    "token_count": 41750,
     "ingested": "2026-08-09",
     "ingest_model": "gemini-3.5-flash-lite"
   },
@@ -9131,7 +9131,7 @@
       "CARB TRU regulation timeline and requirements (Section 14)",
       "Barriers matrix covering operational, cost, and infrastructure challenges (Section 13)"
     ],
-    "token_count": 32810,
+    "token_count": 34905,
     "ingested": "2026-08-09",
     "ingest_model": "gemini-3.5-flash-lite"
   },
@@ -9183,7 +9183,7 @@
       "Indicators-by-category summary table (Exhibit 2)",
       "US emerging megaregions map (Exhibit 4)"
     ],
-    "token_count": 15420,
+    "token_count": 15624,
     "ingested": "2026-08-09",
     "ingest_model": "gemini-3.5-flash-lite"
   },
@@ -9292,7 +9292,7 @@
       "Success-factor importance ratings, Fleet vs. Industry (Figure 7)",
       "Full 25-question survey instrument (Appendix A)"
     ],
-    "token_count": 5833,
+    "token_count": 10350,
     "ingested": "2026-08-09",
     "ingest_model": "gemini-3.5-flash-lite"
   },

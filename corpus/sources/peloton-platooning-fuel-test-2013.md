@@ -219,26 +219,61 @@ Appendix includes pictures of the testing conducted near Salt Lake City, Novembe
 
 > **Figure — All three tractors at Wendover, UT**
 > Type: photograph
+> Axes: none
+> Series: none
+> Values: decorative photograph
+> Notes: none
 
 > **Figure — Recording data**
 > Type: photograph
+> Axes: none
+> Series: none
+> Values: decorative photograph
+> Notes: none
 
 > **Figure — Weighing tanks**
 > Type: photograph
+> Axes: none
+> Series: none
+> Values: decorative photograph
+> Notes: none
 
 ---
+Peloton Technology Platooning Test Nov 2013 
+
+Jan-16 Page 9
 
 <!-- page: 10 -->
 
 > **Figure — Refueling test fuel tank at end of segment**
 > Type: photograph
+> Axes: none
+> Series: none
+> Values: decorative photograph
+> Notes: none
 
 ---
+Peloton Technology Platooning Test Nov 2013 
+
+Jan-16 Page 10
 
 <!-- page: 11 -->
 
 > **Figure — Control truck**
 > Type: photograph
+> Axes: none
+> Series: none
+> Values: decorative photograph
+> Notes: none
 
 > **Figure — Peloton platooning trucks**
 > Type: photograph
+> Axes: none
+> Series: none
+> Values: decorative photograph
+> Notes: none
+
+---
+Peloton Technology Platooning Test Nov 2013 
+
+Jan-16 Page 11

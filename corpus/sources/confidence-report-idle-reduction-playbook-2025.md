@@ -2,7 +2,17 @@
 Cover page
 
 <!-- page: 2 -->
-Publisher notice, abstract, and cover photo credit
+
+> “From a fleet standpoint we reduce idling to save fuel costs and from a sustainability standpoint less fuel used, less carbon burned.”
+> — Ryan Bankerd, Global Director of Sustainability, UPS
+
+### ABSTRACT
+
+The purpose of this report is to explore the various idle-reduction solutions available to trucking fleets today. Fuel costs make up a significant portion of a fleet’s operating expenses and idling consumes fuel. For fleet operators, the challenge lies in finding practical ways to reduce idle time without compromising driver comfort, safety, or operational efficiency. Over the past two decades, reducing truck idling has become standard practice in the industry and there are a number of ways fleets can achieve their idle-reduction goals, but each has its benefits and challenges.
+
+This report shares factors that a fleet needs to consider when exploring idle-reduction solutions for their trucks. It was written from interviews with subject matter experts at fleets, OEMs, research groups and industry organizations. Available public information has been referenced to support findings and conclusions.
+
+Cover photo: AI by Shutterstock
 
 <!-- page: 3 -->
 Authors, acknowledgements, contacts, technical advisory committee, and 2025 fiscal support
@@ -26,7 +36,32 @@ Table of figures
 Table of figures (continued)
 
 <!-- page: 10 -->
-Executive summary
+
+CONFIDENCE REPORT EXECUTIVE SUMMARY – THE IDLE-REDUCTION PLAYBOOK
+
+# THE IDLE-REDUCTION PLAYBOOK
+## Operational Strategies for Modern Trucking Fleets
+
+Fuel costs make up a significant portion of a fleet’s operating expenses. According to the American Transportation Research Institute, they account for 20% to 25% of total operating costs, which is only second to driver wages and benefits. Some of the fuel is consumed when trucks are not moving. A typical Class 8 truck idles approximately six to eight hours per day on average at around 0.8 gallons of diesel per hour, resulting in 1,000 to 1,800 gallons of diesel burned annually per vehicle, depending on climate, duty cycle, and usage patterns.
+
+In addition, prolonged idling also accelerates engine wear, requires more frequent oil changes, and raises maintenance costs, particularly due to strain on diesel particulate filters and aftertreatment systems. And each gallon of diesel emits approximately 22.4 lbs. of carbon dioxide (CO2), meaning that eliminating excessive idling can avoid up to 15 metric tons of CO2 emissions per truck yearly.
+
+For fleet operators, the challenge lies in finding practical ways to reduce idle time without compromising driver comfort, safety, or operational efficiency. Drivers require heating or air conditioning during mandated rest periods and increasingly depend on onboard electrical appliances (lighting, microwaves, refrigerators, televisions, CPAP breathing machines, laptops, etc.) that can drain batteries. Therefore, any idle reduction strategy must provide an alternative heating, cooling, and auxiliary power source. Over the years, various technologies and practices have been developed to meet this need.
+
+### ACKNOWLEDGMENTS
+**NACFE Report Team:**
+
+* **Dean Bushey**, lead author, NACFE director of programs
+* **Kevin Otto**, NACFE electrification technical lead
+* **Mike Roeth**, NACFE executive director
+* **Denise Rondini**, NACFE communications director, Rondini Communications
+* **Kim Ehrenhaft**, NACFE design director
+
+> **Figure — Photograph**
+> Type: photograph
+> Notes: A decorative image showing the front of two red semi-trucks parked side-by-side.
+
+© 2025 North American Council for Freight Efficiency. All rights reserved. The contents of this document are provided for informational purposes only and do not constitute an endorsement of any product, service, industry practice, service provider, manufacturer, or manufacturing process. Nothing contained herein is intended to constitute legal, tax, or accounting advice, and NACFE assumes no liability for use of the report contents. No portion of this report or accompanying materials may be copied, reproduced, or distributed in any manner without express attribution to the North American Council for Freight Efficiency.
 
 <!-- page: 11 -->
 Executive summary (continued)
@@ -39,22 +74,118 @@ Executive summary (continued)
 > Notes: Source: Cummins
 
 <!-- page: 12 -->
-Executive summary (continued)
+
+CONFIDENCE REPORT EXECUTIVE SUMMARY – THE IDLE-REDUCTION PLAYBOOK
+
+use a combination of these to address the various needs (heating, cooling, electricity) during idle periods. Following, we review the primary technologies — including recent innovations from roughly the past five to 10 years — with an emphasis on heavy-duty long-haul trucks.
+
+## Auxiliary Power Units
+An auxiliary power unit (APU) is a secondary engine/generator installed on the truck (often mounted on the side rail or back of the cab) that can provide HVAC and electrical power while the main engine is off.
+
+* **Diesel APUs:** Diesel APUs can provide the sleeper cab’s cooling, heating, and electrical power while the truck’s engine is off. Note that some diesel APUs today offer heating, bunk cooling, and AC power for hotel loads. In contrast, others supply bunk cooling and AC power only and utilize a fuel-operated air heater for cab heat. All diesel APUs also charge truck batteries and can deliver electrical power for a block heater if the engine has one. They generally consume between 0.1 and 0.5 gallons of fuel per hour, depending on their design, the ambient temperature, the sleeper’s insulation, the resulting HVAC load, and the generated AC power. Diesel APUs can lower operating costs, extend engine life cut emissions and have a rapid ROI. However, they have a high up-front price, need maintenance and can add 400 to 500 lbs. to the weight of a truck.
+* **Electric APUs:** An electronic auxiliary power unit (eAPU) acts as a self-sufficient, battery-operated “mini power plant” that maintains comfort in a sleeper tractor once the main engine is shut off. While the truck is in motion, the alternator — and in some configurations, a 300- to 600-watt solar array mounted on the roof — charges a dedicated bank of deep-cycle batteries. While some eAPUs offer heat-pump functionality using a reversible-cycle HVAC system (similar to a mini-split), this feature is relatively uncommon because of cost and complexity. Most fleets instead rely on a diesel-fired air heater to supply heat more efficiently and cost-effectively during cold weather. eAPUs can help fleets save up to 2500 gallons of diesel per truck per year. They also reduce engine wear and tear, lower emissions and allow for quieter rest for drivers. However, they may not have sufficient capacity to operate for a full 10-hour rest period in extreme heat, and they add about 345 to 400 lbs. to the tractor.
+
+## Fuel-operated Heater
+A fuel-operated heater is a small diesel-fired heater that burns fuel from the truck’s tank to produce heat without running the main engine. Cab/Bunk Heaters heat the air in the cab or sleeper compartment. Often mounted under the bunk or on the floor, they consume diesel to blow hot air and keep the driver warm. Engine Block/Coolant Heaters circulate and heat the engine coolant (antifreeze) to maintain the engine block’s warmth. This facilitates cold starts and radiates heat into the cab through the stock heater core.
+
+Fuel-operated heaters are among the most widely adopted idle reduction devices because they are relatively inexpensive (typically $1,000 to $2,000 installed) and provide a quick payback in fuel savings. Compared to an idling engine, fuel-operated heaters can save a significant amount of fuel and lower emissions. One drawback is that they only provide heat; they do not provide cooling or AC power. They can draw down the vehicle’s main batteries when in operation.
+
+## Fuel-operated Coolant Heater
+A fuel-operated coolant heater is a self-contained, diesel-fueled burner that taps the truck’s existing fuel tank and
+
+> “Monitoring and addressing unnecessary idling is a strategic move that can deliver a significant impact on operations. We’ve seen fleets score major wins by managing idling with a data-driven approach, reducing their emissions and saving tens of thousands of dollars on fuel.”
+> — Charlotte Argue, Senior Manager, Sustainable Mobility, Geotab
+
+> **Figure — Photograph**
+> Type: photograph
+> Notes: Portrait of Charlotte Argue.
 
 <!-- page: 13 -->
-Executive summary (continued)
+
+CONFIDENCE REPORT EXECUTIVE SUMMARY – THE IDLE-REDUCTION PLAYBOOK
+
+circulates heated engine coolant through the vehicle’s coolant loop so the engine block, cab HVAC core, and — in sleeper tractors — the bunk climate system all warm up without running the main engine.
+
+Mounted in the frame rail or under the hood, the compact unit uses an electric pump and glow-plug ignition to burn a few ounces of diesel per hour, raising coolant temperature to roughly 160°F to 180°F (70°C to 80°C) within 30 to 60 minutes. The unit replaces 0.8 to 1 gal./hr. of cold-weather idling with approximately 0.07 to 0.23 gal./hr. of burner use, typically reducing winter fuel consumption by 80% to 90%, and recouping the capital cost within a single season for high-idle fleets. However, the units need regular maintenance and place demands on the vehicle’s electrical system.
+
+## Intelligent Engine Management Systems
+Modern intelligent engine management systems represent a paradigm shift in idle reduction. These include innovative shutdown systems, predictive idle shutdown systems, contextualized idle management, and adaptive power management systems.
+
+* **Smart Shutdown or Auto-Start/Stop Technologies:** Smart-shutdown systems automatically cycle the main engine to provide various features without requiring continuous idling. They connect the engine control module to a network of sensors that monitor coolant temperature, battery state of charge, and sleeper cabin thermostat settings. When those values remain within preset limits, the software shuts down the engine and briefly restarts it to restore conditions before shutting down again. Many OEMs now integrate idle-reduction logic into broader energy management systems.
+* **Predictive Idle Shutdown Systems:** Predictive idle shutdown takes the familiar auto-start/stop idea further by layering AI-driven analytics on top of telematics data. Instead of waiting for a fixed timer expiration or single sensor limit trip, the platform looks at a live stream of several signals — GPS location history, dispatch schedules, ambient weather, battery state of charge, HVAC load, and even nearby traffic forecasts — to decide whether the engine is likely to sit unused for more than a few minutes. If the algorithm forecasts a genuine idle event, it powers down the engine pre-emptively. Then it restarts only when sensors or the duty cycle indicate that heat, cooling, or charging is needed.
+* **Neutral Idle:** Neutral idle systems automatically switch an automatic transmission to neutral when the truck stops, then re-engages as the driver accelerates. This reduces the torque converter load that typically affects the engine while the vehicle is stationary but still “in gear.” Consequently, the engine only needs to drive its essential accessories, such as the alternator, A/C compressor, and steering pump. As a result, idle load decreases, fuel consumption decreases, and tailpipe emissions drop — all without shutting off the engine.
+* **Contextual Idle Management Systems:** Contextual idle management improves auto-shutdown by integrating real-time telematics with situational data, enabling the truck to “understand” its stationary status. The cloud platform evaluates GPS locations, duty-cycle indicators (loading bay vs. traffic lights), PTO status, weather updates, local anti-idling regulations, and driver card log-ins. It uses rules or machine-learning algorithms to decide if the engine should keep running, switch to eAPU, or shut down.
+* **Adaptive Power Management Systems:** Adaptive power management systems treat the truck’s hotel loads, batteries, alternator, and any eAPU as a single, self-optimizing micro-grid. A supervisory controller measures real-time battery state of charge, HVAC draw, accessory loads, and predicted dwell time, then decides where the next watt of energy should come from or go to. When the truck is running, the algorithm opportunistically overcharges the lithium or AGM eAPU battery pack, throttling the alternator to minimize parasitic drag. Once the truck is parked, it meters power back out, automatically switching to shore power or solar when available and shutting down the main engine unless the battery pack’s reserve reaches a user-defined threshold floor.
+
+### METHODOLOGY
+This report was written from interviews with subject matter experts at fleets, OEMs, research groups and industry organizations. Available public information has been referenced to support findings and conclusions.
+
+> **Figure — Photograph**
+> Type: photograph
+> Notes: A white semi-truck with "SCHNEIDER" branding on the side of the cab.
 
 <!-- page: 14 -->
-Executive summary (continued)
+
+CONFIDENCE REPORT EXECUTIVE SUMMARY – THE IDLE-REDUCTION PLAYBOOK
+
+## Thermal Management Systems
+In recent years, various thermal management innovations have occurred, including advanced cabin climate controls and phase-change material technologies.
+
+* **Advanced Cabin-Climate Control:** Advanced cabin-climate systems allow drivers to stay cool or warm during a complete rest break with the engine off by combining high-density lithium-ion eAPUs, variable-speed refrigerant compressors, and reversible heat-pump cycles with smarter load-management software and optional thermal-storage components.
+* **Phase-Change Material Technologies:** Phase-change material (PCM) systems provide zero-emission cooling for cabs and cargo by freezing during driving or shore power connection and melting during rest periods to release stored thermal energy. They then release latent “cold energy” during rest stops, allowing HVAC compressor operation without idling. Common in medium-duty refrigerated trucks, they add some weight compared to other idle-reduction systems.
+
+## Emerging Technologies
+Several emerging technologies are showing promise as part of a fleet’s idle-reduction strategy.
+
+* **Internet of Things Integration & AI Optimization:** Fleet telematics has evolved into comprehensive Internet of Things (IoT) ecosystems, integrating GPS trackers, engine control unit interfaces, fuel flow meters, and cabin temperature and occupancy sensors. These elements connect to cloud analytics platforms via 4G/5G or low-power wide-area networks — wireless technologies designed for long-range, low-bandwidth communication. This real-time connectivity identifies idle events, automatically dispatches geo-fenced shutdown prompts to drivers, and alerts fleet managers. It also correlates idling with routes, schedules, and driver behavior through integrated ELD and maintenance systems. Early adopters utilizing these IoT-driven insights report 10% to 15% idle time reductions, resulting in lower fuel use and emissions.
+
+## Vehicle Controls & Driver Behavior
+Electronic engine parameter settings can help a fleet’s idle-reduction efforts. In addition, the way a driver manages his or her vehicle while moving and stationary significantly impacts the fuel economy the vehicle will achieve. Fleets can encourage simple behavioral practices that add up to meaningful savings.
+
+Examples include shutting the engine off during short stops rather than letting it idle, avoiding extended “warm-ups” in mild weather, and using bunk heaters or APUs instead of the main engine when parked. Drivers also can reduce HVAC demand by parking with the windshield facing away from the sun, closing sleeper curtains, or using reflective shades in hot weather. In cold weather, plugging in block heaters where available reduces the need for overnight idling. By reinforcing these kinds of everyday choices, fleets can influence driver behavior to achieve measurable reductions in idle time and fuel use.
+
+## Additional Idle-Reduction Strategies
+There are various supporting technologies that can improve a fleet’s efforts to reduce idling. Many of these passive sleeper tractor enhancements can work along
+
+> “Fleets must evaluate the ROI of all their investments, including idle-reduction technologies. Not all advantages of idle-reduction technologies are categorized as hard costs; some are classified as soft costs and can still motivate investment in idle-reduction technologies.”
+> — Matt McLelland, VP of Sustainability and Innovation, Covenant Logistics
+
+> **Figure — Photograph**
+> Type: photograph
+> Notes: Portrait of Matt McLelland.
 
 <!-- page: 15 -->
-Executive summary (continued)
+
+This page is an executive summary page covering evaluating idle-reduction technologies and best practices & recommendations.
+
+> **Figure ES2 — NACFE SUGGESTS SEVERAL BASELINE BEST PRACTICES FOR IDLE REDUCTION.**
+> Type: schematic / word cloud diagram
+> Axes: none
+> Series: none
+> Values: none
+> Notes: Text elements in the word cloud include: Idle-reduction, Engine parameters, Monitor and report, Train and incentivize drivers, Alternatives for comfort during downtime, Idle-reduction policy.
 
 <!-- page: 16 -->
-Executive summary (continued)
+
+This page is an executive summary page covering baseline and advanced best practices, forward-looking outlook for idle reduction, and conclusions.
+
+> **Figure ES3 — THE LANDSCAPE OF IDLE REDUCTION IS LIKELY TO EVOLVE FURTHER, DRIVEN BY TECHNOLOGICAL ADVANCEMENTS AND REGULATION CHANGES.**
+> Type: schematic / diagram
+> Axes: none
+> Series: none
+> Values: none
+> Notes: Diagram title: "THE FUTURE OF IDLE REDUCTION: TECHNOLOGY CONVERGENCE" centered around "IDLE-REDUCED TRUCKING" connected to nodes: Solar Integration (Flexible cab/trailer panels, 20-30% efficiency), Battery Advancements (Solid state, 400+ Wh/kg, 10+ hour eAPU runtime), Smart Telematics (Predictive management, Weather-aware planning), Electric HVAC (Engine-off climate, Heat pump + 48V systems), Shore Power (Electrified truck stops, Grid-connected parking), and Autonomous (No driver = no cab comfort, Sensors-only power).
 
 <!-- page: 17 -->
-Executive summary (continued)
+
+This page is an executive summary page presenting the confidence rating and confidence matrix for idle-reduction technologies.
+
+> **Figure ES4 — CONFIDENCE MATRIX FOR IDLE-REDUCTION TECHNOLOGIES.**
+> Type: scatter matrix / grid chart
+> Axes: AMOUNT OF INFORMATION CURRENTLY AVAILABLE (LOW, MEDIUM, HIGH) vs PAYBACK IN YEARS (1, 2, 3, 4)
+> Series: Confidence Rating (Low, Medium, High)
+> Values: Consider Testing (Low Information, 1-2 years payback): [illegible]; Quickly Invest in Testing (Medium Information, 1 year payback): Additional Insulation; eAPU (Medium Information, 2 years payback); Auto Engine Start/Stop (Medium Information, 2 years payback); Invest in Testing (Medium Information, 2-3 years payback): Solar Panels; Diesel APUs (Medium Information, 3 years payback); Invest in Technology (High Information, 2 years payback): Fuel Operated Air Heaters, Engine Idle Parameters, Driver Training, Driver Incentives, Hotel Rooms; Work with Manufacturer (Low Information, 3-4 years); Consider Testing (Medium Information, 3-4 years); Wait for Next-Generation Products (High Information, 3-4 years)
+> Notes: Confidence rating legend shows Low (red/gray), Medium (blue), High (dark blue).
 
 <!-- page: 18 -->
 # 1 INTRODUCTION

@@ -313,6 +313,13 @@ Complete zero-emissions across the transportation network is still some years aw
 > Return to page 11
 
 <!-- page: 21 -->
-For more information on Shell Lubricants, please click here to visit us online.
 
+> **Figure 21 — Photograph of the Starship truck**
+> Type: photograph
+> Axes: not applicable
+> Series: not applicable
+> Values: not applicable
+> Notes: Decorative photograph of the Shell Starship truck.
+
+For more information on Shell Lubricants, please click here to visit us online. 
 Cautionary note: www.shell.com/investors/disclaimer-and-cautionary-note

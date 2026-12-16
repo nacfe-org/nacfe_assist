@@ -1,8 +1,29 @@
 <!-- page: 1 (unnumbered) -->
 Cover page: Run on Less Electric Report - Electric Trucks Have Arrived: The Use Case for Medium-Duty Box Trucks
 
-<!-- page: 2 (unnumbered) -->
-Page 2: Abstract, copyright notice, and quote from Day & Ross
+<!-- page: 2 -->
+
+# RUN ON LESS ELECTRIC REPORT
+
+**ABSTRACT** This report contains information and findings on the three battery electric medium-duty box trucks that took part in NACFE’s Run on Less – Electric (RoL-E) commercial battery electric vehicle production vehicle demonstration. Collectively, the duty cycles for electric medium-duty box trucks were highly representative of the market segment.
+
+The event included a toral of 13 fleets and 13 vehicle models from 13 manufacturers located in eight states or provinces in the US and Canada. However, this report is only focusing on the battery electric medium-duty box truck segment of the market.
+
+NACFE believes that 100% of that market segment will embrace electrification although some applications within the duty cycle will be easier to electrify than others that have more complex operations. When the simpler box truck portion of this market segment, about 380,000 trucks in the US and Canada, electrifies it will result in the avoidance of 7,681,707 metric tonnes (MT) of CO2e annually.
+
+The Run took place from September 2 through September 19, 2021, with continuous tracking of vehicle parameters of the vehicles via a Geotab device.
+
+> **Photograph**
+> Type: photograph
+> Notes: Decorative portrait photograph of Matt Trites.
+
+“Our expectations prior to bringing the trucks on and our expectation since buying the trucks remains unchanged — the cost to operate and sustainability. That is what we are striving to achieve. ”
+
+— Matt Trites, Senior Director of Maintenance, Day & Ross
+
+---
+
+© 2022 North American Council for Freight Efficiency. All rights reserved. The contents of this document are provided for informational purposes only and do not constitute an endorsement of any product, service, industry practice, service provider, manufacturer, or manufacturing process. Nothing contained herein is intended to constitute legal, tax, or accounting advice, and NACFE assumes no liability for use of the report contents. No portion of this report or accompanying materials may be copied, reproduced, or distributed in any manner without express attribution to the North American Council for Freight Efficiency.
 
 <!-- page: 3 (unnumbered) -->
 Page 3: Table of contents, study team, authors, contacts, and fiscal support acknowledgements
@@ -22,35 +43,226 @@ Page 7: Table of Figures
 <!-- page: 8 (unnumbered) -->
 Page 8: Table of Figures (continued)
 
-<!-- page: 9 (unnumbered) -->
-Page 9: Executive Summary introduction, acknowledgments, and copyright notice
+<!-- page: 9 -->
+
+# ELECTRIC TRUCKS HAVE ARRIVED: The Use Case for Medium-Duty Box Trucks
+
+This report documents the three medium-duty box trucks that participated in the Run on Less – Electric (RoL-E) demonstration by the North American Council for Freight Efficiency (NACFE), which was conducted in September of 2021. It uses data from the Run, research and interviews with fleets, vehicle manufacturers and other industry experts about this market segment. The report shares key findings for electrifying medium-duty box trucks — a market segment where electric vehicles are well suited to replace diesel-powered vehicles.
+
+It includes some basic information about medium-duty box trucks and the size and scope of the market. It looks at duty cycle and charging considerations and presents the benefits and challenges of battery electric vehicles. It includes information on the manufacturers and fleets in the Run and provides details on what metrics were measured. There also is a discussion of total cost of operation.
+
+We expect that this work will encourage fleets to explore the deployment of commercial battery electric vehicles (CBEVs) in their operations where they make sense; for manufacturers to improve their products for quicker return on investment; and for others to better support the efforts of the trucking industry to progress the use of CBEVs. Thanks to all of those who contributed to this important work.
+
+Run on Less by NACFE is an ongoing effort by NACFE and RMI. Run on Less – Electric is the third event in the series. The first, in 2017, focused primarily on long-haul, a second, in 2019, on regional haul and this one on CBEVs.
+
+NACFE’s mission is to double the freight efficiency of North American goods movement through the elimination of market barriers to information, demand, and supply. Run on Less is one way to do that, and the plan is to conduct a Run on Less every other year.
+
+### ACKNOWLEDGMENTS
+
+**NACFE Report Team:**
+**Mike Roeth**, Executive Director, NACFE
+**David Schaller**, Lead Author; Director, Industry Engagement, NACFE
+**Rick Mihelic**, Director, Emerging Technologies, NACFE
+**Kevin Otto**, Electrification Technical Lead, NACFE
+**Yunsu Park**, Director, Engineering, NACFE
+**Jennifer Wheeler**, Senior Program Manager, NACFE
+**John Richardson**, Electrification Consultant, NACFE
+**Rob Graff**, Senior Technical Advisor, NACFE & RMI
+**Denise Rondini**, Director, Communications, NACFE
+**Kim Ehrenhaft**, Design Director, NACFE
+
+© 2022 North American Council for Freight Efficiency. All rights reserved. The contents of this document are provided for informational purposes only and do not constitute an endorsement of any product, service, industry practice, service provider, manufacturer, or manufacturing process. Nothing contained herein is intended to constitute legal, tax, or accounting advice, and NACFE assumes no liability for use of the report contents. No portion of this report or accompanying materials may be copied, reproduced, or distributed in any manner without express attribution to the North American Council for Freight Efficiency.
 
 <!-- page: 10 (unnumbered) -->
 Page 10: Executive Summary sponsors page
 
-<!-- page: 11 (unnumbered) -->
-Page 11: Medium-Duty Box Truck Basics and Figure ES1
+<!-- page: 11 -->
 
-<!-- page: 12 (unnumbered) -->
-Page 12: Batteries, market sales, e-commerce, and Figure ES2
+## Medium-Duty Box Truck Basics
 
-<!-- page: 13 (unnumbered) -->
-Page 13: Benefits of Medium-Duty Box Trucks, methodology, and Frito-Lay quote
+What is a medium-duty box truck? The initial, obvious answer is simple — a box van body on a medium-duty chassis. The complete picture, however, is much more complex. A medium-duty box truck typically involves at least two major suppliers and purchases. The truck’s cab, chassis and battery electric powertrain come from a vehicle original equipment manufacturer (OEM) and the cargo body is supplied by a body manufacturer. This integration can be performed by truck equipment manufacturers (TEMs), also known as body builders, truck dealers or other such companies. The manufacturing challenges for some of the applications that use medium-duty box trucks are significant, with many players involved.
 
-<!-- page: 14 (unnumbered) -->
-Page 14: Challenges, Medium-Duty Box Trucks in RoL-E, and Figure ES3
+Simple box trucks or stake trucks are ready for electrification today, but medium-duty trucks with more complex bodies as shown in Figure ES1, will have significant engineering and manufacturing challenges and complexities, especially because they are a small segment of the market.
 
-<!-- page: 15 (unnumbered) -->
-Page 15: Market segment performance, emissions savings, and TCO discussion
+> **"Simple medium-duty box trucks are ready to be electrified and fleets are already adopting them. For more complex medium-duty trucks such as garbage trucks and concrete mixers, the engineering and manufacturing challenges for the relatively low number of vehicles with those special configurations will likely delay all of medium-duty being electrified."**
+> — David Schaller, director, industry engagement, NACFE
 
-<!-- page: 16 (unnumbered) -->
-Page 16: Fuel cost comparison and report findings
+> **Figure ES1 — MEDIUM-DUTY TRUCKS AND THEIR USES.**
+> Type: schematic / matrix diagram
+> Axes: Category (Freight Trucks, Work Trucks) vs Body Duty Cycle (No/Minor body duty cycle, Limited body duty cycle, Significant body duty cycle)
+> Series: Vehicle types by category and duty cycle complexity
+> Values:
+> - Freight Trucks / No/Minor body duty cycle: Box Truck, Box Truck with Lift Gate
+> - Freight Trucks / Limited body duty cycle: Box with Scissor Lift, Refrigerated Box, Tanker, Sign Truck
+> - Freight Trucks / Significant body duty cycle: Frozen Box
+> - Work Trucks / No/Minor body duty cycle: Stake Bed
+> - Work Trucks / Limited body duty cycle: Dump Truck, Bucket Truck, Service Body with Hoist, Wrecker/Roll-off
+> - Work Trucks / Significant body duty cycle: Garbage/Recycling, Fire Truck, Snowplow/Salt Spreader, Concrete Mixer
+> Notes: Categorizes medium-duty freight and work trucks based on the level of body duty cycle integration required.
 
-<!-- page: 17 (unnumbered) -->
-Page 17: Report findings (continued)
+<!-- page: 12 -->
 
-<!-- page: 18 (unnumbered) -->
-Page 18: Lessons learned graphic (Figure ES6)
+> **Figure ES2 — DIESEL VS. BEV ESTIMATED NEW TRUCK SALES THROUGH 2040**
+> Type: line chart
+> Axes: Year (2021 to 2040) vs Estimated Annual New US & Canada Class 6-7 Truck Volumes (units)
+> Series: Classes 6-7 Trucks, BEV Classes 6-7 Trucks
+> Values:
+> - 2021: Classes 6-7 Trucks = approx. 90,000; BEV Classes 6-7 Trucks = approx. 1,000
+> - 2022: Classes 6-7 Trucks = approx. 90,000; BEV Classes 6-7 Trucks = approx. 3,000
+> - 2023: Classes 6-7 Trucks = approx. 95,000; BEV Classes 6-7 Trucks = approx. 5,000
+> - 2024: Classes 6-7 Trucks = approx. 88,000; BEV Classes 6-7 Trucks = approx. 5,000
+> - 2025: Classes 6-7 Trucks = approx. 88,000; BEV Classes 6-7 Trucks = approx. 7,000
+> - 2026: Classes 6-7 Trucks = approx. 88,000; BEV Classes 6-7 Trucks = approx. 15,000
+> - 2027: Classes 6-7 Trucks = approx. 90,000; BEV Classes 6-7 Trucks = approx. 30,000
+> - 2028: Classes 6-7 Trucks = approx. 88,000; BEV Classes 6-7 Trucks = approx. 40,000
+> - 2029: Classes 6-7 Trucks = approx. 90,000; BEV Classes 6-7 Trucks = approx. 50,000
+> - 2030: Classes 6-7 Trucks = approx. 104,000; BEV Classes 6-7 Trucks = 43,740 (40.8% of all sales)
+> - 2031: Classes 6-7 Trucks = approx. 93,000; BEV Classes 6-7 Trucks = approx. 60,000
+> - 2035: Classes 6-7 Trucks = approx. 104,000; BEV Classes 6-7 Trucks = approx. 85,000
+> - 2040: Classes 6-7 Trucks = approx. 116,600; BEV Classes 6-7 Trucks = 102,200 (87.6% of all sales)
+> Notes: Source: ACT Research Co., © 2022. Title in plot: "Estimated Annual New US & Canada Class 6-7 Truck Volumes".
+
+For trucks with many power requirements, specifically those for the truck and the body, there are two schools of thought on the number of batteries needed. In this early stage of CBEV development there are two prevailing theories of battery use:
+
+1. Integrate everything to draw from one large battery, or
+2. Separate the truck’s traction motor battery from the truck’s body battery.
+
+Both of these solutions may have benefits and challenges to battery life; however, it is difficult to predict what they might be at this very nascent stage in the development of electric trucks with body loads.
+
+According to ACT Research, Class 6 and 7 truck sales have been decreasing as a percent of all new commercial trucks for the past 20 years. The company predicts that Class 6 and 7 sales will be flat at around 90,000 per year through this decade with continued growth in the 2030s. See Figure ES2. The company also predicts a consistent year-over-year transition to battery electric trucks from diesels growing to 43,740 (40.8% of all sales) in 2030 to 102,200 (87.6%) by 2040.
+
+The Covid-19 pandemic resulted in a high demand for e-commerce. It is reasonable to expect a continuation of this growth. As Covid restrictions are lifted, more people will now be going back to shopping centers, restaurants, hotels, conventions, etc. The food, drinks, clothes, shoes, supplies and vacation souvenirs are predominately delivered to brick-and-mortar facilities by medium-duty box trucks. It is reasonable to expect that as those aspects of society return to pre-pandemic levels, the use of these trucks will grow again as well. Medium-duty box trucks make home deliveries, just as vans and step vans do, but usually for larger goods or for larger quantities of product.
+
+Operationally, medium-duty box trucks are used in return-to-base duty cycles, for urban and last mile deliveries. Their service territory is usually within a 50-mile radius of their home base or depot, and they typically travel less than 100 miles per day.
+
+The road to electrification for medium-duty box trucks can take several different paths.
+
+First, is the traditional production line vehicle that is built from the ground up. Second, is upfitting, which allows a fleet to electrify a new vehicle that would otherwise be powered by a gasoline or diesel engine. The process begins once a traditional production line vehicle is purchased and sent to an upfitter for electrification. The third option is remanufacturing or repowering an existing vehicle that is already in operation.
+
+<!-- page: 13 -->
+
+## Benefits of Medium-Duty Box Trucks
+
+After five reports on electric trucks coming out of RoL-E, it is not surprising that we have discussed all possible benefits for these return-to-base trucks, either in general or specific to their use case.
+
+However, here are some of the key benefits of battery electric medium-duty box trucks over their diesel- and gasoline-powered counterparts. Their ability to operate emissions-free in an urban environment and their lower noise when operating could be the most compelling benefits.
+
+**Fewer moving parts equals lower maintenance costs:** While there still will be routine preventive maintenance needed on CBEVs, like changing tires, checking fluids, filters, hoses etc., the fact remains that fewer moving parts should equate to lower maintenance costs. For example, the heavy stop-and-go drive cycles experienced by delivery vehicles, especially in urban areas, put tremendous wear and tear on transmissions and other mechanical components on the vehicle; these components are not found in CBEVs.
+
+**Health Impacts:** The positive impact of electric vehicles on the drivers still is considered a soft cost, when calculating TCO. However, from a quality-of-life perspective the benefits are tangible and will undoubtedly have real dollars associated with them in the not-too-distant future. Drivers across the board report they are less fatigued when driving CBEVs. Because there is no longer an engine, CBEVs are much quieter and have less vibration, both of which reduce driver fatigue. Additionally, drivers no longer must deal with heat coming from the engine, which also contributes to driver fatigue. From an environmental standpoint, medium-duty box trucks have a positive impact on the communities they serve by reducing greenhouse gas emissions in urban areas and neighborhoods.
+
+**Noise Reduction:** Less noise is not only a benefit to the driver, but it is also a benefit to the community. It is not uncommon to have noise ordinances or restrictions for commercial deliveries during the overnight hours. These restrictions are typically put in place to protect neighborhoods that are adjacent to commercial zones. Electric vehicles in general create an opportunity to make deliveries during these restricted times because they won’t disturb the neighbors. In a residential neighborhood, electric medium-duty box trucks also may open the door to early morning deliveries.
+
+### METHODOLOGY
+
+This report’s conclusions were generated through the data collection and calculations from the three medium-duty box trucks that participated in Run on Less – Electric, interviews conducted with representatives from the participating fleets and vehicle builders and input from other industry experts. All three vehicles were instrumented with a Geotab telematics device. The vehicle operations were continuously digitally tracked, and their metrics updated daily via a public website with the ability to view results by day or over a span of days. Metrics such as daily range, speed profiles, state of charge, charging events, amount of regenerative braking energy recovery, and number of deliveries were shown in near real time. Information on weather conditions also was observed.
+
+> **"We are very proud of the fact that the trucks look sharp, and they work great. They are extremely reliable and allow us to deliver on time all the time."**
+> — Ryan Klaus, senior director of operations, Frito-Lay
+
+<!-- page: 14 -->
+
+## Challenges of Medium-Duty Box Trucks
+
+CBEVs are not the solution for all medium-duty box truck applications. Fleets considering moving to electric medium-duty box trucks will face some challenges.
+
+**Cost of the vehicle and charging:** In all commercial vehicle classes, CBEVs are chasing cost parity with their incumbent counterparts. Incentives and grants continue to play a major role in the TCO equation for the vehicles, the charging and the infrastructure.
+
+**Demand is significantly outpacing supply:** According to a recent CALSTART report, there are approximately 1,200 medium- and heavy-duty electric vehicles deployed in the US (as of December 2021) with more 140,000 on order. The pressure to get these vehicles into the market sooner rather than later, can be intense. There have been numerous start-up companies in this market segment with promising ideas that never fully materialized. Other new entrants have experienced some public growing pains including recalls, extended production timelines and pivots to different vehicle segments.
+
+**Transitioning depots:** Transitioning a location to a CBEV hub can be very difficult, with timelines encompassing design, permitting, construction and installation. Added expense can be incurred if additional transformers are needed to support the new power requirements or if conduit must be run to more optimal locations at the site. Furthermore, for those sites that are leased, all the design, upgrades and installation work also must be approved and likely paid for by the landlord, which may entail additional cost for the fleet. Lead time for these large projects can easily last more than a year or even two, especially if infrastructure upgrades are required by the utility.
+
+**Multiple Battery Systems and Charging:** If the vehicle has separate battery systems for the truck powertrain and the truck body system, it is possible that the two systems will need separate charging cables. This adds complexity to the layout of the facility, charging systems and even the driver’s daily duties.
+
+## Medium-Duty Box Trucks in RoL-E
+
+Three of the 13 vehicles in RoL-E were battery electric medium-duty box trucks: Day & Ross operated a Lion Electric Lion 6 medium-duty box truck, Frito-Lay operated a Cummins-Peterbilt Class 6 220EV and Roush Fenway Racing (RFR) operated a ROUSH CleanTech/Ford F-650. See Figure ES 3. Each of the electric medium-duty box trucks that participated in RoL-E are in production (although volumes are limited at this time) and can be ordered from the various manufacturers. Each electric vehicle was equipped with a telematics device that reported the vehicle activity throughout each day.
+
+All three of these vehicles completed the Run and their assigned jobs in an equivalent manner to their diesel counterparts. Day & Ross used its truck, which was equipped with a liftgate, in local pickup and delivery applications of mixed freight in Montreal, Quebec, Canada. Frito-Lay delivered snack foods to local grocery stores in Modesto, CA. Roush Fenway Racing hauled racing car parts and promotional materials in Concord, NC. Each participant ran single-shift duty cycles and charged the vehicles when parked at the fleet’s location.
+
+Mileage per day varied from a high of 112 to a low of 27, while total mileage for the entire Run varied from a high of 756 to a low of 99. Factors measured included miles driven, speed, battery state of charge, energy recovery, deliveries per day, charging rate, consumption, truck activity, energy-in per day, energy-put per day as well as weather conditions.
+
+> **Figure ES3 — DAY & ROSS, FRITO-LAY, AND ROUSH FENWAY RACING MEDIUM-DUTY BOX TRUCKS THAT PARTICIPATED IN RUN ON LESS – ELECTRIC**
+> Type: photograph
+> Notes: Photos showing the three participating medium-duty box trucks from Day & Ross, Frito-Lay, and Roush Fenway Racing.
+
+<!-- page: 15 -->
+
+> **Figure ES4 — ESTIMATED NET EMISSIONS SAVINGS FOR RUN ON LESS – ELECTRIC MEDIUM-DUTY BOX TRUCKS**
+> Type: infographic / diagram
+> Notes: Text in graphic reads: "Medium-Duty Box Trucks. If all 385,687 Medium-Duty Box Trucks in the US and Canada were electric, 7,681,707 metric tonnes of carbon would be prevented from entering the atmosphere each year. NACFE NORTH AMERICAN COUNCIL FOR FREIGHT EFFICIENCY."
+
+## Market Segment Performance
+
+With the explosive growth in e-commerce, companies are clamoring to solve the complex last mile delivery equation and medium-duty box trucks play an integral role in that solution.
+
+NACFE believes that 100% of that market segment will embrace electrification although some applications within the duty cycle will be easier to electrify than others that have more complex operations. When the simpler box truck portion of this market segment, about 380,000 trucks in the US and Canada, electrifies it will result in the avoidance of 7,681,707 metric tonnes (MT) of CO2e annually. See Figure ES4. The more complex trucks in this category will also electrify as the medium-duty marketplace expands the electric coverage over the next decade. These trucks cover both freight and work truck use cases.
+
+The opportunity in this market segment to go electric is attracting many new and existing manufacturers to develop and build electric trucks. The annual production of medium-duty vehicles in North America in a good year is approximately 100,000 vehicles. This number is a combination of both supply and demand factors. As the CBEV marketplace continues to evolve, expect to see the dynamics of mergers, acquisitions, start-ups and failures continue, with the more successful ones satisfying customer requirements in this more complex market to meet the diverse applications of this market segment.
+
+## Total Cost of Ownership Discussion
+
+For commercial battery electric vehicles, TCO can be divided into four key areas: the vehicle, energy, maintenance (for vehicles and chargers) and sustainability. It is important to note, however, that a fifth category is beginning to emerge as more information becomes available regarding the positive impact CBEVs have on the health, safety, and productivity of drivers. In fact, many of the fleets and OEMs NACFE has spoken with say CBEVs are a good way to attract and retain drivers, which is critically important given the driver shortage facing the industry.
+
+<!-- page: 16 -->
+
+> **"I see the adoption of these commercial battery electric vehicles as another lever we are looking to pull to reduce our corporate greenhouse gas emissions and showcase us being leaders in our industry."**
+> — Billy Rae Rattray, environmental specialist, Day & Ross
+
+Today’s battery electric medium-duty box trucks in production and operating across the US and Canada are giving fleets more real-world data to rely on when making TCO decisions for their businesses. Each fleet’s own specific duty cycles, drivers, routes, vehicles, weather, traffic, etc. all contribute to unique experiences.
+
+Unsurprisingly, the cost of fuel is a major operating expense for fleets. Fleets are consistently challenged with managing fuel costs; a challenge that has proven difficult given the volatility of fuel prices over the years. Comparatively, the cost of electricity, especially in the context of other fuel types, is less volatile and less expensive per gasoline gallon equivalent (GGE), making it an attractive solution for fleets transitioning to zero-emission vehicles. See Figure ES 5.
+
+## Medium-Duty Box Trucks Report Findings
+
+The study team has five key findings based on the three battery electric medium-duty box trucks that participated in RoL-E and based on other available resources.
+
+> **Figure ES5 — FUEL COST COMPARISON BETWEEN DIESEL AND ELECTRIC MEDIUM-DUTY BOX TRUCKS**
+> Type: comparison table
+> Series: Diesel vs Electric
+> Values:
+| Metric | Diesel | Electric |
+| --- | --- | --- |
+| Average Miles per Gallon / Miles per Kilowatt Hour (kWh) | 10 | 1.45 |
+| Price per Gallon of Diesel / Price of Electricity per kWh | $3.28* | $0.112* |
+| Daily Range (miles) | 100 | 100 |
+| Operational Days | 250 | 250 |
+| Gallons Burned per Mile / Electricity Consumed Per Mile (kWh/mi) | 0.10 | 0.689 |
+| Gallons Burned per Day / Electricity Consumed Per Day (kWh) | 10 | 68.96 |
+| Cost of Fuel per Day / Cost of Electricity Per Day | $32.80 | $7.72 |
+| Estimated Annual Fuel Cost / Estimated Annual Electricity Cost | $8,200 | $1,931 |
+> Notes: Approximate Annual Fuel Savings per Vehicle: $6,269. * 2021 average U.S. price of diesel – all sectors; * 2021 average U.S. price of electricity – all sectors.
+
+<!-- page: 17 -->
+
+- **Medium-duty box trucks are a great application for electric trucks given their short distances and return-to-base operations.** The vast majority of medium-duty box trucks are not driven long distances and are home very night. They are an ideal portion of the overall medium-duty truck market for electrification. Other medium-duty applications that do not require much battery power to operate aspects of the body also can be good candidates for electrification.
+- **Medium-duty trucks almost always have a second manufacturer who adds body devices requiring engineering design and validation as well as manufacturing planning for electrification.** Truck equipment manufacturers (TEMs), also known as body builders, will be adding a wide variety of bodies to medium-duty chassis. While a simple van body doesn’t require a lot of additional engineering or validation, many other applications will be much more challenging in terms of installation, operations, safeguards and more.
+- **More complex Class 6 and 7 trucks such as snowplows, refuse trucks, and fire trucks will require significant efforts which will delay electrification timing.** Trucks that see continuous operations for a day or more such as a snowplow or utility truck, will be obvious challenges for battery electric powertrains. This isn’t to say that some prototypes will be developed and shown, but they are less likely to be seen in significant volumes in the near future. The industry will be generating a great deal of new data that will help OEMs, fleets and battery producers develop and integrate more sophisticated interfaces and vehicles.
+- **Application expansion into more complex medium-duty trucks will occur as knowledge is gained.** Tackling relatively simple and straightforward applications such as box trucks provides the trucking industry with a launching point to design, build, validate and refine battery electric trucks. The industry will learn things such as how much of the battery’s power is consumed by various cab air conditioning and heating demands. It also will learn about how lift gates and other peripheral devices tax power consumption. This knowledge can be carried over to more difficult applications, providing a “known step” as they work through the issues in other more complex applications.
+- **Other aspects such as driver attraction and retention benefits, maintenance savings and infrastructure challenges exist as they have for other market segment use cases.** As described in the three previous RoL-E market segment reports, battery electric trucks will offer both benefits and challenges. Finding grants and incentives to make the vehicles more affordable is not easy and available funds disappear quickly when they become available. Charging infrastructure presents an entirely new set of challenges for fleets from parking lot planning, to building permits, inspection approvals and operations. What has been very positive is the response of the drivers that have driven these electric trucks. The vehicles offer many positive attributes that drivers find attractive at a time when drivers are hard to both find and keep; these differences can be valuable.
+
+> **"It is not just a truck that is electric. It is a truck that is going to let them do what they need to do. They will accomplish their job with a couple of things missing — there won’t be any noise, there won’t be any heat, there won’t be any vibration. Drivers will finish their shifts feeling rejuvenated because they don’t have the wear and tear on their bodies."**
+> — Gary Lalonde, vice president of truck sales, Lion Electric
+
+<!-- page: 18 -->
+
+> **Figure ES6 — LESSONS LEARNED ABOUT MEDIUM-DUTY BOX TRUCKS DURING RUN ON LESS – ELECTRIC**
+> Type: infographic / grid diagram
+> Series: Lessons Learned
+> Values:
+> - Battery integration can take many forms.
+> - In order to be valuable for medium-duty box trucks, public charging stations need to be bigger.
+> - Training, training and even more training will be needed.
+> - Expanded production capacity is needed for body builders and dealers.
+> - The public will like medium-duty BEVs in their neighborhoods.
+> - Drivers will love electric medium-duty box trucks.
+> - Consolidation of truck OEMs is expected.
+> - Predicting battery life is difficult with significant body loads.
+> - New BEV OEMs are emerging frequently.
+> - Application expansion will happen.
+> - Charging ports on the trucks should be standardized.
+> - Body integration will be new and challenging.
+> Notes: Title: "LESSONS LEARNED - What NACFE learned while conducting Run on Less – Electric". Includes a link: "(CLICK HERE FOR A LARGER VIEW)".
 
 <!-- page: 19 -->
 # 1 INTRODUCTION

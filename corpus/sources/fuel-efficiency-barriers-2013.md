@@ -8,7 +8,21 @@ Acknowledgements page
 Table of Contents page
 
 <!-- page: 4 -->
-Executive Summary (continued on page 5)
+
+Barriers to Increased Adoption of Fuel Efficiency Technologies in Freight Trucking
+
+July 2013 Page 4
+
+## Executive Summary
+
+Worldwide, light-duty passenger vehicles and heavy-duty vehicles such as tractor-trailers, which are primarily for freight transport, account for about three-quarters of all transportation energy use and climate impacts (IEA 2009). Reducing fuel consumption and emissions of CO2 and other greenhouse gases (GHGs) from road transport lessens the negative climate and energy security impacts of the transportation sector. In the US, heavy-duty vehicles account for 4% of the vehicles, but are responsible for over 20% of the total transportation petroleum use, with the long-haul trucking sector responsible for 70% of that total (DOE 2009). Until recently, worldwide efforts to reduce energy consumption through improved vehicle efficiency have been focused primarily on light-duty vehicles. As passenger vehicles become significantly more fuel efficient in the coming years, the relative importance of the heavy-duty sector will continue to grow. The potential impact of widespread adoption of efficiency technologies in the freight sector is significant. Many efficiency technologies are commercially available to improve the fuel efficiency of tractor-trailers, yet many of the technologies are slow to be adopted. 
+
+From November 2012 through May 2013, the North American Council for Freight Efficiency (NACFE) and Cascade Sierra Solutions (CSS) conducted a study for the International Council for Clean Transportation (ICCT) to better understand the existing barriers that are impeding the adoption of fuel-saving technologies for the on-road freight sector. The project’s objective is to seek a deeper and broader understanding of the critical questions in the decision-making process related to the adoption of these technologies. 
+
+Data for this project was collected using in-person interviews, focus groups, and online surveys of a number of stakeholders throughout the on-road freight industry. The stakeholders that were chosen play important roles in their respective companies in the decision-making process about technologies for tractor trucks and trailers. The team engaged not only end users (i.e. trucking fleets and owner-operators), but also stakeholders throughout the trucking value chain. The end users included large (i.e. companies that own more than 1,000 trucks) and medium (100-1,000 trucks) for-hire fleets, private fleets, lease/rental fleets, fleets that exclusively purchase used trucks, and owner-operators. The other stakeholders included companies within the truck and trailer supply chains that manufacture, sell, integrate, and service fuel-saving technologies. Altogether, the companies included leading engine and transmission manufacturers, aerodynamic device developers, tractor and trailer builders, truck dealers, fleet operators, shipping companies, and owner-operators. In all, in-person or telephone interviews were conducted with 40 representatives within 29 companies, and, in addition, responses from nearly 1,900 owner-operators around the country were received via an online survey. 
+
+Upon evaluation of the survey and interview responses, several barriers were consistently identified across all of the stakeholder groups. The five predominant barriers are:
+* Lack of credible information
 
 <!-- page: 5 -->
 Executive Summary (continued)
@@ -21,13 +35,42 @@ Executive Summary (continued)
 > Notes: Shows "Lack of Credible Information" as an overarching barrier pointing to "Uncertain Payback Time", "Insufficient Reliability", "Lack of Access to capital", and "Slowed Technology Development and Deployment", which in turn points to "Lack of Technology Availability".
 
 <!-- page: 6 -->
-Key findings
+
+Barriers to Increased Adoption of Fuel Efficiency Technologies in Freight Trucking
+
+July 2013 Page 6
+
+While these five barriers were identified as somewhat universal for the entire pool of stakeholders, not all stakeholders are impacted to the same extent by each barrier. Based on the diverse input from the study, there were a number of general differences in perspectives among the stakeholders about the adoption of efficiency technology. All stakeholder groups had a high level of consensus with one another on the barriers of lack of credible information and uncertainty around payback. Insufficient capital was a much bigger issue for the small end users (medium fleets, used truck fleets, and owner-operators) than their larger company counterparts, who stated that their organizations would commit the capital if there is a high degree of confidence that the technology will pay back. End users were generally more critical of new product reliability than the component manufacturers or tractor and trailer original equipment manufacturers (OEMs). Concerning the lack of product availability as an important barrier, all of the end users as well as the manufacturers of individual technologies were very outspoken about this issue. The truck and trailer integrators, on the other hand, did not see this as a significant issue.
+
+### Key findings
+
+*Payback time.* This study suggests that all fleets make decisions to buy new technologies using a payback calculation, and the manufacturing industry also uses payback time as a key metric in determining what products to develop and bring to market. Though the responses varied, the stated expectation for payback time was typically half of the truck ownership cycle. Interview responses showed that large for-hire fleets generally purchase new trucks and operate them four to six years, which translates to a payback time expectation of two years so that in the final two or more years of truck ownership, the fleet can see a return on investment. Truck and trailer OEMs and component suppliers customarily use two years or less as the benchmark for payback time, which signals that the requirements of the fleets with the shortest ownership cycles are driving the product development process for the entire industry. Payback calculations seem to vary in terms of the parameters that are included in the calculation and tend to be rather conservative to reflect the uncertainty surrounding the fuel savings, reliability, durability, and additional maintenance or operations impacts that are associated with a technology.
+
+*Capital costs.* Some fleets shared that access to capital is an issue, even if the fleet has confidence that a fuel-saving technology delivers a payback for their operations. New equipment costs (adjusted for inflation) have increased significantly over the past 10 years, and the money a fleet can spend on fuel-saving technologies compete against driver amenities to better attract and retain drivers and other new technologies to improve safety, communications and routing.
+
+*Credible information.* Verifying performance in the early stages of technology deployment is challenging, and a multitude of independent testing efforts by multiple fleets and manufacturers is commonplace. Conflicting word-of-mouth experiences about technology performance often causes confusion with fleets that are interested in adopting a technology and presents challenges to manufacturers and suppliers that are attempting overcome the mistrust and high degree of risk aversion that is pervasive in the trucking industry. Fleets seem to understand that it is difficult to stay abreast of all the technologies being developed by performing all of the testing themselves, but they rarely have full confidence in external results.
 
 <!-- page: 7 -->
-Reliability and concluding notes
+
+Barriers to Increased Adoption of Fuel Efficiency Technologies in Freight Trucking
+
+July 2013 Page 7
+
+*Reliability.* High reliability is a crucial factor for an end user to purchase a technology. Early adopter fleets understand that new products often require improvements in later generations. However, based on interview responses, insufficient reliability with some recent new product launches has introduced concern and skepticism, likely delaying or eliminating demonstration projects and adoption decisions.
+
+This study was solely focused on characterizing the adoption barriers for fuel-saving technologies for tractor-trailers, not exploring strategies for addressing or overcoming them. However, the findings of this project can lead to more in-depth analysis of the policy measures and other ways to encourage increased development and deployment of fuel-saving technologies and practices in the trucking sector.
 
 <!-- page: 8 -->
-# I. Introduction
+
+Barriers to Increased Adoption of Fuel Efficiency Technologies in Freight Trucking
+
+July 2013 Page 8
+
+## I. Introduction
+
+The trucking sector has proved successful in improving efficiency over the decades. The total cost of moving goods in the U.S. as a percentage of Gross Domestic Product (GDP) has been cut in half since the early 1980s, from 18% to around 9%, according to ACT Research. While, there are likely a number of factors that have contributed to this decline in costs, including advances in logistics efficiency (i.e. routing, load management, packaging, etc.) and infrastructure improvements, increases in tractor-trailer fuel efficiency have likely been an important contributor in decreasing the overall costs of on-road goods movement. However, many challenges continue to exist for trucking fleets, owner-operators, and the companies that manufacture and sell tractor trucks, trailers, and equipment used by these heavy-duty vehicles. Some of the challenges for the industry include driver shortages, high rates of driver turnover, rising costs of fuel and new equipment and increasingly stringent regulations targeting criteria pollutant emissions as well as fuel efficiency and greenhouse gases (GHGs).
+
+The barriers to developing and deploying fuel-saving technologies are the subject of this study. Figure 2 below shows a 2012 estimate of the cost breakdown for long-haul trucking operations in dollars per mile according to the American Trucking Research Institute (ATRI 2012). Fuel costs, driver salaries, and the costs of the trucking equipment dominate the overall costs of Class 8 tractor-trailer use. Capital equipment costs have been rising sharply driven by a number of factors, including the introduction of federal criteria pollutant emissions regulations that have required reductions in particulate matter and nitrogen oxide emissions of roughly 90% over the past 10 years. According to Manufacturer Suggested Retail Price (MSRP) data collected for four representative vehicles, the price of tractor trucks increased by roughly 14% (in 2012 dollars) between model years 2003 and 2012 (Price Digest 2013). However, over this same time period, diesel fuel has had a much larger percent increase, rising from an average of $1.88 per gallon in 2003 to $3.97 in 2012 (both values given in 2012 dollars), which is an increase of 111% (EIA 2013, BLS 2013). For context, a new sleeper tractor purchased in 2013 for $125,000 consumes roughly $125,000 in fuel in about 18 months, assuming the tractor drives 120,000 miles per year at $4 per gallon diesel and 6 miles per gallon.
 
 <!-- page: 9 -->
 > **Figure 2 — Cost of Trucking- Dollars per Mile**
@@ -46,13 +89,56 @@ Reliability and concluding notes
 > Notes: Source: NAS 2010
 
 <!-- page: 11 -->
-Literature review (continued)
+
+Barriers to Increased Adoption of Fuel Efficiency Technologies in Freight Trucking
+
+July 2013 Page 11
+
+Nonetheless, the idea of the energy paradox offers an important foundation for studying market barriers in the on-road freight sector.
+
+In trying to understand what drives and inhibits the diffusion of new technologies, economists have considered how adoption is shaped by both awareness of new technologies and changing costs and benefits for individual purchasers (Jaffe and Stavins 1994). While these processes may be different for each technology and sector, economists have identified a number of market barriers that inhibit diffusion. For energy efficiency technologies in particular, these include several market failures and other difficulties that drive the energy paradox.
+
+Firstly, a common barrier to increased energy efficiency is a lack of credible information about technologies. If information on energy efficiency is underprovided, this constitutes a market failure (Jaffe and Stavins 1994). However, this barrier could also simply be due to the high costs faced by each actor of obtaining information and performing cost-benefit calculations. Another major market failure is the principal-agent, or split-incentive problem, which exists if the actor that uses energy does not also pay for energy or energy efficiency investments, leading to an overuse of energy or an underinvestment in energy efficiency (Jaffe and Stavins 1994).
+
+Several barriers also relate to the uncertainty inherent in making energy efficiency investments. For example, technology will be underused if firms are unable to access credit due to lack of money available to invest, or if firms are unable to communicate the benefits of their investment to a creditor or when reselling the unit. Due to uncertainty about a technology's effectiveness and the prices of a technology and energy, a firm or consumer could rationally decide that the benefits are too uncertain, or that it makes sense to preserve its "option value," the ability to wait to see if a better investment would be available in the near future (Ansar and Sparks 2009). Other studies have focused on behavioral drivers of the energy paradox (Ansar and Sparks 2009), although these have been focused on consumer goods.
+
+In researching available technologies for heavy-duty vehicle efficiency, the project team reviewed other studies related to the barriers to technology adoption in commercial vehicles used in regional and long-haul goods movement. Several studies have looked at market barriers particularly for energy efficiency in the on-road freight sector, although it has historically received less attention than other sectors. Most studies have used surveys and interviews to assess market barriers. With the exception of the split-incentive problem, studies found market barriers to be more significant for smaller companies and technologies that require a significant capital investment.
+
+A study of the European freight sector commissioned by ICCT found evidence that there are typically greater barriers to technology improvements, with many trucking companies opting to investment in operational improvements instead. Another finding was that smaller firms had less ability to research technological improvements and to protect against growing fuel prices (CE Delft 2012). Similarly, an online survey of trucking companies in Finland found that effective but simple actions (i.e. idling reduction, speed limitation, checking tire pressure) were implemented more often than those requiring larger investment or knowledge
 
 <!-- page: 12 -->
-Literature review (continued)
+
+Barriers to Increased Adoption of Fuel Efficiency Technologies in Freight Trucking
+
+July 2013 Page 12
+
+(especially if there are a lot of options available, as is the case with motor oils and tires) (Liimatainen et al. 2012). NACFE (2011) studied adoption rates in the United States fleet of a range of technologies, identifying high costs of information, difficulty with monitoring costs, and lack of increased resale value due to energy efficiency as inhibiting the adoption of certain technologies.
+
+Goodyear Dunlop (2012) interviewed fleet managers in the European Union and found that nearly half of respondents, especially smaller companies, said they lacked the sufficient knowledge of the technology available to increase fuel efficiency. Real-world evaluation was often cited as the only reliable way to test for fuel efficiency, as companies reported lack of trust in fuel savings claims made by OEM's. These risks caused firms, especially smaller ones, to focus on smaller investments involving maintenance and retrofitting rather than purchasing new trucks. The Carbon War Room (2012) identified large upfront costs and small profit margins in the trucking sector, truck leasing practices, and a lack of awareness and trust in fuel efficiency upgrades as barriers in the United States. Similarly, Ellram and Golicic (2011) found that lack of information and difficulty financing upgrades were major barriers, especially for smaller firms.
+
+Several studies also found evidence of contract structures that created split incentive problems. Of the respondents for the CE Delft study (2012), a roughly 50% of trucking companies used fuel surcharges and/or open book contracts, which allow firms to directly pass on fuel costs (or additional fuel costs after surpassing a defined threshold) to the shipping (or client) entity. In another example of how contract structures can create split incentives, the Carbon War Room (2012) found that leased trucks tended to be less energy efficient.
+
+The findings from these previous studies provided the team insights for designing the data collection and analytic framework for this project. From the various studies, a number of findings became clear. Foremost, it was clear that there are many technologies for the tractor-trailer that, when combined, can dramatically increase fuel efficiency. Efficiency technologies are available for the powertrain (e.g., engine, accessories, and transmission) as well as tractor and trailer load reduction (e.g., lightweighting, aerodynamics, tires) (NAS, 2009; US NREL, 2013). Many of these technologies are available not only for new heavy-duty vehicles, but also for existing in-use fleet (Transplace, 2012; NACFE, 2013; CWR, 2012; Ellram and Golicic, 2011). Several researchers have begun to better understand why the efficiency technologies are not being more widely adopted in the market place (e.g., CE-Delft, 2012).
+
+There are, however, significant barriers to adopting these technologies. This study's intent is to work with the industry to identify and better understand the barriers that exist to adopting these technologies on North American tractors and trailers. The objective of the project is to use interviews and surveys of various entities within the trucking sector to better understand the specific barriers that exist in deploying technologies that improve fuel efficiency in Class 7 and 8 tractor-trailers
 
 <!-- page: 13 -->
-# II. Study Design and Methodology
+
+Barriers to Increased Adoption of Fuel Efficiency Technologies in Freight Trucking
+
+July 2013 Page 13
+
+## II. Study Design and Methodology
+
+This section outlines the major elements and rationale for the study design and methodology. The methodology for the study was developed, in collaboration with ICCT and involved surveying eleven stakeholder groups (e.g., large fleets, owner-operators, shippers, manufacturers). Overall, the surveys included in-person interviews and focus groups, conference calls, and online input from various stakeholders within the long-haul trucking industry. As part of the processing of the high volume of input, the study team processed the interview and survey results from dozens of questions into overall themes during a findings workshop conducted in February 2013.
+
+### Survey design
+
+The focus of the person-to-person interviews and online survey was to engage individuals from companies that are involved in the use, development, manufacturing, sales, and aftermarket support for tractor and trailer technologies. To better reach companies that are actively making decisions regarding fuel-saving technologies, the project team targeted "lead users" for the in-person and teleconference interviews. *Lead users* is a term developed by Professor Eric von Hippel (Von Hippel 2005) of the Massachusetts Institute of Technology and refers to companies that are "ahead of the majority of users in their populations with respect to an important market trend and expect to gain relatively high benefits from a solution to the needs they have encountered there."
+
+During and after the interviews, the study team worked with lead users to ensure the data collected during interviews clearly reflects their perspectives on the barriers to technology adoption, their own decision-making process with regard to truck and trailer technology, and the other companies that are connected to all aspects of their industry. As aforementioned, lead users were targeted from two general areas – end users and industry supply chain – and several stakeholder subgroups were identified within these areas. End users, as defined in this study, are those companies or individuals who buy and operate commercial tractor trucks. Many of the fleets interviewed for this project have been early adopters of a number of fuel-saving technologies for both tractors and trailers. Individuals within companies who make the actual purchase decisions whether or not to invest in technologies for improved fuel efficiency were targeted for interviews. This end user group includes fleets (large, medium, private/retail, lease/rental, used truck) and owner-operators (i.e., as defined in this study, those individuals or companies who own and operate less than 5 trucks). The second area, the industry supply chain, includes companies that support the development, sale and delivery of the technologies into the marketplace. Within this area, the project team targeted major truck original equipment manufacturers (OEMs) as well as key component suppliers (e.g. engines, transmissions, tires, aerodynamic devices) that are responsible for bringing various fuel-saving technologies to market. In addition, truck dealers were also included in the project.
+
+Data was received and analyzed from the groups shown in
 
 <!-- page: 14 -->
 Table 1 companies list and table:
@@ -73,13 +159,54 @@ Table 1 companies list and table:
 | | Truck Dealers | Sales, aftermarket, repair and customer support |
 
 <!-- page: 15 -->
-Stakeholder descriptions (continued)
+
+Barriers to Increased Adoption of Fuel Efficiency Technologies in Freight Trucking
+
+July 2013 Page 15
+
+sleepers with sophisticated communications, entertainment and other amenities for the drivers who essentially "live" in their trucks. As described in more detail in the findings section below, tractors are generally traded every 4-6 years to ensure maximum uptime and fuel efficiency. Therefore, high residual values are important to their business model. Most of these companies operate in all lower 48 states (or all provinces of Canada), and some do business in Mexico. They primarily use company drivers but many contract owner-operators for specialized freight or to handle seasonal or peak load periods. Company driver turnover is an issue and averages around 100% per year over the economic cycle. Some of these fleets utilize significant numbers of owner-operators as independent, dedicated contractors to manage variability in their business.
+
+*Retail/Private Fleets* – These companies are either in the business of hauling their own products between their plants and distribution centers and to the retail market or in the retail package delivery business. Private fleets can be in the manufacturing, wholesale, retail, food or beverage business. In addition to class 8 tractors many operate class 5-7 delivery units on a local basis. Typically the retail/private fleet who owns their trucks keeps them 7-10 years or even longer. Nearly half of all Private fleets utilize full service maintenance leasing as their primary business in not trucking and they do not want to invest in their own service facilities. Driver turnover is quite small, around 22% versus about 100% for for-hire fleets, as the drivers are company employees with benefits, including retirement and 401k plans. About 90% of the tractors are daycabs as the routes are designed for the drivers to return to a company facility each night. Private fleets will tend to consider retrofitting devices on their fleet as they keep their vehicles for most if not all of their useable life, giving more time to realize the benefits of the devices.
+
+*Medium Fleets* – They operate over 100 but less than 1,000 tractors primarily in the Truck Load for-hire segment of the business. Many operate on a regional basis or haul specialized freight nationwide. Trailers include dry freight & refrigeration vans and platform (flatbed) trailers for hauling equipment or manufacturing materials. They have many of the same challenges as their larger for-hire counterparts, but driver turnover tends to be lower as the smaller companies can better interact with the operators.
+
+*Lease/Rental* – This vocation includes two very large NAFTA firms, Ryder and Penske, some regional companies and truck OEM associated groups of independent truck dealers. They purchase class 3-8 trucks to rent or lease to others (primarily to private fleets). Rental trucks are for shorter terms and leased trucks (charged at a monthly and per mile basis) for longer terms. Lease companies handle the specifying, purchasing, financing, licensing and maintenance for their own trucks. Their service facilities also provide washing and fueling for their customers. Many leasing companies operate their own resale lots due to the short trade cycle and high volume of trucks in this vocation, and may function as a fleet utilizing equipment that they choose not to sell. Leasing companies are known for their high level of understanding of how the equipment performs, particularly in its reliability and durability. Due to the fact that they have the exposure in the lease contract for poor reliability but not for fuel efficiency, these companies monitor, track and make purchase decisions with sophisticated tools to thoroughly understand every component's reliability.
+
+*Used Fleets* – Fleets who primarily purchase used trucks in the for-hire business are considered used fleets for this study. They typically operate under 200 units, primarily class 8 tractors, and have shorter hauls than the large
 
 <!-- page: 16 -->
-Stakeholder descriptions (continued)
+
+Barriers to Increased Adoption of Fuel Efficiency Technologies in Freight Trucking
+
+July 2013 Page 16
+
+fleets as many operate on a regional basis. Their business model is focused more on lower cost freight thus the dependence on lower priced used trucks. They depend on the first truck purchaser's specification expertise and their own understanding of the duty cycles they operate in when they select these used trucks. These fleets might consider retrofits and tend to perform much of their own maintenance, as they are attempting to extend the equipment's usable life.
+
+*Shippers and Logistics* – Shippers are characterized as firms who need to move freight. They are the customers of the fleets/carriers. Over the past few decades a new brokering enterprise has emerged known as Third-party Logistics providers. These firms work between Shippers and Carriers to make efficient decisions for using equipment to ship freight. These companies help make choices concerning various intermodal methods (rail, long-haul truck, regional trucks, ships, etc.), routing and load sharing, to name a few strategies. Some also operate a fleet on a for-hire basis, and some do not.
+
+*Owner-operators* – These are small business people who own, maintain and drive their own trucks. They can own between 1-5 units, mostly class 8 tractors used for long-haul for-hire trucking. From the survey results, they primarily purchase used tractors (average age 7 years) and drive them an average of 105,000 miles annually. About 70% of owner-operators are leased by the mile or percent of the load to larger carriers, mostly truckload firms. Leased owner-operators tend to have more security and get more benefits, such as truck leasing/purchasing options, using the company's fuel cards, training and load procurement. The rest are truly independent contractors often obtaining their freight via an association with large logistical firms like Land Star and Dart, or occasionally on their own via emerging internet based tools. As discussed in more detail in the findings section, they often own their trailers and operate on a 1:1 trailer to tractor ratio, making trailer technologies more attractive for them as their trailers are constantly accumulating the miles and benefits.
+
+*Tractor OEMs* – Truck Original Equipment Manufacturers are worldwide designers and builders of class 5-8 trucks and tractors. For North America they build units in NAFTA and retail and support their products through a channel of independent truck dealers. All truck OEMs also offer both commercially available and proprietary powertrains including engines, transmissions and axles. They also provide customer financing and a full menu of after the sale support. These firms engineer and integrate features onto the equipment they manufacture and must make tradeoff decisions to include items that help deliver efficiency and operations improvements for their end user, fleet customers. For some product features, OEMs control the design very tightly, including intellectual property rights and for others; they rely on suppliers for the technologies. Oftentimes, the OEMs are those who manage regulation compliance surrounding emissions and other requirements such as safety, etc. These companies have extensive engineering and product validation requirements and capabilities to ensure their and their suppliers' products meet the regulatory and customer expectations. They develop extensive understanding of how their customers use their products, have "voice" of the customer processes to define design requirements, design, prototype and test, demonstrate, manufacture and support the products.
+
+*Trailer OEMs* – Trailer Original Equipment Manufacturers are primarily US-based builders of highway trailers used in commercial transportation. Products include dry freight vans, refrigerated vans, platform (flatbed) trailers, tanks, and intermodal container chassis. Like tractor OEMs they sell and support their products through an
 
 <!-- page: 17 -->
-Stakeholder descriptions (continued) and Data collection
+
+Barriers to Increased Adoption of Fuel Efficiency Technologies in Freight Trucking
+
+July 2013 Page 17
+
+independent channel of OEM contracted trailer dealers. Compared to tractors OEMs, trailer OEMs have less employees, and their product development cycle times are much shorter.
+
+*Established Component Suppliers* – These companies provide engines, transmissions, clutches, front and rear axles, suspensions, brakes systems, electrical components, tires, etc. to the truck and trailer OEMs. They promote components branded as their own but will also provide private label components for OEMs if desired. Most have been in the industry for most of the 100+ years it has existed and continually develop, build and sell products that meet customer expectations. They understand the intricacies of the business very well and have significant and deep relationships with the end user fleets and owner-operators. These relationships are useful as they promote efficient development of capable and robust products for their customers' customers. At times, this creates some tension with the tractor and trailer OEMs, but ultimately collaboration is strong as tractor and trailer builders work closely together to deliver the features integrated on the equipment for production.
+
+*New Technology Suppliers* – As emissions requirements have expanded and fuel prices doubled in the last 6 years, new technologies have emerged from suppliers who are either startups or have not supplied the trucking industry in the past. These firms have emerged out of research institutions or vehicle markets such as the passenger car industry. Sometimes, companies in this group of suppliers are less knowledgeable of the trucking industry and oftentimes offer insights that diverge from views of the established manufacturers. For this study, a diverse group was selected, which included companies that specialize trailer aerodynamics, advanced engine controls, and operational telematics respectively.
+
+These 12 groups, including the truck dealers, offer a comprehensive set of perspectives on the barriers to technology adoption. Each stakeholder group was asked common questions to more deeply understand all perspectives on a topic. In some cases, the supply chain interviewees were asked to provide answers from the end users perspective. That is, answer this question as you think your customer fleets would. For example, all were asked the required payback period in months that is acceptable for a fleet to move forward a purchase a technology. As mentioned earlier, companies and individuals selected for interviews and the owner-operators included in the survey, are often lead users. They typically understand and recognize the opportunities that fuel efficiency technologies can offer their businesses and have a perspective of those companies who are later adopters or non-adopters.
+
+### Data collection
+
+The study ultimately included four different data collection tools. Table 2 summarizes the four main methods of in-person interviews, conference calls, focus groups, and online surveys. The methods were chosen to maximize the amount of information that could be gleaned from various industry stakeholders in an efficient manner. The project team interacted with individuals within larger firms via both face-to-face meetings and conference phone calls using interview templates. An online survey was developed to solicit responses from owner-operators. Example survey templates and interview questions can be found in Appendix B, C and D.
 
 <!-- page: 18 -->
 | Data collection method | Targeted lead users | Details |

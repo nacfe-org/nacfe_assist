@@ -2,7 +2,26 @@
 Cover page: Title page for "RUN ON LESS - MESSY MIDDLE REPORT: HOW NACFE HELPED BRING CLARITY TO THE MESSY MIDDLE" with an aerial photograph of a semi-truck with dual tanker trailers.
 
 <!-- page: 2 -->
-Page 2: Abstract and quote page.
+
+### ABSTRACT
+
+This report documents the planning, execution and findings from the NACFE Run on Less – Messy Middle (RoL-MM). This Run focused on heavy-duty Class 8 trucks — sleepers and day cabs — in long-haul return-to-base and over-the-road duty cycles.
+
+The Run featured the multiple powertrain solutions currently available to fleets including battery electric, hydrogen fuel cells, renewable natural gas, renewable and bio diesel. It featured four diesel trucks, three natural gas trucks, four battery electric trucks and two hydrogen fuel cell trucks. Products from eight manufacturers were featured in the Run
+
+The demonstration period was September 8 through September 25, 2025, with continuous tracking of vehicle parameters via Geotab.
+
+> **Figure 1 — Photograph of Denise Rondini**
+> Type: photograph
+> Notes: Headshot of Denise Rondini, Director of Communications, NACFE.
+
+“This report is a blueprint that includes all the steps involved in taking Run on Less – Messy Middle from an idea to a three-week fuel efficiency event. We wanted to bring some clarity to the long-haul portion of the trucking industry and all the pieces associated with the Run — Bootcamp, site visits, interviews, videos, social media campaigns — did just that.”
+
+— Denise Rondini, Director of Communications, NACFE
+
+---
+
+© 2026 North American Council for Freight Efficiency. All rights reserved. The contents of this document are provided for informational purposes only and do not constitute an endorsement of any product, service, industry practice, service provider, manufacturer, or manufacturing process. Nothing contained herein is intended to constitute legal, tax, or accounting advice, and NACFE assumes no liability for use of the report contents. No portion of this report or accompanying materials may be copied, reproduced, or distributed in any manner without express attribution to the North American Council for Freight Efficiency.
 
 <!-- page: 3 -->
 Page 3: Authors & Acknowledgements and 2026 Fiscal Support (Sponsors/Supporters).
@@ -26,34 +45,346 @@ Page 8: Table of Figures.
 Page 9: Table of Figures (continued).
 
 <!-- page: 10 -->
-Page 10: Executive Summary.
+
+EXECUTIVE SUMMARY – ELECTRIC DEPOTS ARE EVOLVING: HOW 10 FLEETS GREW THEIR BEV POPULATIONS
+
+> **Photograph**
+> Type: photograph
+> Notes: Decorative photograph showing a white Class 8 tanker truck driving on a road alongside a lake, with the "RUN ON LESS MESSY MIDDLE" logo overlaid.
+
+# HOW NACFE HELPED BRING CLARITY TO THE MESSY MIDDLE
+
+Run on Less – Messy Middle (RoL-Messy Middle) was a three-week demonstration focused on 13 fleets operating trucks with four powertrain solutions — diesel/renewable diesel, natural gas/renewable natural gas, battery electric and hydrogen fuel cell. The goal of Run on Less – Messy Middle was to bring clarity to the long-haul segment of the market. The purpose of this demonstration was to learn about the performance of heavy-duty Class 8 trucks — sleepers and day cabs — in long-haul return-to-base and over-the-road duty cycles.
+
+The goal of the Run was to explain the various alternative powertrain options in multiple long-haul duty cycles and investigate the need for infrastructure changes to accommodate those alternative-fueled vehicles.
+
+Thirteen fleets participated in Run on Less – Messy Middle sharing what they are doing to decarbonize their operations. As in previous Run on Less demonstrations, the technology is either commercially available or representative of the vehicle manufacturer’s plans.
+
+While long-haul represents a small portion of the total trucking industry, it contributes a significant portion of emissions. If we are going to decarbonize trucking, we need to better understand the options available to fleets operating in that duty cycle and help them determine the powertrain solution that is best for their specific application. Also, given the challenges of long haul and in particular over-the-road irregular routes, this decarbonization will likely take decades, allowing for multiple phases for many fleets. Fleets can decarbonize by dramatically improving their diesel MPG, then use either bio or renewable diesel or natural gas before completing the journey with battery or fuel cell electric trucks.
+
+### ACKNOWLEDGMENTS
+
+**NACFE Report Team:**  
+**Mike Roeth**, NACFE Executive Director  
+**Denise Rondini**, Lead Author, NACFE Communications Director, and President of Rondini Communications  
+**Yunsu Park**, NACFE Director of Engineering  
+**Kim Ehrenhaft**, NACFE Design Director  
+
+---
+
+© 2026 North American Council for Freight Efficiency. All rights reserved. The contents of this document are provided for informational purposes only and do not constitute an endorsement of any product, service, industry practice, service provider, manufacturer, or manufacturing process. Nothing contained herein is intended to constitute legal, tax, or accounting advice, and NACFE assumes no liability for use of the report contents. No portion of this report or accompanying materials may be copied, reproduced, or distributed in any manner without express attribution to the North American Council for Freight Efficiency.
 
 <!-- page: 11 -->
 Page 11: Sponsors page.
 
 <!-- page: 12 -->
-Page 12: Participating Fleets page.
+
+CONFIDENCE REPORT EXECUTIVE SUMMARY – MAKING SENSE OF HEAVY-DUTY HYDROGEN FUEL CELL
+EXECUTIVE SUMMARY – HOW NACFE HELPED BRING CLARITY TO THE MESSY MIDDLE
+
+# PARTICIPATING FLEETS
+
+* **4Gen Logistics**
+  * Technology: ELECTRIC
+  * OEM: Volvo
+  * Location: Rialto, CA
+
+* **Albert Transport**
+  * Technology: DIESEL
+  * OEM: Freightliner
+  * Location: Laredo, TX
+
+* **Frito-Lay**
+  * Technology: BIODIESEL
+  * OEM: Volvo
+  * Location: Topeka, KS
+
+* **Joyride Logistics**
+  * Technology: ELECTRIC
+  * OEM: Windrose
+  * Location: Phoenix, AZ
+
+* **Kleysen Group**
+  * Technology: NATURAL GAS
+  * OEM: Kenworth
+  * Location: Edmonton, AB
+
+* **Mesilla Valley Transportation**
+  * Technology: DIESEL
+  * OEM: International
+  * Location: El Paso, TX
+
+* **Nevoya**
+  * Technology: ELECTRIC
+  * OEM: Freightliner
+  * Location: Colton, CA
+
+* **Penske**
+  * Technology: FUEL CELL
+  * OEM: Hyundai
+  * Location: Lancaster, TX
+
+---
 
 <!-- page: 13 -->
-Page 13: Participating Fleets page.
+
+CONFIDENCE REPORT EXECUTIVE SUMMARY – MAKING SENSE OF HEAVY-DUTY HYDROGEN FUEL CELL
+EXECUTIVE SUMMARY – HOW NACFE HELPED BRING CLARITY TO THE MESSY MIDDLE
+
+# PARTICIPATING FLEETS
+
+* **Pilot**
+  * Technology: FUEL CELL
+  * OEM: Hyundai
+  * Location: Bloomington, CA
+
+* **Saia LTL Freight**
+  * Technology: ELECTRIC
+  * OEM: Tesla
+  * Location: Stockton, CA
+
+* **Schneider**
+  * Technology: RENEWABLE DIESEL
+  * OEM: International
+  * Location: Phoenix, AZ
+
+* **UPS**
+  * Technology: NATURAL GAS
+  * OEM: Kenworth
+  * Location: Salt Lake City, UT
+
+* **Wegmans**
+  * Technology: NATURAL GAS
+  * OEM: Peterbilt
+  * Location: Rochester, NY
+
+Some of the vehicle-manufacturer pairings that participated in Run on Less – Messy Middle are part of California Climate Investments, a statewide initiative that puts billions of cap-and-trade dollars to work reducing greenhouse gas emissions, strengthening the economy, and improving public health and the environment — particularly in disadvantaged communities.
+
+---
 
 <!-- page: 14 -->
-Page 14: Selecting the Fleets section and Figure ES1.
+
+CONFIDENCE REPORT EXECUTIVE SUMMARY – MAKING SENSE OF HEAVY-DUTY HYDROGEN FUEL CELL
+EXECUTIVE SUMMARY – HOW NACFE HELPED BRING CLARITY TO THE MESSY MIDDLE
+
+## Selecting The Fleets
+
+Once the decision was made to focus the 2025 Run on the Messy Middle in the long-haul segment of trucking, the task turned to finding the right mix of fleets to participate in the Run. NACFE Executive Director Mike Roeth designed four teams of what he termed “dynamic duos” to vet fleets for the Run.
+
+These dynamic duos compiled an initial list of more than 30 fleets that were good candidates for the Run. They then began to review those fleets to see which made the most sense to include in the Run based on various criteria, including the fact that they had to have the truck in operation in their fleet by May 2025, that they were willing to have their trucks outfitted with Geotab devices, and that they were willing to allow NACFE staff along with a video crew to come on site to interview key personnel and capture video and still images. See Figure ES 1 for a schedule of Run on Less – Messy Middle timeline of activities.
+
+After careful evaluation and after consulting the fleets, the list was winnowed down to 13 fleets — four fleets operating diesel-powered trucks, three operating natural gas trucks, four operating battery electric trucks and two operating hydrogen fuel cell trucks. NACFE strived to select fleets across North America that operated both sleeper cabs and day cabs in return-to-base and over-the-road duty cycles. Fleets were located across the US and Canada in New York, California, Utah, Texas, Arizona, Kansas and Edmonton, AB. See Figure ES 2.
+
+> **Figure ES1 — RUN ON LESS – MESSY MIDDLE TIMELINE**
+> Type: timeline diagram / infographic
+> Axes: none
+> Series: Efficiency Technologies, Setting the Stage, Bootcamp, The "Show of the Run", Analysis and Findings
+> Values:
+> - Target Operations: Return-to-Base and Over-the-Road Long Haul; HD Tractors: Day Cabs and Sleepers; Truckload, Less Than Truckload and Private
+> - Efficiency Technologies (Solutions by Commercial Readiness): Diesel, RD and BioD; Renewable Natural Gas; Battery Electric; Hydrogen Fuel Cell; Hydrogen ICE; Hybrids; Autonomy?
+> - Setting the Stage (Aug '24 - Feb '25): Full Run planning, Monthly Thought Leadership publications. Major Event: Jan – Announce Firm Plans
+> - Bootcamp (Feb '25 - Aug '25): Group training sessions on all solutions, Possible workshops. Major Events: April – Participants, May – ACT Breakfast
+> - The "Show of the Run" (May '25 - Sept '25): Visit sites and create profiles, The 3-week event with data and stories. Major Events: Aug – Fleet Profiles, Sept – The Run
+> - Analysis and Findings (Oct '25 - Jun '26): Finale, Conferences and Workshops, "Operations, TCO and Well-to-Wheels" analysis, Reports. Major Events: Oct – Finale, May – Reports
+> Notes: Timeline graphic covering project phases from August 2024 through June 2026.
+
+---
 
 <!-- page: 15 -->
-Page 15: Run on Less – Messy Middle Fleet Locations and Drivers.
+
+CONFIDENCE REPORT EXECUTIVE SUMMARY – MAKING SENSE OF HEAVY-DUTY HYDROGEN FUEL CELL
+EXECUTIVE SUMMARY – HOW NACFE HELPED BRING CLARITY TO THE MESSY MIDDLE
+
+> **Figure ES2 — RUN ON LESS – MESSY MIDDLE FLEET LOCATIONS**
+> Type: map with fleet location pins
+> Axes: none
+> Series: Fleet locations
+> Values:
+> - Kleysen Group: Kenworth, Natural Gas - Edmonton, AB
+> - Saia: Tesla, Electric - Stockton, CA
+> - 4Gen Logistics: Volvo, Electric - Rialto, CA
+> - Nevoya: Freightliner, Electric - Colton, CA
+> - Pilot: Hyundai, Fuel Cell - Bloomington, CA
+> - UPS: Kenworth, Natural Gas - Salt Lake City, UT
+> - Joyride Logistics: Windrose, Electric - Phoenix, AZ
+> - Schneider: International, Renewable Diesel - Phoenix, AZ
+> - Mesilla Valley Transportation: International, Diesel - El Paso, TX
+> - Frito-Lay: Volvo, Biodiesel - Topeka, KS
+> - Penske: Hyundai, Fuel Cell - Lancaster, TX
+> - Albert Transport: Freightliner, Diesel - Laredo, TX
+> - Wegmans: Peterbilt, Natural Gas - Rochester, NY
+> Notes: Map of North America indicating geographical locations of the 13 participating fleets across different powertrain categories.
+
+Participating fleets were:
+
+• **4Gen Logistics** operated a 2024 Volvo VNR battery electric vehicle out of Rialto, CA.
+• **Albert Transport** operated a 2022 Freightliner Cascadia diesel vehicle out of Laredo, TX.
+• **Frito-Lay** operated a Volvo VNL on B99 biodiesel out of Topeka, KS
+• **Joyride Logistics** operated a Windrose battery electric truck out of Phoenix, AZ.
+• **Kleysen Group** operated a 2025 Kenworth T880 on natural gas out of Edmonton, AB.
+• **Mesilla Valley Transportation** operated an International diesel truck out of El Paso, TX.
+• **Nevoya** operated a Freightliner eCascadia battery electric out of Colton, CA.
+• **Penske** operated a Hyundai XCIENT hydrogen fuel cell truck out of Lancaster, TX.
+• **Pilot** operated a Hyundai XCIENT hydrogen fuel cell truck out of Rialto, CA.
+• **Saia** operated two battery electric Tesla Semis out of Stockton, CA.
+• **Schneider** operated an International LT on renewable diesel out of Phoenix, AZ.
+• **UPS** operated a Kenworth T680 on natural gas out of Salt Lake City, UT.
+• **Wegmans** operated a Peterbilt 567 on natural gas out of Rochester, NY
+
+## The Drivers
+
+Each NACFE Run on Less demonstration relies extensively on the willing participation of drivers. During the five Run on Less demonstrations, NACFE engaged with 63 drivers performing their usual duties. Oftentimes, they are the earliest drivers utilizing new technologies across the entire industry. See Figure ES 3.
+
+---
 
 <!-- page: 16 -->
-Page 16: Drivers and What Was Measured.
+
+CONFIDENCE REPORT EXECUTIVE SUMMARY – MAKING SENSE OF HEAVY-DUTY HYDROGEN FUEL CELL
+EXECUTIVE SUMMARY – HOW NACFE HELPED BRING CLARITY TO THE MESSY MIDDLE
+
+> “It is not a generic fleet anymore; it’s really changed what we’ve had to work on and understand from an equipment planning standpoint, from understanding the nature of the customer’s business so we can get the right equipment to support. That really puts a big challenge on the equipment guys.”
+> – Rob Reich, Chief Adminstrative Officer, Schneider
+
+> **Figure ES3 — RUN ON LESS – MESSY MIDDLE DRIVERS**
+> Type: photograph
+> Axes: none
+> Series: none
+> Values: none
+> Notes: Grid of headshots of 15 drivers participating in the Run on Less demonstration.
+
+The drivers’ insights and firsthand experiences have been crucial to documenting the effectiveness of the new and evolving technologies. These drivers have volunteered to participate in the more complicated process of being interviewed, photographed, filmed, and having every minute of their working shift tracked for the three weeks of the Run. In the past, drivers have gone on to become industry influencers through social media, were invited to speak on panels or to attend industry events and have been interviewed by industry media outlets. The drivers who volunteered to participate in RoL-Messy Middle are a diverse group with a variety of experience levels, ethnicities, ages, and genders.
+
+## What Was Measured
+
+NACFE has created a straightforward way for real-world data to be gathered and shared live on a unique dashboard created for each Run. The trucks were outfitted with Geotab devices, which were used to collect relevant data. See Figure ES 4.
+
+Data points that were captured for all fuel types included the following items.
+
+• **GPS Position Data:** The Geotab GO device includes GPS telemetry tracking for the vehicle,
+
+---
 
 <!-- page: 17 -->
-Page 17: Metrics Captured During Run on Less – Messy Middle.
+
+CONFIDENCE REPORT EXECUTIVE SUMMARY – MAKING SENSE OF HEAVY-DUTY HYDROGEN FUEL CELL
+EXECUTIVE SUMMARY – HOW NACFE HELPED BRING CLARITY TO THE MESSY MIDDLE
+
+> **Figure ES4 — METRICS CAPTURED DURING RUN ON LESS – MESSY MIDDLE**
+> Type: diagram / infographic
+> Axes: none
+> Series: All Powertrains, BEV, Fuel Cell, Nat Gas, Diesel
+> Values:
+> - All Powertrains: GPS Position Data, Distance, Speed, Gross Vehicle Weight, Elevation
+> - BEV: Battery State of Charge, Energy Out While Driving, Energy Out While Idling, Energy In While Driving, Energy In While Charging, Charging Status
+> - Fuel Cell: Fuel Level Percent
+> - Nat Gas: Fuel Level Percent, Fuel Consumed (DGE)
+> - Diesel: Fuel Level Percent, Fuel Consumed
+> Notes: Diagram showing shared and powertrain-specific metrics collected via Geotab devices.
+
+> “We have a very diverse strategy, and we all understand there is no one-size-fits-all solution.”
+> – Leon Plummer, Director of Fleet Decarbonization and Sustainability, PepsiCo
+
+and a connection for reading measurements and vehicle data. NACFE used the GPS position data to visualize the routes on maps for all the vehicles. However, in order to protect the participating fleets’ customer information, the maps did not allow the viewer to zoom in close enough to identify the precise locations of the vehicles. The GPS data also was used to estimate when a delivery took place along the route. Whenever a stop away from the home terminal met particular criteria, the location of the stop was analyzed using an AI model.
+
+• **Distance:** NACFE reported distance traveled on the RoL-Messy Middle metrics dashboard in two locations. The first is in the total distance per day shown near the top of the dashboard. This data updated throughout the course of the day during the Run and now shows the total distance for the period selected on the dashboard. Distance also is displayed as part of the distance vs fuel level or state of charge (SOC) chart.
+
+• **Speed:** Speed values can come from either the vehicle speedometer data or through evaluating GPS position. NACFE reported vehicle speed on the RoL-Messy Middle metrics dashboard in two charts. First, speed relative to battery state of charge or fuel level was graphed versus time and secondly, speed was categorized as percent distance in speed bands.
+
+• **Ignition Status:** Ignition status was collected but not directly displayed on the dashboard. It was used to help inform on vehicle status (idling versus parked), potential delivery locations, and to help determine fueling/charging status.
+
+• **Gross Vehicle Weight:** Several vehicles make available an estimated gross vehicle weight which can be read on the GO device. Vehicle weight has been of intense interest to NACFE since the
+
+---
 
 <!-- page: 18 -->
-Page 18: Methodology and additional data metrics.
+
+CONFIDENCE REPORT EXECUTIVE SUMMARY – MAKING SENSE OF HEAVY-DUTY HYDROGEN FUEL CELL
+EXECUTIVE SUMMARY – HOW NACFE HELPED BRING CLARITY TO THE MESSY MIDDLE
+
+beginning of Run on Less because it has such an influence on vehicle performance and efficiency.
+
+• **Elevation:** Elevation data was collected and displayed for all RoL vehicles that used a GO device for data collection.
+
+Additional data was collected for the BEVs in the run.
+
+• **Battery State of Charge:** Battery SOC for RoL-Messy Middle is a measurement made by the vehicle by continuously monitoring voltage, amperage, and amp hours remaining after fully charging. Basically, this means subtracting amp-hours expended over time from the full charge state. These values can vary based on the algorithm used by the truck OEM and where current and voltage measurements are taken.
+
+• **Energy Out While Driving:** This metric is calculated for battery electric vehicles by Geotab. It is an accumulating measure that accounts for energy consumed for propulsion and onboard accessories while the vehicle is moving.
+
+• **Energy Out While Idling:** This metric is calculated for battery electric vehicles by Geotab. It is an accumulating measure that accounts for energy consumed for propulsion and onboard accessories while the vehicle is not moving but with the ignition on.
+
+• **Energy In While Driving:** This metric is calculated for battery electric vehicles by Geotab. It is an accumulating measure that accounts for energy returned to the battery while the vehicle is in motion, more commonly referred to as regeneration.
+
+• **Energy In While Charging:** This metric is calculated for battery electric vehicles by Geotab. It is an accumulating measure that accounts for energy into the battery while the vehicle is charging.
+
+• **Charging Status:** Charging status indicates when an electric vehicle is charging. Not all trucks provided this signal. For the RoL dashboard, it was used to reset the distance accumulator in the SOC vs. distance chart and to calculate charging time for the truck activity chart.
+
+Additional data was also collected for hydrogen fuel cell trucks in the Run.
+
+• **Fuel Level Percent:** Fuel level percent for the fuel cell trucks was a measure of the percent of accessible fuel remaining in the fuel tank. Since there is no other measurement of hydrogen consumption on these trucks, the percent change was used as an approximation for fuel consumption.
+
+Additional data was collected for the natural gas trucks in the Run.
+
+• **Fuel Level Percent:** Fuel level percent represents the percentage of fuel remaining in the tanks. The reading is derived from temperature-compensated tank pressure and was used in the fuel level-versus-distance and fuel level-versus-speed charts on the RoL dashboard.
+
+• **Fuel Consumed (DGE):** Like other internal combustion powered vehicles, CNG fueled trucks provide an estimate of fuel consumed whenever the engine is on. In heavy-duty trucks, it is given in diesel gas equivalent volume per unit distance which is read by the Geotab device. The conversion is based on the energy equivalence of natural gas to diesel fuel. The fuel consumed was used to calculate the fuel efficiency of the truck shown on the dashboard during the Run.
+
+Additional data was collected for the diesel-powered trucks in the Run.
+
+• **Fuel Level Percent:** Fuel level percent is the measure of the volume of fuel remaining in the fuel tank(s). It was used to populate the fuel level vs. speed and fuel level vs. distance charts in the RoL dashboard.
+
+• **Fuel Consumed:** Internal combustion powered
+
+### METHODOLOGY
+
+This report is based on visits to 13 fleet locations between June 3, 2025 and July 23, 2025 along with data collected from Run on Less – Messy Middle and from the Messy Middle Bootcamp. Fourteen vehicles at 13 fleets were tracked via Geotab devices during the three weeks of the Run.
+
+The vehicle operations were continuously digitally tracked, and their metrics updated daily via a public website with the ability to view results by day or over a span of days.
+
+A variety of metrics were reported for all vehicles regardless of powertrain including weather data, GPS position data, miles driven, GPS speed, ignition status, gross vehicle weight and elevation. Depending on the powertrain, other metrics were captured.
+
+---
 
 <!-- page: 19 -->
-Page 19: Findings and Next Steps.
+
+CONFIDENCE REPORT EXECUTIVE SUMMARY – MAKING SENSE OF HEAVY-DUTY HYDROGEN FUEL CELL
+EXECUTIVE SUMMARY – HOW NACFE HELPED BRING CLARITY TO THE MESSY MIDDLE
+
+vehicles provide an estimated fuel consumption whenever the engine is on which is read by the Geotab device. This reading was used to calculate the fuel efficiency of the vehicle shown on the dashboard during the Run.
+
+## Findings
+
+Here are the initial findings from Run on Less – Messy Middle. The NACFE team is doing a deeper dive into the data, and these findings may be revised as we learn more.
+
+• Powertrain technologies in the trucking industry are constantly evolving yet must compete directly on cost and performance in an environment of shifting regulations and incentives.
+
+• Fleet owners, their customers, and the public continue to value sustainability efforts while still looking for good returns on their investments.
+
+• Fleets have more powertrain choices from OEMs, which is creating challenges given the increasing segmentation of the truck market.
+
+• Recent significant powertrain advancements include a 15L natural gas engine, 400+ mile battery electric vehicles, high power fast charging stations, increased availability of renewable natural gas and bio and renewable diesel, and new high-volume OEM entrants.
+
+• All the powertrain technologies are improving and revealing new benefits. However, challenges persist, especially with fueling/charging infrastructure, weight, and cost.
+  • Natural gas trucks are satisfying the needs of diesel with more power, torque, range and quick fill times.
+  • Battery electric truck range, weight and costs are becoming more competitive with diesel trucks in similar duty cycles.
+  • While production of renewable fuels is increasing, it remains well below what is needed for wide-scale adoption by fleets.
+  • Hydrogen in freight movement is still a nascent technology but is showing promise in certain use cases.
+
+## Next Steps
+
+NACFE is in the process of analyzing the data gathered during Run on Less – Messy Middle. A potluck data workshop will take place in February during which approximately 25 different firms will present their analysis of the data. To participate in the workshop, each company must share its analysis of the data with other attendees and a panel of fleet executives. The fleet executives will be able to ask questions of each presenter to gain clarity about their analysis.
+
+In addition, NACFE will be publishing four additional reports about the Run in 2026.
+
+• **Operations Report:** This report documents the operational realities of Class 8 decarbonization across 13 fleets and four powertrains (diesel, CNG/RNG, BEV, and hydrogen). Unlike controlled testing, NACFE analyzed how these trucks performed in active revenue service, focusing on duty cycles, dwell time, and utilization.
+
+• **Emission Footprint Report:** This report will look at what was learned about emissions from the data collected during Run on Less – Messy Middle.
+
+• **TCO Ramifications Report:** This report analyzes real-world data from the Run on Less bootcamp to compare the Total Cost of Ownership (TCO) across diesel, CNG, BEV, and hydrogen powertrains. The report will show that economic parity is not a fixed future date, but a specific operational window defined by duty cycle, infrastructure strategy, and other factors. The findings seek to offer fleet managers a framework for deciding which powertrain belongs on which route over time.
+
+• **Final Findings Report:** This report will revisit the initial findings from the report to see if those findings are still valid in light of the more detailed dive into the dataset by NACFE staff members and from the learnings at the data potluck. We anticipate that many of the initial findings will remain valid, but that others may have to be refined or tweaked based on insights gained from further analysis.
+
+Visit www.RunOnLess.com to download this and other Run on Less reports
 
 <!-- page: 20 -->
 # 1 INTRODUCTION

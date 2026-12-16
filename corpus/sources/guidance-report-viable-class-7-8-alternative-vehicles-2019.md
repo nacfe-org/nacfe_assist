@@ -23,33 +23,276 @@ Table of Figures (continued, figures 41 to 84).
 Table of Figures (continued, figures 85 to 124).
 
 <!-- page: 9 -->
-Executive summary introduction page with title and background overview.
+
+# VIABLE CLASS 7/8 ELECTRIC, HYBRID, AND ALTERNATIVE FUEL TRACTORS
+
+The trucking industry is entering a period of significant changes in powertrain technologies. Fleets face a myriad of evolving technology choices (e.g., improved diesel internal combustion engines), a seemingly endless variety of hybrid technologies (e.g., fuel cells), and a variety of straight electric options (e.g., battery electric and catenary wire electric). If that is not confusing enough, fuels are branded as “green,” “clean,” “near-zero emission,” and “renewable,” with no clear industry agreement on what these terms mean.
+
+The industry landscape is changing as well. The traditionally exclusive club of heavy truck manufacturers now faces a range of new domestic start-ups, and foreign-based truck brands are seeking opportunities to penetrate the North American market. New voices are coming to the trucking industry table, especially utilities and infrastructure planning and installation specialists, and governments, from the local to federal levels, are providing incentives and grants to expedite adoption of new, more environmentally sensitive technologies. Vested interests abound, and venture capital investment is in the billions of dollars.
+
+> [Graphic of a heavy-duty tractor approaching charging and hydrogen fueling infrastructure: decorative illustration with no data.]
+
+© 2019 North American Council for Freight Efficiency. All rights reserved. The contents of this document are provided for informational purposes only and do not constitute an endorsement of any product, service, industry practice, service provider, manufacturer, or manufacturing process. Nothing contained herein is intended to constitute legal, tax, or accounting advice, and NACFE assumes no liability for use of the report contents. No portion of this report or accompanying materials may be copied, reproduced, or distributed in any manner without express attribution to the North American Council for Freight Efficiency.
 
 <!-- page: 10 -->
-Executive summary page containing "An Alternative Future", "Scope of this Report", "Methodologies", and a quote from Rick Mihelic.
+
+The North American Council for Freight Efficiency (NACFE) created this Guidance Report to provide unbiased information on the current progress, trade-offs, and key considerations for fleets evaluating these alternatives to traditional diesel powertrains. This report summarizes available research, interviews, and first-hand experiences to assist fleets in taking steps to be participants in the ongoing development of these technologies rather than waiting to see how the market sorts them out. Although references to specific manufacturers and products are included, NACFE’s purpose is to focus on the technologies, not the companies, and NACFE provides no endorsements of them.
+
+## SCOPE OF THIS REPORT
+
+This report focuses on the primary near-term drivetrain choices for the Class 7/8 North American heavy-duty tractor market. This includes the long-haul sleeper segment as well as the growing regional haul, most commonly a day cab market. For this report, NACFE focused on dry goods and refrigerated van trailers, which are the trailer types with the greatest number of miles in North America. The information in this report is likely also applicable to other geographies and, where relevant, the report highlights data from those other geographies.
+
+## AN ALTERNATIVE FUTURE
+
+With ever-increasing competition and regulation, fleets are beginning to consider alternative fuel vehicles for their economic and environmental benefits. Innovation and significant investment have brought viable candidate technologies into the realm of production and near-production reality. The most promising near-term options are:
+
+• Commercial battery electric (CBEV)
+• Fuel cell hybrid electric vehicle (FCEV)
+• Compressed natural gas (CNG)
+• Renewable natural gas (RNG)
+• Liquefied natural gas (LNG)
+• Propane (LPG)
+• Hybrid diesel electric (HDE)
+• Renewable diesel (RD)
+
+Some manufacturers are putting alternative fuel vehicles in the North American marketplace, including zero-emission options, such as fuel cell electric and battery electric trucks. For several years, some of these manufacturers have also offered production natural gas tractors, which are capable of running on RNG. Existing production diesel tractors can run on renewable diesel as well, and fleets are rapidly approaching a point where they can choose from competing technologies based on their specific duty cycle and operating needs.
+
+## METHODOLOGIES
+
+NACFE’s research for this report included interviewing key people with first-hand knowledge of heavy-duty tractor operations at fleets, manufacturers, and industry groups. The full report includes an extensive list of references to assist readers interested in pursuing more detail. These references were researched with the same diligence and thoughtful processes NACFE uses with its technology Confidence and Guidance Reports. This report builds off the previous three NACFE Guidance Reports: *Electric Trucks—Where They Make Sense* (published in May 2108), *Medium Duty Electric Trucks—Cost of Ownership* (published in October 2018), and *Amping Up: Charging Infrastructure for Electric Trucks* (published in March 2019).
+
+> “A future, zero-emission freight world will only have electric-based vehicles but, in the meantime, we are looking at a multi-fuel reality, with many viable fuels offering opportunities.”
+> 
+> –Rick Mihelic, Director, Future Technologies, NACFE
 
 <!-- page: 11 -->
-Executive summary page containing "Specialization and Applications" and Exhibit 1.
+
+## SPECIALIZATION AND APPLICATIONS
+
+NACFE found no clear winners or losers in alternative fuels. Instead, each alternative will play a part as vehicles become more specialized for their duty cycles. Decisions will also be influenced by factors that include regional or local energy availability and operational requirements, such as day or night operations; dual driver operations; slip seat driver operations; and regional, local, or long haul. Class 7/8 tractors, however, have operational sweet spots where these alternative fuel technologies currently make more sense. Sweet spots are defined as the best application of the technology for various duty cycles (see Exhibit 1).
+
+In its first Guidance Report, *Electric Trucks—Where They Make Sense*, NACFE identified 22 parity factors related to comparing battery electric vehicles to current diesel or gasoline vehicles. Expanding that comparison for the alternative fuel powertrains described in this report is shown in Exhibit 2. This table largely reflects that few production vehicles that use alternative fuel powertrains outside of CNG/RNG and LNG vehicles are available today. Exhibit 3 shows the parity estimates of 2030 production Class 7/8 North American tractors versus diesel tractors in 2020, providing specific detail on the 22 factors that influence where the technology’s sweet spots lie.
+
+> **Exhibit 1 — Technology Operational Sweet Spots (NACFE)**
+> Type: Conceptual quadrant plots / sweet spot diagrams
+> Axes: Miles Range Per Shift (x-axis) vs Freight Payload (y-axis)
+> Series: Four technology categories shown in separate plots:
+> - Commercial Battery Electric Vehicle: Sweet spot located in the upper-left area (high Freight Payload, low to moderate Miles Range Per Shift)
+> - Hybrid Electric Vehicle: Sweet spot located in the upper-right area (moderate to high Freight Payload, moderate to high Miles Range Per Shift)
+> - Fuel Cell Electric Vehicle: Sweet spot located in the middle-to-high area (moderate to high Freight Payload, moderate to high Miles Range Per Shift)
+> - Renewable Diesel and Renewable Natural Gas: Sweet spot covers a large rectangular area spanning low to high Freight Payload and low to high Miles Range Per Shift
+> Values: Conceptual plots with no numeric data values on axes.
+> Notes: Sweet spots are defined as the best application of the technology for various duty cycles.
 
 <!-- page: 12 -->
-Executive summary page containing Exhibit 2: Alternative Fuel Powertrain Parity—Present 2020.
+
+### EXHIBIT 2
+#### ALTERNATIVE FUEL POWERTRAIN PARITY—PRESENT 2020 (NACFE)
+
+Key: Comparison to ‘Equivalent’ Diesel Baseline:
+- Worse (light gray fill)
+- Parity (dark blue fill with text "Parity")
+- Better (cyan fill)
+
+| Category | Metric | Renewable Diesel | FCEV | CBEV | CNG/RNG | LNG | Propane | Diesal Hybrid | Other Hybrids |
+|---|---|---|---|---|---|---|---|---|---|
+| **WEIGHT** | Tare Weight | Parity | Worse | Worse | Worse | Worse | Worse | Worse | Worse |
+| | Typical Freight Weight | Parity | Worse | Worse | Parity | Parity | Worse | Worse | Worse |
+| | Max Freight Weight | Parity | Worse | Worse | Worse | Worse | Worse | Worse | Worse |
+| **COST** | Initial Cost | Parity | Worse | Worse | Worse | Worse | Worse | Worse | Worse |
+| | Net After All Factors | Parity | Worse | Worse | Parity | Parity | Worse | Worse | Worse |
+| | Operating Cost | Worse | Worse | Worse | Parity | Parity | Worse | Worse | Worse |
+| | Residual Value Used Market | Parity | Worse | Worse | Worse | Worse | Worse | Worse | Worse |
+| | Residual Value Salvage/Repurposing | Parity | Worse | Worse | Parity | Parity | Worse | Worse | Worse |
+| **MAINTENANCE EFFORT** | Service Center | Parity | Worse | Worse | Worse | Worse | Worse | Worse | Worse |
+| | Remote Diagnostics | Parity | Worse | Worse | Parity | Parity | Worse | Worse | Worse |
+| | Breakdown Recovery | Parity | Worse | Worse | Parity | Parity | Worse | Worse | Worse |
+| **VEHICLE LIFE** | 10-Year Service Life | Parity | Worse | Worse | Parity | Parity | Worse | Worse | Worse |
+| | Max Life Before Obsolete | Parity | Worse | Worse | Parity | Parity | Worse | Worse | Worse |
+| **RANGE** | Typical Daily Range | Parity | Worse | Worse | Parity | Parity | Worse | Worse | Worse |
+| | Max Daily Range | Parity | Worse | Worse | Worse | Worse | Worse | Worse | Worse |
+| **"FUEL" AVAILABILITY** | Yard “Fueling” | Parity | Worse | Worse | Parity | Parity | Worse | Worse | Worse |
+| | Truck Stop “Fueling” | Parity | Worse | Worse | Worse | Worse | Worse | Worse | Worse |
+| | “Fuel” Pump | Parity | Worse | Worse | Parity | Parity | Worse | Worse | Worse |
+| | “Refill” Time | Parity | Worse | Worse | Worse | Worse | Worse | Worse | Worse |
+| **GENERAL** | Overall Technology Maturity | Parity | Worse | Worse | Parity | Parity | Worse | Worse | Worse |
+| | Safety | Parity | Worse | Worse | Parity | Parity | Worse | Worse | Worse |
+| | Environment GHG & Particulates | Parity | Worse | Worse | Worse | Worse | Worse | Worse | Worse |
 
 <!-- page: 13 -->
-Executive summary page containing Exhibit 3: Alternative Fuel Powertrain Parity—2030.
+
+### EXHIBIT 3
+#### ALTERNATIVE FUEL POWERTRAIN PARITY—2030 (NACFE)
+
+Key: Comparison to ‘Equivalent’ Diesel Baseline:
+- Worse (light gray fill)
+- Parity (dark blue fill with text "Parity")
+- Better (cyan fill)
+
+| Category | Metric | Renewable Diesel | FCEV | CBEV | CNG/RNG | LNG | Propane | Diesal Hybrid | Other Hybrids |
+|---|---|---|---|---|---|---|---|---|---|
+| **WEIGHT** | Tare Weight | Parity | Parity | Parity | Worse | Worse | Parity | Parity | Worse |
+| | Typical Freight Weight | Parity | Parity | Better | Parity | Parity | Parity | Parity | Parity |
+| | Max Freight Weight | Parity | Parity | Parity | Worse | Worse | Worse | Parity | Worse |
+| **COST** | Initial Cost | Parity | Worse | Worse | Worse | Worse | Worse | Worse | Worse |
+| | Net After All Factors | Parity | Parity | Better | Parity | Parity | Worse | Parity | Worse |
+| | Operating Cost | Worse | Worse | Better | Parity | Parity | Parity | Better | Parity |
+| | Residual Value Used Market | Parity | Worse | Parity | Worse | Worse | Parity | Parity | Worse |
+| | Residual Value Salvage/Repurposing | Parity | Parity | Parity | Parity | Parity | Parity | Parity | Better |
+| **MAINTENANCE EFFORT** | Service Center | Parity | Worse | Parity | Worse | Worse | Worse | Parity | Worse |
+| | Remote Diagnostics | Parity | Parity | Parity | Parity | Parity | Parity | Parity | Parity |
+| | Breakdown Recovery | Parity | Worse | Parity | Parity | Parity | Parity | Parity | Parity |
+| **VEHICLE LIFE** | 10-Year Service Life | Parity | Worse | Parity | Parity | Parity | Parity | Parity | Parity |
+| | Max Life Before Obsolete | Parity | Worse | Worse | Parity | Parity | Parity | Worse | Worse |
+| **RANGE** | Typical Daily Range | Parity | Parity | Parity | Parity | Parity | Parity | Parity | Parity |
+| | Max Daily Range | Parity | Parity | Parity | Worse | Worse | Worse | Parity | Worse |
+| **"FUEL" AVAILABILITY** | Yard “Fueling” | Parity | Parity | Parity | Parity | Parity | Parity | Parity | Parity |
+| | Truck Stop “Fueling” | Parity | Worse | Worse | Worse | Worse | Parity | Parity | Parity |
+| | “Fuel” Pump | Parity | Parity | Parity | Parity | Parity | Parity | Parity | Parity |
+| | “Refill” Time | Parity | Parity | Worse | Worse | Worse | Worse | Parity | Parity |
+| **GENERAL** | Overall Technology Maturity | Parity | Worse | Worse | Parity | Parity | Parity | Parity | Parity |
+| | Safety | Parity | Worse | Parity | Parity | Parity | Parity | Parity | Parity |
+| | Environment GHG & Particulates | Parity | Better | Better | Better | Better | Better | Better | Better |
 
 <!-- page: 14 -->
-Executive summary page containing "The Future Waits for No Fleet" and an embedded vehicle comparison graphic.
+
+## THE FUTURE WAITS FOR NO FLEET
+
+For more than two decades, the trucking industry has focused on improving performance while reducing emissions from diesel engines and the vehicles that house them. However, with growing levels of goods movement and increased pressure for cleaner transport, trucking is facing growing demand for near-zero or zero-emission solutions. As a result, the list of alternative fuels and related powertrains is growing, and these technologies are beginning to reach the point of production-quality vehicles. In the past, natural gas powertrains led the way, but the bulk of the current investment is going into newer options like fuel cells and battery electric vehicles.
+
+Although many manufacturers are ramping up initial production lines for the 2020–2025 time frame, significant production volumes of these new technologies are likely not feasible until the latter half of the decade, making it difficult to gather data from field experience. This lack of real-world data combined with several competing choices means fleets are likely overwhelmed by these new choices.
+
+Fleets’ decision-making processes are further complicated by an underlying assumption that a single technology will rise above the others as a clear winner. This causes traditionally risk-averse fleets to delay investment in or gain experience with new technologies. NACFE, however, believes no single solution will replace diesel. Instead, specialization and regional factors are pushing the market to a multi-fuel future, where many of these technologies will coexist.
+
+Comparison between technologies will become clearer in time, but by delaying engagement with new technologies, fleets will miss the opportunity to influence the future and optimize technologies, operating models, and policies for their own future use.
+
+> **Photograph / Presentation Slide at Tesla Semi Unveiling**
+> Type: Photograph with embedded presentation slide table
+> Values: Drag Coefficient (Cd):
+> - Tesla Semi: Cd = 0.36
+> - Diesel Truck: Cd = 0.65-0.70
+> - Bugatti Chiron: Cd = 0.38
+> Notes: Photograph showing Elon Musk on stage presenting the Tesla Semi trucks with an overhead slide comparing the aerodynamic drag coefficient of the Tesla Semi to a conventional diesel truck and a Bugatti Chiron.
 
 <!-- page: 15 -->
-Executive summary page containing "Conclusions" (six major findings) and descriptive text.
+
+## CONCLUSIONS
+
+NACFE concludes that the research for this report supports six major findings:
+
+• North American freight movement is becoming more predictable, with dedicated routes enabled by e-commerce and other technologies, offering better duty cycles for alternative powertrains.
+• Each alternative fuel powertrain offers benefits in the short term compared to current diesel and may have enough duty cycle scale to offer total cost of ownership (TCO) and emission savings.
+• CBEVs and fuel cell trucks will be capable of lower TCO in the 2030 time frame.
+• Vehicle specifications will be more optimized for the duty cycle and technology of the first user, limiting the applicability of the equipment for second or third users.
+• A “messy middle” will exist until CBEVs and FCEVs alone power these trucks because alternatives offer significant improvements over the diesel and gasoline baselines.
+• A future zero-emission freight world will only have electric-based vehicles (CBEV, FCEV, or catenary electric) that are powered well-to-wheel from truly renewable sources, such as hydro, solar, and wind.
+
+Fleets today have more alternative choices than ever. Through a period of trial and error, they will find out which technologies will work in which real-world conditions. NACFE concludes that, in the long run, electric powertrains will predominate the marketplace due to the efficiency of battery electric powertrains for transporting freight when viewed from well to wheel. Through this transition, some technologies will emerge as bridges between the present and the future (see Exhibit 4).
+
+History has often shown that *impossible* is an opinion and *possible* is a commitment. Alternative fuels and their related powertrains are just taking their first steps into production. Where will they be in 20 years’ time? NACFE has faith in the trucking industry to work out the details for these alternative fuels and powertrains for a future where they will coexist with improved diesel technologies. Each will be optimized and specialized for specific duty cycles and regions and will benefit the environment over today’s vehicles, all while allowing fleets and OEMs to remain profitable.
+
+> [Photographs showing a UPS compressed natural gas (CNG) tractor trailer and a close-up of an H2 Hydrogen fuel dispenser nozzle: photographs with no numeric data.]
 
 <!-- page: 16 -->
-Executive summary page containing Exhibit 4: Bridge Technologies to Future.
+
+### EXHIBIT 4
+#### BRIDGE TECHNOLOGIES TO FUTURE (NACFE)
+
+> **Exhibit 4 — Bridge Technologies to Future (NACFE)**
+> Type: Conceptual bridge schematic / technology timeline
+> Axes: Time progression: Present (2020) -> "Messy Middle" (2030) -> Future (2040)
+> Series: Technology maturity stages and powertrain bridge categories:
+> - Present 2020:
+>   - Market status: Legacy Diesels Dominate Market
+>   - Characteristics: Technology Immature; Many Unknowns & Challenges
+> - Bridge / Transition Powertrain Options (progressing toward 2030 and 2040):
+>   - Column 1: CNG/LNG; Hybrid Diesel Electric; First Gen CBEV & FCEV; Advanced Diesel
+>   - Column 2: Renewable CNG/Diesel; Next Gen CBEV and FCEV from All Generators
+>   - Column 3: Mature CBEV & FCEV from Clean Energy
+> - "Messy Middle" 2030:
+>   - Characteristics: Many Optimized Solutions; Multi-Fuel Choices, Growing Infrastructure, Learning Curves, Innovation & Maturation, Facts Replace Estimates
+> - Future 2040:
+>   - End-state technology: CBEV from Clean Energy
+>   - Characteristics: Fast Charging Everywhere; Long Life Batteries; Low Cost Batteries; Acceptable Weights
+> Notes: Visual metaphor depicting a suspension bridge spanning from legacy diesel tractor on the left to an electric tractor plugged into charging infrastructure on the right.
 
 <!-- page: 17 -->
-Executive summary page containing organization descriptions for NACFE and Rocky Mountain Institute, plus contact information.
+
+## THE FULL REPORT
+
+The full report is available at www.nacfe.org and includes 223 references; a robust, current, and relevant bibliography; 124 exhibits; and 39 NACFE graphics, of which 29 are new. See the Table of Contents for more information on the full report:
+
+1 Table of Contents
+2 Table of Figures (page 6)
+3 Executive Summary (page 9)
+4 Introduction (page 18)
+5 Scope (page 19)
+6 NACFE’s Mission (page 20)
+7 Report Methodology (page 20)
+8 What is the Class 7/8 Regional and Long Haul Market? (page 20)
+9 What Powers a Tractor Pulling Your Freight and Who Cares? (page 21)
+10 How are Alternative Fuels Alike? (page 26)
+11 How are Alternative Fuels Different? (page 42)
+12 Branding Definition and Money Influence Dangers (page 97)
+13 Summary Findings (page 101)
+14 Recommendations (page 106)
+15 Conclusions (page 107)
+16 Bibliography (page 112)
+17 Appendix 1: Technologies Overview (page 128)
+
+## NACFE
+
+The North American Council for Freight Efficiency (NACFE) is a nonprofit organization dedicated to doubling the freight efficiency of North American goods movement. NACFE provides independent, unbiased research for the transformation of the transportation industry. Data is critical, and NACFE is helping the industry with real-world information that fleets can use to take action. In 2014, NACFE collaborated with Carbon War Room, founded by Sir Richard Branson and now a part of Rocky Mountain Institute (RMI), to deliver tools and reports to improve trucking efficiency. These reports include a series of Confidence Reports that detail the solutions that exist, highlight the benefits and consequences of each, and deliver decision-making tools for fleets, manufacturers, and others. As of 2019, NACFE and RMI have completed 16 such reports covering nearly all the 85 technologies available. NACFE is working to guide future technologies, and has already published four Guidance Reports on CBEVs. In 2020, the organization will focus on electric vehicles in regional haul.
+
+www.nacfe.org
+
+## GET INVOLVED
+
+Trucking Efficiency is an exciting opportunity for fleets, manufacturers, and other trucking industry stakeholders.
+
+Learn more at: www.nacfe.org
+Or contact: Mike Roeth at mike.roeth@nacfe.org
+
+## ROCKY MOUNTAIN INSTITUTE
+
+Rocky Mountain Institute (RMI)—an independent nonprofit founded in 1982—transforms global energy use to create a clean, prosperous, and secure low-carbon future. It engages businesses, communities, institutions, and entrepreneurs to accelerate the adoption of market-based solutions that cost-effectively shift from fossil fuels to efficiency and renewables. RMI has offices in Basalt and Boulder, Colorado; New York City; the San Francisco Bay Area; Washington, D.C.; and Beijing.
+
+www.rmi.org
 
 <!-- page: 18 -->
+
+Viable Class 7/8 Electric , Hybrid & Alternative Fuel Tractors
+
+## 4 INTRODUCTION
+
+NACFE's fourth Guidance Report on electric vehicles evaluates the potential for alternatives to the traditional diesel for Class 7/8 tractors in regional and long haul duty cycles. Innovation and significant investment have brought viable candidate technologies into the realm of production and near production reality. Fleets are rapidly approaching a point where they can choose from competing technologies based on their specific duty cycle and operating needs. Figure 1 illustrates a spectrum of choices, the more promising near-term ones being:
+
+• Commercial battery electric (CBEV)
+• Fuel cell hybrid electric (FCEV)
+• Compressed natural gas (CNG)
+• Renewable natural gas (RNG)
+• Liquefied Natural Gas (LNG)
+• Propane
+• Hybrid diesel electric
+• Renewable diesel
+
+> **Figure 1 — The poly-fuel future (Schaller) [1]**
+> Type: Conceptual diagram / spectrum map of alternative fuels and powertrains
+> Categories and Elements shown:
+> - Traditional Petroleums: Diesel, Gasoline, Bio-Diesel, Ethanol Blends, Methanol Blends
+> - Gaseous Fuels: Liquid Propane, CNG, LNG, DME, Renewable Nat Gas
+> - Electric: Battery Electric, Solar Charging, Nitrogen & BEV Hybrid, Liquid Nitrogen
+> - Hydrogen: Hydrogen, Hydrogen & BEV Hybrid
+> - Hybrid and Mixed Injection Concepts:
+>   - Hydrogen Injection into Diesel
+>   - Renewable Diesel
+>   - Diesel & BEV Hybrid
+>   - LP Injection into Diesel
+>   - CNG & BEV Hybrid
+> Notes: Figure header displays "Alternative Fuels" alongside the NACFE logo. Source citation: Schaller [1].
+
+Each of these relatively new technologies generally share challenges of needing infrastructure in comparison to the well-established diesel infrastructure that has built itself out over the last century. Total cost of ownership evaluations are clouded by apples-to-oranges comparisons where new technology infrastructure costs are included but diesel’s infrastructure costs are ignored. Phrases like
+
 <!-- page: 4 INTRODUCTION -->
 NACFE's fourth Guidance Report on electric vehicles evaluates the potential for alternatives to the traditional diesel for Class 7/8 tractors in regional and long haul duty cycles. Innovation and significant investment have brought viable candidate technologies into the realm of production and near production reality. Fleets are rapidly approaching a point where they can choose from competing technologies based on their specific duty cycle and operating needs. Figure 1 illustrates a spectrum of choices, the more promising near-term ones being:
 
