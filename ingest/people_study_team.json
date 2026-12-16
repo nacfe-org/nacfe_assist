@@ -1780,6 +1780,29 @@
         "lead": false,
         "as_written": "Alex Twersky"
       }
+    ],
+    "confidence-report-tractor-trailer-aerodynamics-2026": [
+      {
+        "name": "Dean Bushey",
+        "role": "Lead Author, NACFE Director of Programs",
+        "heading": "STUDY TEAM",
+        "lead": true,
+        "as_written": "Dean Bushey"
+      },
+      {
+        "name": "Rick Mihelic",
+        "role": "NACFE Director of Emerging Technologies",
+        "heading": "STUDY TEAM",
+        "lead": false,
+        "as_written": "Rick Mihelic"
+      },
+      {
+        "name": "Mike Roeth",
+        "role": "NACFE Executive Director",
+        "heading": "STUDY TEAM",
+        "lead": false,
+        "as_written": "Mike Roeth"
+      }
     ]
   }
 }
