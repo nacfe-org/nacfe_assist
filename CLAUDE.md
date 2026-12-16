@@ -83,6 +83,16 @@ It is deliberately NOT part of `route.txt`: an extra rule there measurably hurt 
 routing. It fails closed (any error means the ordinary out-of-scope reply), and message replies
 are never cached. Check the prompt with `python3 eval/run_message_eval.py`.
 
+**Every new source is reviewed by a human before it ships.** The ingest tool's output has been wrong in
+ways that read fine at a glance: pages with real content (abstract, executive summary, participants list)
+collapsed to one-line stubs, and AI-drafted catalog fields that the document does not support (wrong
+vehicle classes, a fleet named only in a photo caption, the wrong catalog type, a missed predecessor).
+`ingest/check_source.py` runs automatically in the ingest workflow and puts its warnings at the top of the
+PR; it points at places to look and does not replace reading the draft against the document. Redo collapsed
+pages with `ingest/retranscribe_pages.py`; add a report's authors with
+`build_study_team_roster.py --only` then `extract_people.py --write`. The workflow does not print a PDF's
+download URL into the PR (such links can carry a private key and the repository is public).
+
 ## Secrets
 
 `GEMINI_API` (paid; used by default), `GEMINI_API_FREE` (optional; only tried first when

@@ -16,6 +16,9 @@
     "Brian Ballschmidt": [
       "Brian Ballschmidt"
     ],
+    "Bruce Stockton": [
+      "Bruce Stockton"
+    ],
     "Dave Schaller": [
       "Dave Schaller",
       "David Schaller"
@@ -77,6 +80,9 @@
     ],
     "Matt Scott": [
       "Matt Scott"
+    ],
+    "Mike McHorse": [
+      "Mike McHorse"
     ],
     "Mike Roeth": [
       "Mike Roeth"
@@ -1802,6 +1808,36 @@
         "heading": "STUDY TEAM",
         "lead": false,
         "as_written": "Mike Roeth"
+      }
+    ],
+    "fleet-efficiency-study-2026": [
+      {
+        "name": "Yunsu Park",
+        "role": "lead author, NACFE director of engineering",
+        "heading": "STUDY TEAM",
+        "lead": true,
+        "as_written": "Yunsu Park"
+      },
+      {
+        "name": "Mike McHorse",
+        "role": "NACFE director of industry engagement",
+        "heading": "STUDY TEAM",
+        "lead": false,
+        "as_written": "Mike McHorse"
+      },
+      {
+        "name": "Mike Roeth",
+        "role": "NACFE executive director",
+        "heading": "STUDY TEAM",
+        "lead": false,
+        "as_written": "Mike Roeth"
+      },
+      {
+        "name": "Bruce Stockton",
+        "role": "NACFE senior fleet consultant",
+        "heading": "STUDY TEAM",
+        "lead": false,
+        "as_written": "Bruce Stockton"
       }
     ]
   }

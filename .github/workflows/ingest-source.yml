@@ -147,11 +147,26 @@ jobs:
           # (from YouTube), otherwise the draft reads it from the document.
           python draft_catalog_entry.py "$SOURCE_ID" --type "$CATALOG_TYPE" ${PUBLISHED_MONTH:+--published "$PUBLISHED_MONTH"}
 
+      - name: Quality review
+        env:
+          SOURCE_ID: ${{ steps.slug.outputs.id }}
+          KIND: ${{ inputs.kind }}
+        run: |
+          # Points a human reviewer at what to check (collapsed pages, a draft that disagrees with the
+          # document, a possible earlier report this replaces). It is shown at the top of the PR and never
+          # blocks it: a failure here must not stop the pull request from being opened.
+          cd ingest
+          PDF_ARG=""
+          if [ "$KIND" = "pdf" ] && [ -f /tmp/report.pdf ]; then PDF_ARG="--pdf /tmp/report.pdf"; fi
+          python check_source.py "$SOURCE_ID" $PDF_ARG --markdown > /tmp/quality_report.md \
+            || echo "_The automatic quality review could not run. Review the draft against the document by hand._" > /tmp/quality_report.md
+
       - name: Open pull request
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           SOURCE_ID: ${{ steps.slug.outputs.id }}
           SOURCE_URL: ${{ inputs.url }}
+          KIND: ${{ inputs.kind }}
           REQUESTED_BY: ${{ inputs.requested_by }}
         run: |
           git config user.name "nacfe-assist-bot"
@@ -162,19 +177,31 @@ jobs:
           git commit -m "Ingest ${SOURCE_ID} (admin console, pending review)"
           git push origin "$BRANCH"
           gh label create pending-source --color FBCA04 --description "Awaiting catalog review" 2>/dev/null || true
+          # A report's URL is a download link that can carry a private key, and this repository is public:
+          # do not print it into the PR (video and podcast URLs are public YouTube links).
+          if [ "$KIND" = "pdf" ]; then
+            SOURCE_LINE="Source: a PDF download link (not shown here: such links can carry a private key, and this repository is public)."
+          else
+            SOURCE_LINE="Source: ${SOURCE_URL}"
+          fi
           # Built line-by-line via printf (not a multi-line string literal) so nothing here is
           # sensitive to this YAML file's own indentation.
           printf '%s\n' \
             "Requested via the admin console by ${REQUESTED_BY}." \
             "" \
-            "Source: ${SOURCE_URL}" \
+            "$SOURCE_LINE" \
             "" \
             "This PR contains the ingested document (\`corpus/sources/${SOURCE_ID}.md\`) and an **AI-drafted** catalog entry (\`corpus/pending/${SOURCE_ID}.json\`) for review -- nothing here is live yet." \
             "" \
             "Before merging:" \
+            "- [ ] Read the **automatic quality review** at the top. Redo any collapsed pages (\`ingest/retranscribe_pages.py\`)" \
             "- [ ] Check the drafted abstract, topics, and key_findings against the real document" \
+            "- [ ] Check the drafted \`type\` is the right catalog type, and \`fleets_studied\`, \`vehicle_classes\`, \`duty_cycles\` match the report" \
+            "- [ ] Set \`url\` to the report's public nacfe.org page, and add the authors (\`build_study_team_roster.py --only\`, then \`extract_people.py --write\`)" \
             "- [ ] Set \`status\`, \`supersedes\`, \`superseded_by\` by hand -- these need checking against the rest of the live catalog and are deliberately left for a human (see SPEC.md 3)" \
             "- [ ] Move the reviewed fields into \`corpus/catalog.json\`, delete \`corpus/pending/${SOURCE_ID}.json\`" \
             "- [ ] After merging, run \`npm run deploy\` from \`worker/\` to make it live" \
             > /tmp/pr_body.md
-          gh pr create --title "Add pending source: ${SOURCE_ID}" --label pending-source --body-file /tmp/pr_body.md
+          # The quality review goes first so a reviewer sees the warnings before anything else.
+          { cat /tmp/quality_report.md; echo; cat /tmp/pr_body.md; } > /tmp/pr_body_final.md
+          gh pr create --title "Add pending source: ${SOURCE_ID}" --label pending-source --body-file /tmp/pr_body_final.md
