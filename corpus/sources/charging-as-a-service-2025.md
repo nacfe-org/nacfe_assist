@@ -2,7 +2,38 @@
 Cover page: Insights from Industry Leaders: Fleet Perspectives on Charging-as-a-Service
 
 <!-- page: 2 -->
-Abstract & Authors
+
+# ABSTRACT & AUTHORS
+
+**ABSTRACT** The North American Council for Freight Efficiency (NACFE) and Electrada collaborated on an industry survey to gather insights about fleet behavior and preferences in undertaking fleet electrification. The survey was designed to provide information to NACFE, Electrada, and the industry at large about the biggest barriers to fleet electrification, how these barriers are rectified and fleet motivations for adopting these solutions, and how fleets define the success of battery electric vehicle (BEV) adoption.
+
+This report’s conclusions were generated through input provided by 175 survey respondents. Of that number, 38 identified themselves as fleets, followed by suppliers (OEM hardware and software) with 36 responses, and consultants with 33 responses.
+
+NACFE created and executed the survey, analyzed the data then wrote the report. Electrada provided subject matter expertise.
+
+## NACFE STUDY TEAM
+
+**Rachel Ellenberger**, Lead Author, Industry Engagement Manager, NACFE
+**Yunsu Park**, Director of Engineering, NACFE
+**Kevin Otto**, Electrification Technical Lead, NACFE
+**Mike Roeth**, Executive Director, NACFE
+**Denise Rondini**, Director of Communications, NACFE
+**Kim Ehrenhaft**, Design Director, NACFE
+
+## ELECTRADA STUDY TEAM
+
+**Matt Scott**, Senior Marketing Manager, Electrada
+**Alex Twersky**, Chief Marketing Officer, Electrada
+
+## CONTACTS
+
+**Rachel Ellenberger**, rachel@greenseedcollective.com
+**Alex Twersky**, atwersky@electrada.com
+**Denise Rondini**, denise.rondini@nacfe.org
+
+© 2025 North American Council for Freight Efficiency. All rights reserved. The contents of this document are provided for informational purposes only and do not constitute an endorsement of any product, service, industry practice, service provider, manufacturer, or manufacturing process. Nothing contained herein is intended to constitute legal, tax, or accounting advice, and NACFE assumes no liability for use of the report contents. No portion of this report or accompanying materials may be copied, reproduced, or distributed in any manner without express attribution to the North American Council for Freight Efficiency.
+
+**Published March 20, 2025**
 
 <!-- page: 3 -->
 About Us
@@ -11,19 +42,152 @@ About Us
 Table of Contents
 
 <!-- page: 5 -->
-Executive Summary
+
+EXECUTIVE SUMMARY FLEET PERSPECTIVES ON CHARGING-AS-A-SERVICE
+
+> **Photograph — Electric truck charging at a charging station.**
+> Type: photograph
+> Notes: Decorative photograph of a white and green commercial truck plugged into a charging unit. Logos for NACFE and Electrada are overlaid in the bottom right corner of the image.
+
+# Insights from Industry Leaders:
+# FLEET PERSPECTIVES ON CHARGING-AS-A-SERVICE
+
+The North American Council for Freight Efficiency (NACFE) and Electrada collaborated on an industry survey to gather insights about fleet behavior and preferences in undertaking fleet electrification. The survey was designed to provide information to NACFE, Electrada, and the industry at large about the biggest barriers to fleet electrification, how these barriers are rectified and fleet motivations for adopting these solutions, and how fleets define the success of battery electric vehicle (BEV) adoption.
+
+## What is Charging-as-a-Service?
+
+Charging-as-a-Service (CaaS) is gaining traction in the market as a way for fleet owners to cover the capital cost for charging without having to invest in charging infrastructure themselves. The CaaS provider invests in all the assets needed to ensure vehicles are ready to carry out their duty cycles when needed and the fleets only pay for the electric fuel itself. 
+
+Fleets who choose the CaaS model do so because it lowers the Total Cost of Ownership (TCO) for BEVs. Cost is one of the barriers to more widespread BEV adoption by fleets. 
+
+## ACKNOWLEDGMENTS
+
+### NACFE Report Team
+* **Rachel Ellenberger**, lead author, NACFE industry engagement manager
+* **Kevin Otto**, NACFE electrification technical lead
+* **Yunsu Park**, NACFE director of engineering
+* **Mike Roeth**, NACFE executive director
+* **Denise Rondini**, NACFE communications director, Rondini Communications
+* **Kim Ehrenhaft**, NACFE design director
+
+### Electrada Report Team
+* **Matt Scott**, senior marketing manager, Electrada
+* **Alex Twersky**, chief marketing officer, Electrada
+
+***
+
+© 2025 North American Council for Freight Efficiency. All rights reserved. The contents of this document are provided for informational purposes only and do not constitute an endorsement of any product, service, industry practice, service provider, manufacturer, or manufacturing process. Nothing contained herein is intended to constitute legal, tax, or accounting advice, and NACFE assumes no liability for use of the report contents. No portion of this report or accompanying materials may be copied, reproduced, or distributed in any manner without express attribution to the North American Council for Freight Efficiency.
 
 <!-- page: 6 -->
-Executive Summary (continued)
+
+EXECUTIVE SUMMARY FLEET PERSPECTIVES ON CHARGING-AS-A-SERVICE
+
+> **Photograph — Fleet of electric delivery vans charging.**
+> Type: photograph
+> Notes: Decorative photograph showing a row of green electric delivery vehicles plugged into charging units.
+
+## About the Survey
+
+The target audience for this survey fell into two categories: Fleets and Industry Members. NACFE and Electrada used SurveyMonkey to design and circulate the survey. The survey questions depended on how respondents self-identified among several categories beyond personal and company role. The survey received a total of 175 responses. Of the respondents, 38 identified themselves as Fleets, the largest single group in our survey. This was followed by Suppliers (OEM hardware and software) with 36 responses and Consultants with 33 responses.
+
+## Top Results
+
+All respondents were asked to identify the major challenges they face pertaining to electrification.
+
+The top findings include:
+
+* **Working with utilities:** Fleet and Industry Member respondents both identified working with utilities as the biggest barrier to electrification. Although TCO was initially the top response, when the two utility-related challenges — working with utilities and utility/upgrade equipment lead times — are combined, it becomes clear that coordination with utilities is viewed as the most significant hurdle.
+* **Managing the ongoing operation of the charging infrastructure is one of the main reasons for working with a CaaS provider:** Fleet respondents indicated that an outside service provider is most beneficial in the planning of a fleet electrification program while Industry Member respondents believed a fleet benefits most by having an outside provider manage the ongoing operation of the charging infrastructure.
+* **Operational Effectiveness is most important when determining whether an electrification project is considered a success:** Fleet respondents viewed Operational Effectiveness to be the most important determinant in whether an electrification program is successful, followed by TCO, Customer Satisfaction and Emissions Reduction. Industry Member respondents generally agreed with Fleets on the top three responses but ranked Emissions Reduction as less important than some of the other considerations such as Maintenance Simplicity and Driver Experience.
+
+## Conclusion
+
+The findings from this survey are consistent with findings in other studies, including NACFE’s Run on Less – Electric and Run on Less – Electric DEPOT. Electrification requires an understanding of an entirely different ecosystem consisting of utilities and charging infrastructure with which fleets may only have had minimal contact with previously. Working within this new ecosystem is therefore a barrier to fleet electrification, which has resulted in new service providers that address critical needs such as managed charging and Charging-as-a-Service.
 
 <!-- page: 7 -->
-About Charging-as-a-Service (CaaS) and Survey Purpose and Design
+
+Insights from Industry Leaders: Fleet Perspectives on Charging-as-a-Service
+
+# About Charging-as-a-Service (CaaS)
+
+Charging-as-a-Service (CaaS) is gaining traction in the market as a way for fleet owners and operators to cover the cost of charging infrastructure without having to invest in it themselves. The CaaS provider invests in all the assets needed to ensure fleet vehicles are ready to carry out their duties when needed and fleets only pay for the electric fuel they use.
+
+The CaaS provider, in consultation with the fleet, selects, procures, handles the permitting for, installs and energizes all the hardware that is needed. Typically, the CaaS provider is also responsible for the maintenance of the chargers and other aspects of the charging infrastructure, including, in some cases, the electricity supply, either from a local utility or a competitive energy supplier. Basically, the CaaS provider provides fleets with a holistic solution for their charging needs; all the capital costs of the charging infrastructure are the responsibility of the CaaS provider.
+
+Fleets who choose the CaaS model do so because it lowers the upfront ownership costs of chargers for battery electric vehicles (BEVs). Cost is one of the chief barriers to more widespread BEV adoption by fleets. With CaaS, the economics of electric fuel may be compared directly to the same metrics as liquid fuels (e.g., cost per mile), retaining the fuel spend as an operating expense, as it always has been for fleets. Fleets pay a predictable monthly fee for the electric fuel they consume, which includes the capital costs associated with developing and commissioning the infrastructure, rather than separating this out as an independent expenditure.
+
+CaaS providers also leverage technology to provide fleets with intelligence and insights on their BEV fleet operations. For example, this data can be used to identify peak charging times and to adjust charging so vehicles are not charging during peak hours, all designed to reduce costs and make fleet operations more efficient.
+
+## Survey Purpose and Design
+
+The purpose of the NACFE-Electrada CaaS Survey was to gather information about fleet behavior and preferences in undertaking fleet electrification. The survey was designed to provide insights to NACFE, Electrada, and the industry at large about the biggest barriers to fleet electrification, and the definitions of success fleets set for themselves. NACFE gathered the information around these questions to provide additional insight into fleet motivations to decide whether to partner with CaaS providers. A complete list of the questions and response choices appears in Appendix A.
+
+## Target Audience
+
+NACFE and Electrada jointly developed the survey used to provide data for this report. The target audience for this survey fell into two categories: Fleets and Industry Members. The Industry Member category included seven subcategories. Refer to question 2 of Appendix A for a complete list of the possible responses.
+
+NACFE and Electrada also sought to capture the survey respondents’ level of decision-making ability within their respective organizations, and how their role relates to fleet vehicles and operations, by asking respondents to self-select the category that best describes their role within their organization. The categories respondents could select from are outlined in question 1 of Appendix A.
+
+March 20, 2025
+NACFE
+Electrada
+7
 
 <!-- page: 8 -->
-Questions and Question Design
+
+Insights from Industry Leaders: Fleet Perspectives on Charging-as-a-Service
+
+## Questions and Question Design
+
+NACFE and Electrada used SurveyMonkey to design and circulate the survey. The survey questions depended on how respondents self-identified among several categories beyond personal and company role as illustrated in Appendix B.
+
+### Fleets
+
+Upon self-identifying as a Fleet, respondents were asked to select the size of their fleet and describe their vehicle vocation. The options for fleet size were **Small** (10 vehicles or less), **Medium** (11-100 vehicles), and **Large** (more than 100). The options for the vehicle vocation were **Local** (100 miles or fewer per day), **Regional** (more than 100 but fewer than 300 miles per day), and **Long Haul** (greater than 300 miles per day). Respondents had the opportunity to choose more than one answer in response to this question. Specifying these Fleet respondent characteristics was necessary to help establish a fleet profile for answers to later questions (questions 3 and 4 of Appendix A).
+
+After selecting their vehicle vocation, Fleet respondents were asked to self-identify their level of knowledge about fleet electrification ranging from **Not Knowledgeable** to **Very Knowledgeable** with five possible responses (question 5 of Appendix A). Fleets were then asked to self-identify their fleet electrification stage on a range from **Not yet considered** to **Implemented multiple locations**. The full list of options is included in question 6 of Appendix A.
+
+Fleets that determined that fleet electrification was not the best choice for their operations were asked to identify why. These fleets were given the opportunity to choose multiple options from the list of possible reasons shown in question 7 of Appendix A. The Fleets whose choices included the option **Other better long-term alternatives to electric trucks** were then asked to provide which alternative technologies their companies were considering. These Fleets were asked to select from several alternative powertrains as shown in question 8 of Appendix A. Fleets that answered questions on this path were exited from the survey.
+
+Fleets who self-identified as at least exploring fleet electrification were then asked to describe some of the biggest challenges they overcame during electrification implementation or were experiencing as they explored electrification. These Fleets were given the opportunity to choose multiple options including **Working with utilities**, **Incentives** and several others. The complete list is outlined in question 9 of Appendix A.
+
+The Fleets who were interested in or exploring fleet electrification but had not implemented were asked to identify where their company would benefit from partnering with service providers. The choices included **Education**, **Planning**, **Implementation** and several others. The list is shown in question 19 of Appendix A.
+
+Fleets that were implementing fleet electrification or had implemented it at a minimum of one location were asked to identify the groups they partnered with or were partnering with to reach their end goal. Choices included **Charging-as-a-Service provider**, **Non-utility consultant**, **Managed charging provider** and several others listed in question 10 of Appendix A.
+
+If the Fleets chose not to partner with any service providers during implementation, they were asked to provide information as to why they made this decision. Respondents were asked to choose all options
+
+March 20, 2025 8
 
 <!-- page: 9 -->
-Questions and Question Design (continued) and Survey Findings
+
+Insights from Industry Leaders: Fleet Perspectives on Charging-as-a-Service
+
+that applied from the list of options as shown in question 11 of Appendix A. These Fleets also were asked whether they would recommend partnering with a CaaS provider or other service provider. Respondents who said no were asked to identify why they would not recommend partnering with a CaaS provider or other service provider from the same list of options. Respondents who responded they would partner with a CaaS provider or other service provider were asked to identify in which areas their fleet most benefited from such a partnership (question 13 of Appendix A).
+
+If Fleets chose to partner with service providers during implementation, they were asked to identify how their fleet benefited the most. These fleets were asked to choose as many options as applied from a list of six responses which included **Education**, **Planning**, and others (question 15 of Appendix A).
+
+Fleets that were either in the process of implementing or had experience implementing at least one location were finally asked to define what their biggest win was from the options list outlined in question 16 of Appendix A.
+
+### Industry Member
+
+The survey respondents who identified as any option other than Fleet were asked the Industry Member questions. NACFE and Electrada found value in gathering the Industry Member perspective as many of these respondents regularly work with fleets. The survey asked these respondents to identify some of the biggest challenges to fleet electrification cited by the fleets they work with. Respondents were asked to choose as many options as applied (question 21 of Appendix A).
+
+These respondents also were asked to identify where the fleets with which they work would benefit from partnering with a CaaS or other service provider. Respondents were asked to choose as many options as applied from the list in question 22 of Appendix A.
+
+### All Respondents
+
+All respondents were brought together to answer the final few questions. First, all respondents were presented with a list of factors and asked to rate on a scale of one to five how important these are to their definition of success. The value ratings for each number are outlined in question 20 of Appendix A. Those who indicated **Emissions reduction** was an important success factor were asked whether their company goals or their customers goals required them to report emissions.
+
+## Survey Findings
+
+The survey was conducted over three weeks in November 2024.
+
+### Respondents
+
+There was a total of 175 responses to the survey. Respondents identified themselves into one of nine categories. Of the respondents, 38 identified themselves as Fleets, the largest single group in the survey. This was followed by Suppliers (OEM hardware and software) with 36 responses, followed by Consultants with 33 responses. A complete breakdown of responses by industry type is shown in Figure 1.
+
+March 20, 2025 9
 
 <!-- page: 10 -->
 
@@ -400,4 +564,19 @@ March 20, 2025 21
 25. Please provide your name and email
 
 <!-- page: 22 -->
-Appendix B – Survey Path
+
+Insights from Industry Leaders: Fleet Perspectives on Charging-as-a-Service
+
+# Appendix B – Survey Path
+
+> **Figure B — Survey Path**
+> Type: schematic / flowchart
+> Axes: none
+> Series: none
+> Values: flowchart showing survey navigation path starting from START -> Which of the following best describes your role? -> Fleet Track / Nonfleet/Supplier Track -> multiple branching paths leading to various questions and END points.
+> Notes: Click here to view a larger image.
+
+March 20, 2025
+NACFE (NORTH AMERICAN COUNCIL FOR FREIGHT EFFICIENCY)
+Electrada
+22

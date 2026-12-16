@@ -1,8 +1,33 @@
 <!-- page: 1 (unnumbered) -->
 Cover page of the report titled "CHARGING forward with electric trucks" by the North American Council for Freight Efficiency (NACFE).
 
-<!-- page: 2 (unnumbered) -->
-Title page, abstract, and quotes from Paul Gioupis and Ken Marko.
+<!-- page: 2 -->
+
+**ABSTRACT** This report is an update of a report originally published in 2019. It focuses on charging infrastructure decision factors for North American commercial battery electric vehicles (BEVs). NACFE provides unbiased reporting detailing the multiple factors to consider in planning for charging infrastructure, which is widely regarded as the most challenging aspect of BEV deployment. The study team engaged with the entire industry in generating the findings that are presented here. Thanks to all of those who contributed to this important work.
+
+Cover photo by Dave Schaller
+
+> **Figure 1 — Headshot of Paul Gioupis**
+> Type: photograph
+> Decorative photograph with no data.
+
+“12 to 18, probably even 24 months is the likelihood on how long these projects take.”
+
+— Paul Gioupis, Co-Founder & CEO, Zeem Solutions
+
+> **Figure 2 — Headshot of Ken Marko**
+> Type: photograph
+> Decorative photograph with no data.
+
+“You have got to make the utility a partner in the whole process. You have to establish a relationship with your utility company and get them to understand what your vision is and get them to buy into the overall project.”
+
+— Ken Marko, Fleet Sustainability Senior Manager, US Foods
+
+> **Figure 3 — Background cover photograph**
+> Type: photograph
+> Decorative background photograph of electrical transmission lines and a commercial truck.
+
+© 2023 North American Council for Freight Efficiency. All rights reserved. The contents of this document are provided for informational purposes only and do not constitute an endorsement of any product, service, industry practice, service provider, manufacturer, or manufacturing process. Nothing contained herein is intended to constitute legal, tax, or accounting advice, and NACFE assumes no liability for use of the report contents. No portion of this report or accompanying materials may be copied, reproduced, or distributed in any manner without express attribution to the North American Council for Freight Efficiency.
 
 <!-- page: 3 (unnumbered) -->
 Authors and acknowledgements, study team, peer reviewers, contacts, technical advisory committee, and 2023 fiscal support.
@@ -23,13 +48,131 @@ Table of Contents (Part 3).
 Table of Figures.
 
 <!-- page: 9 -->
-Glossary.
+
+# GLOSSARY
+
+Some terms relating to Infrastructure, Charging and Battery Electric Trucks may be unfamiliar, so we have included a glossary to help understand these terms.
+
+**A&E Firm:** Architectural and engineering firm
+
+**AHJ:** Authority Having Jurisdiction
+
+**Automatic Demand Reduction (ADR):** A system that allows businesses to automatically reduce their energy consumptions during peak demand periods
+
+**BESS:** Battery Energy Storage System
+
+**DB:** Design/Build
+
+**CaaS:** Charging as a Service
+
+**CD:** Construction Document; CDs can follow any progression of your choosing (e.g., 10%, 30%, 50%, 75%, 90%, 100%), i.e. CD-100 = 100% Construction Document
+
+**CMS:** Charging Management System
+
+**Charging Interface Initiative (CharIN):** A global association with more than 300 members dedicated to promoting interoperability between chargers and electric vehicles based on the Combined Charging System
+
+**Combined Charing System (CCS):** The standard connector for North American or DC Fast Charging
+
+**DCFC:** Direct Current (DC) Fast Charger (sometimes called “Level 3”)
+
+**Dwell Time:** The amount of time that a BEV is available to recharge
+
+**EVSE:** Electric Vehicle Supply (or Service) Equipment
+
+**FaaS:** Fleet as a Service
+
+**J1772:** The “plug” standard for Level 1 and Level 2 Charging
+
+**Kilowatt (kW):** Unit of Power (1,000 watts) – the rate of electricity usage
+
+**Kilowatt-hour (kWh):** Unit of Energy – the total amount of electricity used, generated, or stored
+
+**Level 1:** Charging at 120 volts AC
+
+**Level 2:** Charging at 240 volts AC
+
+**Level 3:** More commonly referred to as DC Fast Charging (DCFC); it delivers power at rates that range from 22 kW to 480 kW
+
+**Megawatt (MW):** A unit of electrical power equal to one million watts
+
+**Megawatt-hour (MWh):** This equals 1,000 kilowatt hours and is equal to 1,000 kilowatts of electricity used continuously for one hour
+
+**MCS:** Megawatt Charging System; designed to deliver power up to 3.75 MW (3750kW)
+
+**Microgrid:** A group of interconnected loads and distributed energy resources that acts as a single controllable entity with respect to the grid
+
+**North American Charging Standard (NACS):** Tesla’s charge port/connector design
+
+**SOC:** State of Charge of battery
+
+**TaaS:** Trucking as a Service
+
+**Vehicle-to-grid (V2G):** A system that lets battery electric vehicles communicate with the public power grid
 
 <!-- page: 10 -->
-Executive Summary: Charging Forward with Electric Trucks, Part 1.
+
+© 2023 North American Council for Freight Efficiency. All rights reserved. The contents of this document are provided for informational purposes only and do not constitute an endorsement of any product, service, industry practice, service provider, manufacturer, or manufacturing process. Nothing contained herein is intended to constitute legal, tax, or accounting advice, and NACFE assumes no liability for use of the report contents. No portion of this report or accompanying materials may be copied, reproduced, or distributed in any manner without express attribution to the North American Council for Freight Efficiency.
+
+GUIDANCE REPORT EXECUTIVE SUMMARY: CHARGING FORWARD
+
+# CHARGING FORWARD WITH ELECTRIC TRUCKS
+
+This report covers charging considerations for commercial battery electric vehicles (BEVs) currently in production for freight delivery. Charging infrastructure includes not only the chargers themselves, but the interrelated system of vehicles, duty cycles, chargers, and electric utilities. Because most BEVs currently are being deployed in the goods movement sector in the medium-duty urban delivery and heavy-duty drayage sectors, many of the best practices and lessons learned come from these applications. And while the report touches on considerations for long-haul BEVs, much of this information is speculative; although battery electric truck deployment for long-haul usage is rapidly expanding, it is still in its pilot phase.
+
+In March 2019, The North American Council for Freight Efficiency (NACFE), published a report titled *Amping Up: Charging Infrastructure for Electric Trucks*. Since then there has been an acceleration of the movement toward the electrification of commercial vehicles. But the successful incorporation of electric vehicles into a fleet requires that they are able to be easily, reliably, and efficiently fueled.
+
+Electric service is something that truck fleets often notice only when something bad happens, like a power outage or when they receive a surprisingly high utility bill. However, fleets that are considering electric vehicles need a basic working understanding of electricity and the way utilities work in order to estimate charging costs, install chargers easily, and realize the fuel savings that can come with using electricity instead of diesel to power trucks.
+
+### ACKNOWLEDGMENTS
+
+**NACFE Report Team:**
+
+**Mike Roeth**, NACFE executive director, RMI trucking lead  
+**Robert Graff**, Lead author, NACFE/RMI senior technical advisor  
+**Ari Kahn**, RMI manager, carbon free transportation  
+**Rick Mihelic**, NACFE director of emerging technologies, Mihelic Vehicle Consulting  
+**John Richardson**, NACFE electrification consultant  
+**Dave Schaller**, NACFE director of industy engagement  
+**Denise Rondini**, NACFE communications director, Rondini Communications  
+**Kim Ehrenhaft**, NACFE design director
 
 <!-- page: 11 -->
-Executive Summary: Fueling an Electric Truck, Charger Types, and Methodology.
+
+GUIDANCE REPORT EXECUTIVE SUMMARY: CHARGING FORWARD
+
+> “Charging infrastructure is just one part of a system integrating your vehicle needs, electricity rate structure, and the timing and cost of bringing additional electricity to your site.”
+> 
+> — Mike Roeth, Executive Director, NACFE
+
+### METHODOLOGY
+
+This report was written from interviews with subject matter experts at fleets, OEMs, utilities, charger manufacturers, research groups and industry organizations.
+
+Available public information has been referenced to support findings and conclusions. This report builds on NACFE’s previous report, *Amping Up: Charging Infrastructure for Electric Trucks*.
+
+## Fueling an Electric Truck
+
+Fueling BEVs economically requires charging in a way that works with the grid economics of minimizing demand (the maximum rate which you are charging) and maximizing off-peak charging (the time of day you are charging). Charging infrastructure is a combination of hardware and rigorous management of electricity demand.
+
+Charging electric trucks is a complex process that requires considering a variety of factors. Fleets need to allow sufficient time and resources for the careful planning required and need the support from many companies in the electric trucking “ecosystem.” There are many participants in the collaborations that must interact for the various future electric truck charging infrastructure needs.
+
+Determining charging needs is somewhat of a chicken-and-egg iterative process. It is significantly more complex than planning for an on-site diesel fueling operation. Fleets need to know how much energy they will need to keep their fleet operating, add a margin for uncertainty, and then design a charging system that can reliably deliver that power to their vehicles in the least expensive way.
+
+That energy can be provided in many ways and can be optimized for the fleet’s property and operational preferences. A MWh of charge to a battery can be provided in many ways. A 1 Megawatt-hour charge can be delivered via 100 kW over 10 hours, 250 kW over 4 hours, or 1 MW over 1 hour. In general, charging at a lower power is less expensive both for the infrastructure and the electricity.
+
+### Charger Types
+
+Fleets can choose from a variety of charger types to match chargers to their vehicle charging needs. Level 2 AC chargers provide 208/240V AC at up to 80 amps to provide up to 19.2 kW of power and is sufficient for many commercial truck fleets, particularly those that use Class 3 through 6 vehicles, return to base, and are parked for a long period each day.
+
+Level 2 electric vehicle supply equipment (EVSE) is technically not charging stations, but rather devices that communicate with and safely deliver AC power to the vehicle’s onboard charger. The vehicle’s onboard charging system accepts this AC voltage and converts it to DC voltage. The DC power is used to charge the battery pack.
+
+Level 3 DC charging, more commonly referred to as DC Fast Charging (DCFC), is a broad category of charging that delivers DC, rather than AC, electricity to the vehicle, eliminating the need for on-vehicle conversion from AC to DC using EVSE.
+
+The characteristics of your vehicles, and how they are deployed, as well as the availability of power at your site will determine the power levels and types of chargers that are most appropriate for your fleet.
+
+Figure ES1 summarizes the primary characteristics of the main two types of charging infrastructure used for BEVs.
+
+All chargers have an upper limit to the rate at which they can deliver electricity (the maximum charge rate).
 
 <!-- page: 12 -->
 > **Figure ES1 — IT’S IMPORTANT TO UNDERSTAND THE CHARACTERISTICS OF LEVEL 2 AC VS. DC FAST CHARGERS**
@@ -52,10 +195,49 @@ Executive Summary: Charger characteristics, charging business models, and Managi
 Executive Summary: Steps to Implement Truck Charging.
 
 <!-- page: 14 -->
-Executive Summary: Financial and Other Assistance, and Conclusions (Items 1 to 5).
+
+GUIDANCE REPORT EXECUTIVE SUMMARY: CHARGING FORWARD
+
+> “The more information we have from the customers on what their 5-10-15 year electrification plans are, the more equipped that utility is to have those proactive conversations and try to make good EV rates and good legislative initiatives.”
+> 
+> — Jennifer Deaton, Manager Corporate Strategy & Electrification, Oncor
+
+## Financial and Other Assistance
+
+With efforts to expand vehicle electrification as a priority at national and state levels, a push for market share by manufacturers, and desire for utilities to serve potential new customers, there are a lot of sources for financial and technical assistance. These can, however, be challenging to find and they change regularly.
+
+Clean Cities Coalitions and your electric utility are excellent sources of information on financial incentives and can often help you access these resources. Assistance is available on the federal level to support the purchase of BEVs and the development of charging infrastructure. Assistance available depends on your particular use case, and includes grants, loans, rebates, tax credits, and technical assistance. States and utilities vary greatly in financial assistance available to support truck electrification.
+
+## Conclusions
+
+There are many factors that go into successfully installing an electric vehicle charging infrastructure. The study team offers the following recommendations on how to implement a successful charging infrastructure.
+
+1. **Electric trucks and chargers must work together.** Charging infrastructure is just one part of a system integrating your vehicle needs, electricity rate structure, and the timing and cost of bringing additional electricity to your site. Choose individual components only after designing the entire system, not only for initial implementation, but for potential future needs. Choose equipment with a track record for reliability and make plans for its maintenance. Not all chargers work well with all vehicles. Work closely with your vehicle manufacturer(s) as you select charging equipment. Expect the process to be iterative.
+2. **Your utility is a key partner.** Electric trucks use a lot of power, probably more than you currently have available. Your power usage will grow as your fleet’s use of BEVs grows. Determine how much power you need in both the short- and long-term to fully implement your plans. Learn how much power you already have on site to charge trucks, and how much more you will need to get beyond the pilot stage. It is essential that you meet in person with your utility as soon as you begin thinking about electric trucks, as they will be your partner in providing the power you need. Increasing power delivery to your facility can take time. Coordinate closely with your utility and modify your implementation schedule to assure you have power when you need it.
+3. **Use and design greatly affect charging cost.** Both AC and DC chargers are available in a wide variety of power outputs and technologies appropriate for any vehicle. In general, spreading charging over the longest time and using lower charging power makes both the charging equipment and electricity costs lower and maximizes battery life. Design your charging strategy to make the best use of vehicles’ scheduled downtime. Charging management software can pay for itself by ensuring your vehicles are ready to roll when needed at the lowest cost.
+4. **The transition requires staff and attention.** The transition to BEVs and associated charging infrastructure requires attention and expertise. You need to have a single point of contact with internal and external authority and to lead the project. If your utility has a BEV team, reach out to them. Talk to other fleets and resources like your local Clean Cities Coalition. You may benefit from hiring an expert consultant at the start of your move to owning BEVS.
+5. **Consider other charging business models.** You may wish to explore options other than owning and operating your own charging infrastructure as
 
 <!-- page: 15 -->
-Executive Summary: Conclusions (Item 6 and other considerations) and closing quote from Ramiro Lepe.
+
+GUIDANCE REPORT EXECUTIVE SUMMARY: CHARGING FORWARD
+
+a stopgap or long-term model. These include CaaS and TaaS. CaaS provides a contracted service to provide all your charging, either on your site or at a nearby shared location. TaaS adds the electric trucks to the CaaS offering. In addition, turnkey BEV infrastructure financing, design, installation, operations, and maintenance can be provided by specialized businesses.
+
+6. **Other key considerations.** There are a host of other things to consider when it comes to EV infrastructure as well as additional developments to be aware of.
+   * Grants, incentives, and subsidies are at an historic high, offering a window of opportunity for fleet electrification.
+   * If you do not own your facility, talk with your landlord early.
+   * Microgrids are emerging from the shadows.
+   * Reliability and interoperability of chargers must improve.
+   * Training a skilled workforce to support and service BEVs and charging hardware is critically important.
+   * Processes to improve electricity transmission/distribution infrastructure must be improved.
+   * BEV makers must increase miles per kilowatt, reduce vehicle costs and weight, and increase payload and reliability.
+
+Waiting for the perfect intersection of battery electric vehicle, energy and charging infrastructure will keep fleets parked on the sidelines of this transition. The perfect solution may never come: What are you waiting for?
+
+> “You want to try to future proof that infrastructure as much as possible while at the same time right sizing it.”
+> 
+> — Ramiro Lepe, Medium & Heavy Duty Transportation Electrification Sr. Advisor, Southern California Edison
 
 <!-- page: 16 -->
 # 1 INTRODUCTION

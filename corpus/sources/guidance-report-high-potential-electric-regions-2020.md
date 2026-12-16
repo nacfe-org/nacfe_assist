@@ -2,7 +2,19 @@
 Cover page: Electric Truck Guidance Report Series: High-Potential Regions for Electric Truck Deployments by Jessie Lund and Mike Roeth, Rocky Mountain Institute.
 
 <!-- page: 2 -->
-Quote page featuring statements from Britta Gross (Rocky Mountain Institute) and Mike Roeth (North American Council for Freight Efficiency) alongside a photograph of a blue semi-truck.
+
+> **Figure 1 — Photograph of a blue semi-truck**
+> Type: photograph
+> Axes: none
+> Series: none
+> Values: none
+> Notes: Decorative photograph of a blue semi-truck with quotes from Britta Gross and Mike Roeth overlaid.
+
+“This analysis really shows the geographic distinctions across the country. Not only does it expose some gaps, but in doing so, it gives us our marching orders—How can we help ensure that electric trucks are set up for success regardless of where they are deployed? In some places, that might mean more transportation electrification planning from utilities; in others that might mean incentives; and in still others it might mean accelerating pilots to gain experience and confidence.”
+—Britta Gross, Managing Director, Rocky Mountain Institute
+
+“We are confident that there will be a significant, early wave of electric tractors in regional haul. For success, they need to be deployed in the regions where they will be most successful. This comprehensive framework is a strong start.”
+—Mike Roeth, Executive Director, North American Council for Freight Efficiency
 
 <!-- page: 3 -->
 Authors & Acknowledgments page.

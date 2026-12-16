@@ -17,7 +17,29 @@ Table of Contents (continued).
 Table of Figures.
 
 <!-- page: 7 -->
-Executive Summary: Lightweighting Confidence Report.
+
+> **Figure 1 — Photograph of a Pepsi semi truck with a NACFE logo**
+> Type: photograph
+> Axes: none vs none
+> Series: none
+> Values: none
+> Notes: Decorative photograph showing a white Peterbilt semi truck with a Pepsi trailer, branded with the North American Council for Freight Efficiency (NACFE) logo in the top right corner.
+
+# LIGHTWEIGHTING CONFIDENCE REPORT
+
+This report is an update of a previously published report on lightweighting that was undertaken in order to examine new technology that has emerged in the meantime. See NACFE's reports here.
+
+The fuel costs faced by the trucking industry have been volatile over the past decade. By 2015, through an unexpected combination of world political and economic forces, fuel prices actually dropped to 50% of their 2008 levels.
+
+In 2018, diesel fuel averaged $3.18 per gallon, up from $2.65 in 2017. This was a 20% year-over-year increase and an $0.88 per gallon increase from 2016.
+
+Fuel costs have ranged between $2 and $4 over the past 15 years with a period of high fuel prices in the 2011 to 2014 time frame averaging $3.89 per gallon. Relief from these high fuel prices arrived in 2015 and 2016, with fuel prices declining to $2.31 in 2016. Costs rose again returning to $3.18 in 2018, but more recently have fallen again.
+
+These significant swings in fuel cost are expected to continue in the future, and make fuel costs the least predictable aspect of freight operations.
+
+Fortunately, myriad technologies that can cost-effectively improve the fuel efficiency of Class 8 trucks are readily available on the market today. Unfortunately, multiple barriers have stymied industry adoption of such technologies, including a lack of data about the true performance gains these technologies offer and a lack of [illegible / cut off]
+
+© 2021 North American Council for Freight Efficiency. All rights reserved. The contents of this document are provided for informational purposes only and do not constitute an endorsement of any product, service, industry practice, service provider, manufacturer, or manufacturing process. Nothing contained herein is intended to constitute legal, tax, or accounting advice, and NACFE assumes no liability for use of the report contents. No portion of this report or accompanying materials may be copied, reproduced, or distributed in any manner without express attribution to the North American Council for Freight Efficiency.
 
 <!-- page: 8 -->
 Executive Summary: Key Findings of this Report.
@@ -60,7 +82,36 @@ Executive Summary: Current Industry Trends and Additional Motivations.
 > Notes: Photographs of medium-duty box trucks (Community Family Maker, Staples, Crown).
 
 <!-- page: 12 -->
-Executive Summary: Challenges of Lightweighting and Technologies Covered.
+
+06
+
+CONFIDENCE REPORT EXECUTIVE SUMMARY – LIGHTWEIGHTING
+
+longer and taller sleeper compartments, well-appointed (and heavy) seats, upscale interiors, and advanced suspensions. Other driver amenities include refrigerators and infotainment systems, enhanced storage, and creature comforts including additional personal items. All of these items add weight to a truck making lightweighting important if fleets hope to continue shipping their current quantities of freight.
+
+Fuel efficiency is likewise critical to operating a profitable and successful trucking fleet today. But many of those technologies, even those with the most attractive paybacks or greatest fuel savings, add weight to the truck. Lightweighting should therefore be seen as part of an overall vision for increasing fuel efficiency.
+
+It should be noted, however, that some fuel efficiency options, such as wide-base tires, are actually also lightweighting technologies, while others, such as certain idle reduction devices, add weight but are in turn granted federal weight exemptions. Finally, a variety of government regulations impact the weights of vehicles, and in recent years the regulatory environment has greatly incentivized lightweighting. Therefore, investing in lightweighting technologies offers fleets the added benefit of meeting regulations.
+
+## CHALLENGES OF LIGHTWEIGHTING
+
+The challenges faced by fleets and the industry as a whole can make it difficult to pursue the adoption of lightweighting technologies, and moreover there are certain consequences of lightweighting which are likely to further disincentivize such efforts.
+
+Challenges to lightweighting include:
+* **Upfront cost:** While some weight savings can be achieved with technologies that are cost neutral or even cost negative compared to the standard, the greatest savings are offered by things like aluminum or even carbon fiber parts, which come with additional, often high, upfront costs.
+* **Impact on resale value and maintenance costs:** Currently, some lightweighting options have a negative impact on the residual cost or resale value of a truck. Some lightweighting options also increase maintenance costs. This report details some ways to work around both of these barriers, but they still do persist.
+* **Difficulty calculating the true value offered by lightweighting:** Loads and routes may vary from week to week. Knowing that a certain percentage of loads hit the weight maximum over a given time span is one thing, predicting which loads and routes those will be in the future is more difficult. While it is possible to generalize about how many dollars each pound of weight savings will be worth to a wide category of fleets, individual fleets will struggle to determine that precise figure for their own operations.
+* **Redundant product testing and long development periods:** Both of these drive up costs substantially. Component manufacturers, OEMs, and fleets all have a role to play in addressing these issues.
+
+## TECHNOLOGIES COVERED IN THIS REPORT
+
+Lightweighting is available for both tractors and trailers, with some technologies specific to one and others applying to both. This report details a range of these technologies — 25 sets of options for tractors and another 16 for trailers. This report should be used to start discussions with OEMs and suppliers to take advantage of lightweighting opportunities.
+
+> *“If you’re not careful, the weight of these newer trucks will get away from you. In this industry, weight costs. Being able to shave off 2,000 lbs. on the base tractor equals profit — plain and simple.”*
+> 
+> – Jamie Hagen, Owner and Truck Driver, Hell Bent Xpress LLC
+
+---
 
 <!-- page: 13 -->
 Executive Summary: Upfront Costs for Lightweight Technologies.
@@ -83,78 +134,863 @@ Executive Summary: Confidence Rating and Recommendations.
 > Notes: Decision Maker matrix showing confidence ratings across 9 grid cells.
 
 <!-- page: 15 -->
-Executive Summary: Future of Lightweighting, About NACFE, About RMI, Get Involved.
+
+09
+
+CONFIDENCE REPORT EXECUTIVE SUMMARY – LIGHTWEIGHTING
+
+adoption of additional fuel efficiency technologies. Fleets should spec lightweighting options together with their other efficiency choices.
+
+Lightweighting will become a priority for many alternative fueled vehicles that are emerging. For instance, the batteries for electric trucks have improved their weight in recent years, but still create a substantially heavier truck than diesels for the same duty cycle. Every fleet considering or truck builder developing battery electric trucks are aggressively working to lightweight the entire vehicle.
+
+The future of lightweighting will depend on four things:
+* Material innovations,
+* Reduced cost of lightweight solutions,
+* Reducing the time to market, and
+* Achieving wide adoption in market segments other than bulk haulers.
+
+NACFE hopes this report will be a catalyst for significant additional interest in lightweighting options. Reducing the weight of a truck increases both freight efficiency and fuel efficiency, and therefore offers a proven method for the industry to profitably reduce its greenhouse gas emissions.
+
+NACFE is always seeking to expand the data or case studies that we can provide to the industry. We invite you to share your own experiences with lightweighting technologies. Contact Mike Roeth at mike.roeth@nacfe.org.
+
+**Visit www.NACFE.org to download this and other reports**
+
+---
 
 <!-- page: 16 -->
+
+Confidence Report on Lightweighting
+
+February 15, 2021
+Page 16
+
 # 1 Introduction
 
-Figure 1: Trucking Operational Costs per Mile
+This Confidence Report forms part of the continued work of the North American Council for Freight Efficiency (NACFE) and RMI highlighting the potential of freight efficiency technologies and practices in over-the-road (OTR) goods movement. Additional Confidence Reports and initial findings on nearly 85 available technologies can be found at www.nacfe.org.
+
+The fuel costs faced by the trucking industry have been extremely volatile over the past decade. By 2015, through an unexpected combination of world political and economic forces, fuel prices dropped to 50% of their 2008 levels. In 2018, diesel fuel averaged $3.18 per gallon, up from $2.65 in 2017. This was a 20% year-over-year increase and an $0.88 per gallon increase from 2016.
+
+Fuel costs have ranged between $2 and $4 over the past 15 years with a period of high fuel prices in the 2011 to 2014 timeframe averaging $3.89 per gallon. Relief from these high fuel prices arrived in 2015 and 2016, with fuel prices declining to $2.31 in 2016. Costs rose again returning to $3.18 in 2018, but more recently have fallen again. These significant swings in fuel cost are expected to continue in the future and make fuel costs the least predictable aspect of freight operations. Figure 1 shows the impact of fuel prices on fleets' operating costs [1].
+
+> **Figure 1 — Trucking Operational Costs per Mile**
+> Type: bar chart
+> Axes: Year (2013, 2017, 2018, 2019) vs Cost per mile ($$) (0.0 to 2.5)
+> Series: Fuel, Truck/Trailer Payments, Repair & Maint, Other Operational, Driver Wages & Benefits
+> Values: 
+> - 2013: Fuel: 0.65, Truck/Trailer Payments: 0.16, Repair & Maint: 0.15, Other Operational: 0.15, Driver Wages & Benefits: 0.57
+> - 2017: Fuel: 0.37, Truck/Trailer Payments: 0.26, Repair & Maint: 0.17, Other Operational: 0.16, Driver Wages & Benefits: 0.73
+> - 2018: Fuel: 0.43, Truck/Trailer Payments: 0.27, Repair & Maint: 0.17, Other Operational: 0.18, Driver Wages & Benefits: 0.78
+> - 2019: Fuel: 0.40, Truck/Trailer Payments: 0.26, Repair & Maint: 0.14, Other Operational: 0.16, Driver Wages & Benefits: 0.69
+> Notes: ATRI Nov'20. [1]
+
+---
 
 <!-- page: 17 -->
-Confidence Report on Lightweighting (text and Figure 2: Fleet Fuel Study Participants)
+
+Confidence Report on Lightweighting
+
+February 15, 2021
+Page 17
+
+Investment into proven technologies and practices that allow a fleet to increase their fuel efficiency — meaning they can do the same amount of business while spending less on fuel — is a very promising option for the industry in light of this trend.
+
+To understand, and thereby better facilitate, the uptake of such technologies, NACFE conducts an annual review, the Fleet Fuel Study, of the industry-wide adoption rates of nearly 85 fuel efficiency technologies currently available for Class 8 tractors and trailers.[2] Rob Reich, EVP, Chief Administrative Officer, Schneider commented on the report, saying, “I look forward to this report and read it each year within days of it being published. It is important to Schneider’s efforts and it can be a critical resource to any fleet or owner/operator as well as manufacturers and others who are working to improve Class 8 efficiency.”
+
+The primary finding of the 2019 Annual Fleet Fuel Study is that the 21 fleets studied are increasing their rate of adoption of these technologies, and that they are enjoying improved fuel economy as a result [2]. (See Figure 2 for the names of fleets that participate in the study.) The overall adoption rate for the technologies studied in this report has grown from 17% in 2003 to 45% in 2018. Not all technologies can be applied to a single tractor-trailer, as some are clearly an either/or decision. In 2018, there was an increase in fuel cost at the pump with diesel fuel, which powers a large majority of this fleet, averaging $3.18 per gallon for 2018, up from 2017 at $2.65. This is a 20% increase, year over year and $0.88 per gallon increase from 2016. The 2011 to 2014 four-year average was $3.89, meaning that fuel costs annualized in 2018 is within $0.71 of that level.[2] (See Figure 3.)
+
+> **Figure 2 — Fleet Fuel Study Participants**
+> Type: photograph / logo collage
+> Axes: none vs none
+> Series: none
+> Values: none
+> Notes: Shows company logos of participants including NFI, UPS, C.R. England, Frito Lay, Challenger, Ryder, Bison, Cardinal, Crete Carrier, NACFE, Nussbaum, Schneider, Hirschbach, PTI, Prime Inc., C&S Wholesale Grocers, Werner, Mesilla Valley Transportation, U.S. Express, CFI, and Maverick.
+
+---
 
 <!-- page: 18 -->
-Confidence Report on Lightweighting (text and Figure 3: Price of Diesel and NACFE Fleets Adoption)
+
+Confidence Report on Lightweighting
+
+February 15, 2021
+Page 18
+
+> **Figure 3 — Price of Diesel and NACFE Fleets Adoption**
+> Type: line chart
+> Axes: Year (2003 to 2018) vs Diesel Cost per Gallon (USD) ($1.40 to $4.20) / Average NACFE Fleet Adoption (18% to 46%)
+> Series: Average Diesel Fuel Price, Adoption
+> Values: 
+> - 2003: Diesel: approx. $1.60, Adoption: approx. 20%
+> - 2004: Diesel: approx. $1.90, Adoption: approx. 20%
+> - 2005: Diesel: approx. $2.30, Adoption: approx. 21%
+> - 2006: Diesel: approx. $2.70, Adoption: approx. 22%
+> - 2007: Diesel: approx. $2.80, Adoption: approx. 23%
+> - 2008: Diesel: approx. $3.90, Adoption: approx. 24%
+> - 2009: Diesel: approx. $2.40, Adoption: approx. 25%
+> - 2010: Diesel: approx. $3.00, Adoption: approx. 26%
+> - 2011: Diesel: approx. $3.60, Adoption: approx. 27%
+> - 2012: Diesel: approx. $3.90, Adoption: approx. 28%
+> - 2013: Diesel: approx. $3.80, Adoption: approx. 28%
+> - 2014: Diesel: approx. $3.80, Adoption: approx. 32%
+> - 2015: Diesel: approx. $2.70, Adoption: approx. 32%
+> - 2016: Diesel: approx. $2.30, Adoption: approx. 38%
+> - 2017: Diesel: approx. $2.60, Adoption: approx. 43%
+> - 2018: Diesel: approx. $3.20, Adoption: 46%
+> Notes: [2]
+
+The average fleet-wide fuel economy of the trucks in the Fleet Fuel Study was 7.27 MPG in 2018 — a slight increase from the 7.23 in 2017. There is variability in each fleet’s yearly fuel efficiency depending on many factors. [2]
+
+For the 16 years of this study, the average rate of improvement in MPG has been 2.0%. Figure 4 shows the average fleet-wide fuel economy for the combined population of trucks in this study compared to the overall US truck population. A business-as-usual (BAU) line is included for comparison. The BAU shows a projection of what average MPG might have been given the combined impact of 2002, 2007, and 2010 emission regulations, and the effect of the 2014 and 2017 Greenhouse Gas (GHG) based powertrain improvements. In other words, this BAU line suggests the level of efficiency had the 21 fleets not purchased the technologies that are available to them as options. [2, 32]
+
+---
 
 <!-- page: 19 -->
-Confidence Report on Lightweighting (text and Figure 4: Fuel Savings per Truck)
+
+Confidence Report on Lightweighting
+
+February 15, 2021
+Page 19
+
+> **Figure 4 — Fuel Savings per Truck**
+> Type: line chart / table
+> Axes: Year (2003 to 2018) vs Average Fleetwide MPG (5.5 to 7.5)
+> Series: NACFE AFFS Average MPG, Business as Usual, All U.S. Trucks (FHWA)
+> Values: 
+> - 2003: NACFE AFFS: 6.4, BAU: -, All U.S. Trucks: -
+> - 2004: NACFE AFFS: 6.23, BAU: -, All U.S. Trucks: -
+> - 2005: NACFE AFFS: 6.15, BAU: -, All U.S. Trucks: -
+> - 2006: NACFE AFFS: 6.16, BAU: -, All U.S. Trucks: -
+> - 2007: NACFE AFFS: 6.18, BAU: 6.18, All U.S. Trucks: 5.95
+> - 2008: NACFE AFFS: 6.28, BAU: 6.11, All U.S. Trucks: 6.02
+> - 2009: NACFE AFFS: 6.27, BAU: 6.05, All U.S. Trucks: 5.99
+> - 2010: NACFE AFFS: 6.37, BAU: 5.99, All U.S. Trucks: 5.87
+> - 2011: NACFE AFFS: 6.5, BAU: 6.02, All U.S. Trucks: 5.81
+> - 2012: NACFE AFFS: 6.68, BAU: 6.05, All U.S. Trucks: 5.84
+> - 2013: NACFE AFFS: 6.81, BAU: 6.08, All U.S. Trucks: 5.85
+> - 2014: NACFE AFFS: 6.89, BAU: 6.14, All U.S. Trucks: 5.83
+> - 2015: NACFE AFFS: 7.09, BAU: 6.19, All U.S. Trucks: 5.89
+> - 2016: NACFE AFFS: 7.1, BAU: 6.25, All U.S. Trucks: 5.91
+> - 2017: NACFE AFFS: 7.23, BAU: 6.30, All U.S. Trucks: 5.98
+> - 2018: NACFE AFFS: 7.27, BAU: 6.37, All U.S. Trucks: -
+> Notes: IFTA Mileage Over Time. [2, 32]
+
+The fuel savings in 2018 between the BAU of 6.37 MPG and the NACFE fleets’ average of 7.27 MPG amounts to $6,492 per year per truck, at the $3.18 per gallon fuel cost over the average tractor mileage of 105,041. The fleets are saving $9,912 per truck per year on average over the national average of 5.98 MPG. If fuel costs had been at the four-year average of $3.89 per gallon, the savings would have been $7,941 and $12,124, respectively. And finally, the 21 fleets operating 73,844 trucks saved $895,318,953 in 2018 compared to the average trucks on the road.
+
+The study reached the following conclusions:
+* Multiple factors are influencing fleet adoption. New factors have emerged that influence decisions by fleets to improve efficiency, including the current cost of fuel, potential future cost, federal and local regulations and increasing public demand for more sustainable operations.
+* Fleets continue to adopt fuel-saving technologies. Specific technologies adopted vary by fleet duty cycle, business models, fleet size and other factors
+* Manufacturers accelerated delivery of technologies.
+* Other advancements come both as novel technologies that provide the same function in a different way and new technologies that address areas not considered in the past.
+* A significant gap to best-of-the-best still exists.
+
+---
 
 <!-- page: 20 -->
-Confidence Report on Lightweighting (text for Section 1.1 and 1.2)
+
+Confidence Report on Lightweighting
+
+February 15, 2021
+Page 20
+
+NACFE’s goal is for the information shared in this study to provide fleets a roadmap for navigating the many available technologies that can have a positive impact on lowering fuel expenses.
+
+### 1.1 NACFE’s Confidence Reports
+
+NACFE’s Fleet Fuel Studies provide useful insights into adoption trends in the industry, as well as into the specific practices of different major fleets. NACFE hoped this information alone could spur additional investment, particularly by fleets that may be lagging behind the overall industry when it comes to certain widely adopted technologies. However, in the course of conducting the studies, it became clear that some technologies are still only being adopted by the most progressive or innovative fleets in spite of their showing strong potential for achieving cost-effective gains in fuel efficiency. In addition to the Fleet Fuel Study, other NACFE Confidence Reports and Guidance Reports are referenced in this report. NACFE began publishing Confidence Reports to help scale the adoption of existing fuel-efficiency technology by providing unbiased analysis of those technologies. It later began using the same data mining model to produce Guidance Reports on emerging technologies.
+
+### 1.2 Methodology
+
+This report is an update to NACFE’s initial deep dive into lightweighting which took place in 2015 and resulted in the publication of a Confidence Report on the subject.
+
+Confidence Reports provide a concise introduction to a promising category of fuel efficiency technologies, covering key details of their applications, benefits, and variables. The reports are produced via a data mining process that both combs public information and collects otherwise-private information (which is shared with NACFE for the purpose of the reports), in order to centralize an unparalleled range of testing data and case studies on a given technology set.
+
+In April 2015, the original study team began assessing the current state of weight reduction technologies for Class 8 tractors and bulk, dry van and refrigerated trailers. The team used a "360 degree" technique to gather existing performance data on available lightweighting technologies, insights into developing, integrating, and offering these features, and challenges or barriers to adoption. The study team started this research by meeting with heavy-duty system and component suppliers, tractor and trailer builders, and fleets.
+
+The team met with or used phone interviews to speak with most of the truck and trailer OEMs, system and component manufacturers, fleets, material development companies, and industry groups such as the Environmental Protection Agency (EPA), EPA SmartWay, and the Aluminum Association. Similar work was done in 2020 to update the study; some of the differences are noted below.
+
+Finally, the original study team presented its initial findings, drawn from these interviews and surveys, to a group of fleets, component manufacturers, OEMs, and truck dealership personnel who were participants in NACFE Workshops held in Dallas, TX in early May 2015 and in Salt Lake City, UT in June 2015.
+
+---
 
 <!-- page: 21 -->
-Confidence Report on Lightweighting (text for Section 1.2.1 and 1.2.2)
+
+Confidence Report on Lightweighting
+
+February 15, 2021
+Page 21
+
+#### 1.2.1 Update Methodology
+
+The update of this report was intending to accomplish four objectives:
+1. Discover new lightweighting products or market changes in the past five years,
+2. Build a better understanding of lightweighting in commercial trucking,
+3. Investigate lightweighting with respect to new powertrains, specifically electrification and hydrogen, and
+4. Discover lightweighting technologies on the horizon and investigate those in the prior report to determine if they are still in development.
+
+In 2020, the update team conducted more than 50 interviews with truck manufacturers, suppliers and end-users to analyze trends and changes from the original report. There was very good response from this market study that included 17 fleets; five OEM tractor teams, three of which were focused on electrification/hydrogen; four OEM trailer teams; four suppliers/consultants focused on electrification; and 24 suppliers providing everything from wheels to frames to suspensions to new materials to reduce cab weight. SurveyMonkey was used to reach some of the fleets, yet the most informative insight came from the phone interviews. All of the interviewees were asked about electric/hydrogen vehicles, as can be seen in the sample questions below.
+
+#### 1.2.2 Questions Used in Study Team Interviews
+
+The study team developed the following questionnaires and used them to engage with industry stakeholders on the topic of lightweighting. Separate questionnaires were used for fleets, component system manufacturers, and tractor and trailer OEMs.
+
+##### 1.2.2.1 Sample Questions to Fleets
+
+The 2020 update to the fleet questionnaire includes questions on electric and hydrogen trucks that focused on fleets’ experience with these alternative fueled vehicles and asked about their main concern regarding chassis design that would be needed to accommodate EV motors, inverters and batteries. See **Appendix A** for all the questions related to lightweighting and EV and for a full copy of the fleet questionnaire.
+
+Fleets also were asked some more general questions about which lightweighting options are on their current tractors and trailers, whether lightweighting was important to them, whether they have gained business because they have lightweight tractors and trailers and also about any issues they were experiencing with lightweighting options on their vehicles. See **Appendix A** for the full copy of the fleet questionnaire.
+
+##### 1.2.2.2 Sample Questions to Component System Manufacturers
+
+Component system manufacturers also were asked questions about EVs and lightweighting. More specifically, they were asked about any products they had that were specific for EVs, if EV tractors would be spec'd similar to today’s bulk haulers and if they foresaw changes to the ladder frame in order to accommodate batteries inside the frame rails. See **Appendix B** for all the questions related to lightweighting and EV and for a full copy of the component system manufacturers questionnaire.
+
+---
 
 <!-- page: 22 -->
-Confidence Report on Lightweighting (text for Section 1.2.2.3 and 1.3)
+
+Confidence Report on Lightweighting
+
+February 15, 2021
+Page 22
+
+Manufacturers of component systems were also asked more general questions. They were asked about how customers ranked certain attributes such as purchase price, reliability and maintenance, weight, total cost of ownership and supplier name, reputation, familiarity. Other questions centered on customer demand for lightweight products, if they saw any technologies on the horizon that would enable more lightweight product design and what factors would determine their company’s future investment in lightweighting. See **Appendix B** for the full copy of the component system manufacturers questionnaire.
+
+#### 1.2.2.3 Sample Questions to Tractor and Trailer OEMs
+
+Tractor and trailer OEMs were asked if they have any products for EV, hybrid or hydrogen vehicles and whether they expect EVs to use more of their lightweight products. They also were asked if their investment in new powertrains would hamper their ability to invest in lighweighting technology to offset the increased weight of the new powertrains. See **Appendix C** for all the questions related to lightweighting and EV and for a full copy of the tractor and trailer OEM questionnaire.
+
+They also were asked more general questions including one about how customers ranked certain attributes such as purchase price, reliability and maintenance, weight, total cost of ownership and supplier name, reputation, familiarity. Several questions centered around what lightweighting options their customers were spec'ing. Given that the vehicle’s frame accounts for a great deal of the vehicle’s weight, the OEMs were asked if they were innovating in high strength materials, aluminum or tailored gage thicknesses, and lightweight crossmembers to reduce vehicle weight. See **Appendix C** for the full copy of the tractor and trailer OEM questionnaire.
+
+Trailer manufacturers were asked some additional questions around solar panels and their ability to allow for a reduction of fuel on a reefer unit. They also were asked if lightweighting is sold as a package solution or as individual components, and if they thought there was a benefit to lightweighting the tractor over the trailer. There were several questions that focused on materials used in flooring and wall panel assemblies. See **Appendix D** for the full copy of the trailer manufacturers questionnaire.
+
+### 1.3 High Level Customer Demands Prioritized
+
+The team generated new questions for suppliers, OEMs and fleets. Through the survey process, the team learned about several new products, and new technologies on the horizon, as well as some products covered in the original study that did not materialize or have fallen out of favor. The electric/hydrogen section is summarized below.
+
+Added later in the interview process, the respondents were asked how their customers viewed the following categories: the tractor and trailer OEMs were reflecting on fleets; the suppliers were reflecting on OEMs. Following is how they ranked various criteria from highest to lowest, with one being highest and five being lowest.
+
+**Question to OEMs: How do your fleet customers value the following?**
+Ranked response across five interviews:
+1. Total Cost of Ownership
+2. Purchase Price
+3. Reliability & Maintenance
+4. Weight
+
+---
 
 <!-- page: 23 -->
-Confidence Report on Lightweighting (text and Section 2: Why Lightweighting Matters)
+
+Confidence Report on Lightweighting
+
+February 15, 2021
+Page 23
+
+5. Supplier Name & Reputation
+
+**Question to Suppliers: How do your OEM customers value the following?**
+Ranked response across 10 interviews:
+1. Purchase Price
+2. Total Cost of Ownership
+3. Reliability & Maintenance
+4. Weight
+5. Supplier Name & Reputation
+
+As expected, total cost of ownership (TCO) ranks high among all respondents, and the next ranking category, reliability and maintenance, is also part of this TCO calculation.
+
+## 2 Why Lightweighting Matters
+
+The importance of measuring Class 8 trucks in terms of freight efficiency was well described in the report of the first National Academy of Sciences Committee, *Technologies and Approaches to Reducing the Fuel Consumption of Medium- and Heavy-Duty Vehicles*, published in 2010. The report states, “For light-duty vehicles, the fuel economy program uses miles per gallon. This measure is not the appropriate measure for MHDVs (Medium- Heavy- Duty Vehicles), since these vehicles are designed to carry loads in an efficient and timely manner. MDHVs are designed as load carrying vehicles and consequently their most meaningful metric of fuel efficiency will be in relation to the work performed.” [46]
+
+All of NACFE’s Confidence Reports are motivated by fuel-related trends the study team notices in the industry. One key finding from the 2015 Lightweighting Confidence Report was that there were a few trends that were affecting the payload being hauled by commercial trucks. They included:
+1. Tractor, and to some degree, trailer weights had increased,
+2. Freight was becoming dense, and
+3. Shippers were loading more pallets per trailer.
+
+In conducting their research, the study team set out to validate or refute the existence of these trends, for if they are in fact at play, then the need for lightweighting is pertinent now and will continue to be important in the future.
+
+These trends were generally reported to be true in the interviews. The truck OEMs fully recognized the need to lightweight their tractors due to the added weight of systems such as exhaust gas recirculation, diesel particulate filters, and diesel exhaust fluid which all have been required to meet the emissions regulations of the past decade. Vehicle tare weight also has increased due to the addition of driver amenities, safety systems, and aerodynamics. Some lightweighting efforts already have become widespread in attempts to mitigate these increases, but the average vehicle still has seen an increase in tractor weight by about 1,000 lbs. On the other hand, the interviews reported that trailers have been getting lighter, except for those spec’d with EPA-mandated emission controls for refrigeration units. [48]
+
+The second and third trends, relating to freight and pallet density, were likewise supported by conversations with members of the trucking industry. The carriers interviewed stated that their customers (shippers) are requesting the capability to carry heavier loads within the standard 53’ trailer, thus the
 
 <!-- page: 24 -->
-Confidence Report on Lightweighting (text and Figure 5: Tonnage per Load (ATA and Atlantic Systems))
+
+Confidence Report on Lightweighting
+
+February 15, 2021 Page 24
+
+need for lighter tractors and trailers to meet the 80,000 lbs. GCW (gross combination weight) legal limits. 
+A tractor OEM sales representative stated, “Shippers used to ask us to carry 42,000 to 43,000 lbs. of 
+freight; now they’re asking for 45,000 to 47,000 lbs.” Many carriers mentioned that manufacturers are 
+also packaging their products more densely.
+
+Not only do shippers want to save money by moving their freight more efficiently, many shippers, 
+particularly consumer-facing companies, want to decrease their carbon footprint. Both goals can be met 
+by shipping denser and heavier loads per trailer. However, that can only go so far before hitting maximum 
+weight restrictions.
+
+Kenny Vieth, president and senior analyst at ACT Research, said in his interview that he definitely sees 
+these two trends occurring. Figure 5 shows data provided by the American Trucking Associations (ATA) 
+and summarized by ACT concerning total freight tonnage hauled vs. number of loads required to haul that 
+freight. [57] For the years 2000 to 2005, freight and loads tracked one another, but since then more freight 
+is being hauled per load. Vieth pointed out that “greater freight density followed on the heels of 
+substantive transportation inflation which occurred from 2003 to 2008/10, as Class 8 truck prices, driver 
+wages, and oil prices all moved sharply higher. To combat that inflation, shippers have worked overtime 
+to improve their freight efficiency.”
+
+> **Figure 5 — Tonnage per Load (ATA and Atlantic Systems)**
+> Type: line chart
+> Axes: Years (2000 to 2022) vs Index (2015=100, sa) and Intermodal Containers / Railcar Loadings (thousand units, nsa, 26-wa)
+> Series: ATA Truck Tonnage Index (2015=100, sa), Railcar Loadings, Intermodal Containers (thousand units, nsa, 26-wa)
+> Values: (Estimates from chart) 2000 ATA Truck Tonnage Index: approx. 120; 2005 ATA Truck Tonnage Index: approx. 140; 2010 ATA Truck Tonnage Index: approx. 145; 2015 ATA Truck Tonnage Index: approx. 100; 2020 ATA Truck Tonnage Index: approx. 110; 2022 ATA Truck Tonnage Index: approx. 115
+> Notes: yerdini.com. Class 2 thru 8 Engine Forecast, 2020 Q4 [Wait, source note says yardini.com]. Callouts show points like 11/14 and Oct.
+
+## 2.1 Fuel Efficiency vs. Freight Efficiency
+
+Lightweighting differs from the other technologies considered in NACFE’s Confidence Reports, as the goal 
+of lightweighting is not primarily meant to increase the miles-per-gallon of a truck, but rather to increase 
+the amount of freight moved per gallon, and overall reduce the number of individual truck journeys 
+required for a fleet’s operations. 
+
+While putting more freight on one truck might marginally increase the revenue for each haul of that one 
+truck, the real savings from freight efficiency will be found at the fleet level — by reducing the total 
+
+---
 
 <!-- page: 25 -->
-Confidence Report on Lightweighting (text for Section 2.1 and Section 3: Market Segments)
+
+Confidence Report on Lightweighting
+
+February 15, 2021 Page 25
+
+number of truck loads needed to haul the same amount of freight. As Tom Berg, trucking journalist, wrote 
+about Dart Transit’s successes with lightweighting, “Nine of the newly configured tractor-trailers can 
+handle shipments that would otherwise require 10 typical rigs…this reduces operating costs, pollution, 
+and highway congestion.” [47]
+
+Take an average dry van Class 8 truck, with a combined tractor and trailer weight of 40,000 lbs., which 
+leaves 40,000 lbs. of freight to be shipped before the truck meets its limit. A new truck costs approximately 
+$120,000, and an additional $1.65 per mile to operate, according to ATRI data. With trucks driving 
+~100,000 miles or more annually, investing in lightweighting such that a single vehicle can be kept off the 
+road while still moving the required amount of freight would save a fleet nearly $1 million over five years. 
+And at current industry averages of just under 6 MPG, one less truck means reduced CO2 emissions of 
+nearly 380,000 lbs. per year. [1]
+
+A large fleet that averages 8 MPG states that the biggest factor to fuel economy, at 35%, is driving 
+behavior. Good driving behavior includes maximizing time in top gear, maximizing time in cruise control, 
+proper shifting, and minimizing idle time. Giving drivers’ visibility to the data is a big motivator. Speed is 
+their second largest factor for good fuel economy, followed by proper tire inflation, aerodynamics and 
+weight.
+
+## 3 Market Segments
+
+The findings of this Confidence Report on lightweighting will be most relevant to over-the-road private 
+carriers and for-hire fleets operating Class 8 highway tractors pulling bulk trailers, 53’ dry van trailers, and 
+refrigerated trailers. The for-hire carriers are primarily truckload fleets and owner-operators contracted 
+to haul truckload freight. The private carriers haul their own products and include vocations like 
+wholesale/retail, food and beverage, manufactured goods, along with oil and gas distribution. The for-hire and the private carrier market segments operate both regionally and nationwide.
+
+The most common trailer on the road today is the 53’ dry van trailer. This configuration allows the fleet 
+the maximum amount of cubic space, and best meets shippers’ needs for a full truckload of freight. For-hire fleets charge shippers by the truckload, factoring in length of haul, time of haul, and specific shipping 
+lanes in determining the overall price. Most of their loads “cube out,” that is fill the maximum volume of 
+the trailer, before they “gross out,” i.e. meet the maximum gross combination weight rating (GCWR) of 
+80,000 lbs. for the combined tractor and trailer plus its load. However, shippers are looking for ways to 
+become more efficient, causing them to ship more (and often heavier) freight within each 53’ trailer. The 
+trailer producers have developed and are selling more composite body vans. These are actually heavier 
+than the traditional construction, yet it enables more interior width which allows more packages, and less 
+wasted space. 
+
+Certain commodities, like paper products and beverages, are relatively heavy, so trailer loads from these 
+shippers already are reaching maximum legal weight limits before they cube out. Reducing the tare 
+(empty) weight of the tractor and/or trailer would allow more product to be put into each 53’ trailer, 
+utilizing the space which is currently empty.
+
+Refrigerated trailers often carry heavier loads than dry van trailers, as food products and electronics 
+needing temperature control are among the more common examples of denser freight. Refrigerated 
+
+---
 
 <!-- page: 26 -->
-Confidence Report on Lightweighting (text for Section 3 and 3.1)
+
+Confidence Report on Lightweighting
+
+February 15, 2021 Page 26
+
+trailers also are heavier vehicles to begin with, as the trailers must carry additional insulation, a 
+refrigeration unit, and the diesel fuel tank for that unit. This segment of the market is likewise looking for 
+ways to legally haul more product in each truckload.
+
+Finally, bulk trailers are designed to carry maximum payloads, as freight revenue is directly related to the 
+total weight of the commodity being hauled. These trailers haul liquids like petroleum products, 
+chemicals, milk, and dry products like aggregates. Fleets operating bulk trailers are the most sensitive to 
+weight, and the most incentivized to invest in lightweighting for their tractors and trailers. They are most 
+often loaded to the maximum legal GCWR and GAWR (gross axle weight ratings). Having the lightest-weight tractor and/or trailer possible allows bulk haulers to carry maximum payloads, which translates 
+directly to maximum revenues (or lowest costs, in the case of private carriers).
+
+With the motivation to clean up the environment, there is increasing development of electrification and 
+hydrogen-fuel in the powertrain. For this report update, the team asked all constituencies about the topic 
+of weight with respect to the new systems, payload and customer expectations.
+
+### 3.1 Dollar-per-Pound Categorization
+
+For passenger cars, the overall weight of a fully loaded vehicle is oftentimes only 25% heavier than an 
+unloaded one. But Class 8 tractors can be up to three times heavier when loaded than when unloaded. 
+When combined with highway weight restrictions, trucks carrying heavy freight will likely gross out before 
+they cube out, meaning they are traveling down the road with empty space in the trailer. Being able to 
+use that space in each trailer equates to increased freight efficiency for a fleet overall.
+
+As one lightweight-focused fleet manager stated, “It all comes down to cost and revenue achieved, [in 
+determining] what we are willing to pay to get the weight out.” Another fleet stated, “We consider any 
+product that delivers greater than a $5 per pound fuel savings,” and “we are carrying about 1,000 lbs. less 
+product given the weight gains of our tractors over the past decade.”
+
+Another key finding from the 2015 report was that over-the-road, 80,000 lbs. GCWR-capable 
+tractor/trailer units traveling on the interstate were segmented into one of three categories:
+
+1. Category 1 covers the bulk haulers — the most weight sensitive of market segments. These trucks are 
+loaded to 80,000 lbs. at some point along every route they make, but only represent 2% of the total 
+trucks on the road.
+   a. This study finds that fleets in this category are willing to pay between $6 and $11 per pound 
+   saved for lightweighting technologies, based on their own assessments of how much fuel they 
+   would save and greater revenue they would generate (e.g., a technology which saves 500 lbs. 
+   might be worth up to $5,500 in upfront additional costs to those fleets).
+2. Category 2 covers the refrigerated haulers, as well as some other special freight haulers, i.e. those 
+that operate routes known generally as heavy haul or requiring lightweight dedicated routes. This
+market segment is sometimes sensitive to weight. These trucks are loaded to 80,000 lbs. on a 
+minority, perhaps 10%, of their trips. This category represents about 10% of the trucks on the road. 
+   a. This study finds that fleets in this category are willing to pay between $2 and $5 per pound 
+   saved for lightweighting technologies, based on their own assessments of how much fuel they 
+
+---
 
 <!-- page: 27 -->
-Confidence Report on Lightweighting (text and Figure 6: Lightweight Fleet Categories)
+
+Confidence Report on Lightweighting
+
+February 15, 2021 Page 27
+
+would save and greater revenue they would generate (e.g., up to $2,500 for that same 500 
+lbs.)
+3. Category 3 covers the dry van general freight operation — this market segment is only slightly or even 
+seldom weight sensitive, as these trucks rarely (about 2% of the time) or never travel at maximum 
+weight, either because they cube out before they gross out, or simply because their routes and cargo 
+patterns are not conducive to traveling full. About 88% of the trucking industry falls into this category.
+   a. This study finds that fleets in this category are willing to pay between less than $2 per pound 
+   saved for lightweighting technologies, based on their own assessments of how much fuel they 
+   would save and greater revenue they would generate. (See Figure 6.)
+
+> **Figure 6 — Lightweight Fleet Categories**
+> Type: photograph / infographic
+> Axes: none
+> Series: none
+> Values: Category 1 - Bulk, Grosses Out Every Trip; Category 2 - Reefer & Dry Van, Sometimes Gross Out; Category 3 - Reefer & Dry Van, Seldom Gross Out
+> Notes: Shows three trucks with color-coded category callout boxes.
+
+Since Category 1 fleets place significant value on lightweighting, they already have adopted the majority 
+of the available technologies that offer them acceptable returns. One OEM representative said, “It is 
+getting harder and harder to find a couple hundred pounds.” Meanwhile the rest of the industry, both 
+Category 2 and Category 3, has yet to invest widely in lightweighting technologies at all. In the course of 
+its work, the study team hypothesized that Categories 2 and 3 would grow over time with both cost 
+optimizations in the lightweight products and the need to adopt more of the features currently used by 
+Category 1 (and to some extent Category 2) in order to meet shippers’ demands and remain profitable 
+
+---
 
 <!-- page: 28 -->
-Confidence Report on Lightweighting (text for Section 4 and 4.2)
+
+Confidence Report on Lightweighting
+
+February 15, 2021 Page 28
+
+themselves. In the future, a smaller and smaller percentage of the industry will be classified as only slightly 
+or rarely weight sensitive. This hypothesis was supported by the research for this report, with most 
+respondents agreeing that with the three trends outlined in Section 2 of this report — that equipment is 
+getting heavier, freight is getting denser, and more pallets are being requested per trailer. Specifically, in 
+light of the three trends, the study team finds that over the next five to 10 years shippers will request that 
+Category 2 and Category 3 trucks double the percent of time they gross out, to 20% of the time for 
+Category 2 and 4% of the time for Category 3.
+
+## 4 Weight Reduction Methods
+
+There are four primary methods by which to reduce the weight of a mechanical system, such as a truck.
+
+1. Convert from a low strength material, e.g. aluminum, plastic or steel, to a higher strength
+version to reduce the wall thickness. This is the lowest cost option.
+2. Convert from a high-density (heavier) material like steel or aluminum to a low-density (lighter) 
+material like aluminum, plastic, or a composite. 
+3. Utilize innovative designs that integrate multiple components into one, thereby eliminating 
+fasteners and redundant material interfaces.
+4. “Right size” or otherwise precisely specify equipment to meet the job profile, rather than 
+following a one-size-fits-all approach.
+
+These four approaches are described in this section with respect to heavy-duty trucks.
+
+### 4.1 Same Material, Yet Stronger
+
+Human nature is to resist change until absolutely necessary. In product development, it is common for 
+people to exhaust the opportunities within the material they know and are prepared to supply. In 
+commercial truck components, one example is the frame rails. This is a steel component that will be 
+optimized with a stronger steel before being converted to a non-steel material. A stronger steel enables 
+weight reduction because the walls can be thinner to carry the same load.
+
+### 4.2 Material Conversion
+
+Product design normally begins with the selection of the lowest cost material that will be robust, durable, 
+and reliable throughout the life of the product. In trucking, ferrous materials have dominated product 
+design from the very beginning. But product evolution and/or market demands have created a need for 
+the tractor to do more or carry more than it did when it was first designed. Components are therefore 
+being re-engineered with higher strength materials, or lower density materials. In many cases, the 
+solution of the redesigned component is technology-based, usually targeting a specific market segment, 
+and is offered as an option to that segment.
+
+Today in heavy-duty tractors and trailers, cab sheet metal has been converted from steel to advanced 
+high strength steel or aluminum; aerodynamic roof hoods from aluminum to sheet molded composite to 
+plastic; grilles from steel to chrome-plated plastic; wheels from steel to aluminum; hubs from ductile iron 
+to a stronger iron called ADI, or to aluminum; and trailer flooring from wood to laminates, aluminum and 
+eventually polymer composites. There are many more examples.
+
+---
 
 <!-- page: 29 -->
-Confidence Report on Lightweighting (text for Section 4.2 and 4.3)
+
+Confidence Report on Lightweighting
+
+February 15, 2021 Page 29
+
+When asked if there are new technologies on the horizon that will enable additional material conversion 
+for lightweighting, most survey respondents pointed to advancements in materials like aluminum. There 
+also is hope that resin-based composites like carbon fiber will become available at reduced prices, as it 
+can be hard to justify the high costs of such conversions today.
+
+Overall, the truck market tends to follow the automotive market, whose higher volumes provide scale to 
+develop new products with new materials, and whose vast resources reduce the processing costs to make 
+such materials available to other markets such as heavy-duty trucking.
+
+In light-duty vehicles, reducing the weight of a component can have a mass compounding effect, as nearby 
+components also can be made lighter. That is not as easy on a Class 8 truck as the intention still is to 
+operate at the maximum allowable weight. But, one example, of mass compounding in heavy-duty trucks 
+that the study team found was a wheel bearing that has been reduced in size to meet the road loads (the 
+original was over-designed), and the change led to a hub change, which ultimately reduced the system 
+weight by 50 lbs.
+
+In the most unlikely place to consider a material conversion, the study team discovered that paint films 
+can remove significant weight from the tractor and trailer in lieu of the paint solution of base coat, color 
+and clear coat. The weight savings is as high as 150 lbs. on a tractor-trailer. See Section 12 for more details. 
+
+### 4.3 Design Integration
+
+When multiple components of a system can be joined or manufactured as one, efficiency is achieved and 
+weight is reduced, thanks to eliminated flange materials, fasteners, and/or in-process tooling. In one 
+example, a suspension manufacturer collaborated with another company, each making components 
+which were assembled and installed on a tandem axle. The suspension manufacturer brought the design 
+in-house, re-engineered the entire assembly, eliminating redundancies, optimizing the design and 
+materials, and now has a better performing tandem suspension that is 250 lbs. lighter than the original 
+design. In another example on a steer axle, an integrated knuckle for disc brakes cuts 20 lbs. per side or 
+40 lbs. per axle, by avoiding redundancies.
+
+A great example of innovative design is the wide-base tire and wheel combination, which combined two 
+wheels into one and eight tires on the tandem axle into four and offers a weight savings on a tractor and 
+trailer of nearly 1,300 lbs. when comparing wide-based aluminum wheels to set of dual steel wheels.
+
+The manufacturing process selection also contributes to the weight of a component. A commonly known 
+benefit of metal casting is the ability to combine a number of parts into one component with savings in 
+tooling, managing part numbers, and fastener reduction. At the 2015 Mid-America Trucking Show, there 
+was an example of both integration and a conversion to a high strength yet low-density material.
+
+This spring hanger bracket developed by Metalsa is the result of combining functionality from connections 
+to the fifth wheel support and to a crossmember and supporting the suspension. (See Figure 7.) The 
+weight reduction is about 8 lbs. per bracket, for a total of 32 lbs. on the tractor. This was part of an ‘ultra-light commercial vehicle’ chassis that was 800-1000 lbs. lighter than the standard chassis. [12]
+
+---
 
 <!-- page: 30 -->
-Confidence Report on Lightweighting (text and Figure 7: Integrated Spring Hanger Bracket (Courtesy of Metalsa))
+
+Confidence Report on Lightweighting
+
+February 15, 2021 Page 30
+
+> **Figure 7 — Integrated Spring Hanger Bracket (Courtesy of Metalsa)**
+> Type: photograph
+> Axes: none
+> Series: none
+> Values: none
+> Notes: Courtesy of Metalsa
+
+## 4.4 Right-sizing
+
+Right-sizing is a term that describes the process of selecting products to fit a particular application, as 
+opposed to selecting one “median” product for all applications. In the powertrain, the standard engine 
+might be a 15-liter unit, yet if a 13-liter unit will provide sufficient performance for a given application, 
+weight savings of 300 to 500 lbs. can be achieved with a lower upfront purchase price as well. Likewise, a 
+switch from a 13-liter engine to an 11-liter engine amounts to about a 390-lb. reduction.
+
+Many fleets now recognize that the easiest way to cut weight is to carry less fuel. That begins by right-sizing the fuel tank(s), followed by communication with drivers to carrying just the fuel needed for a given 
+trip. Diesel fuel weighs 7 lbs. per gallon. By combining hours-of-service (HOS) guidelines with well-established MPG averages, the fuel consumption for a day is easy to estimate. A conservative estimate —
+one that takes into account possible congestion — is that a day of driving will consume just over 100 
+gallons of diesel.
+
+11 hours x 55 mph / 6 mpg = 101 gallons
+
+As Class 8 vehicles become more fuel efficient, even less fuel will be needed for a day’s travel. One OEM 
+reported to the study team that it had offered twin 150’s (150-gallon tanks) as the standard for decades, 
+but now is offering a standard of twin 100’s or even 80’s. Another fleet reported that it has a regional 
+truck equipped with a single 50-gallon tank. Another fleet commented that though twin 80’s would be 
+adequate for their trips, they spec twin 100’s for better resale value, then carefully manage the amount 
+of fuel carried on the truck. Finally, one driver mentioned that he is provided specific instructions on where 
+and how much fuel to add for each trip. Removing a fuel tank eliminates 100 to 125 lbs. of weight in 
+
+---
 
 <!-- page: 31 -->
-Confidence Report on Lightweighting (text for Section 4.4 and Section 5: Major Lightweighting Options for Tractors)
+
+Confidence Report on Lightweighting
+
+February 15, 2021 Page 31
+
+hardware — 30 gallons weighs 210 lbs., and 50 gallons weighs 350 lbs. Simply by carrying 30 fewer gallons 
+of diesel, a fleet could install trailer skirts and still be weight neutral. With a smaller fuel tank capacity, a 
+truck may need a smaller DEF tank, thus saving even more weight.
+
+Dan Scherer, Meijer’s fleet maintenance manager, when listing changes the fleet has made to improve 
+fuel economy stated, “…we’ve dropped down from 100-gallon tanks to 80 and 50…” [4].
+
+Fleets resist the request to extend the wheelbase, yet there is no resistance to reduce the length. Weight-focused fleets will reduce the tractor length when it is feasible and enjoy weight savings of 10 to 12 lbs.
+per foot of frame rail. It is easier to manage front-to-rear weight with a shorter wheelbase too. Fleets may 
+do this to reduce the cab-trailer gap to maximize fuel economy.
+
+A final example of right-sizing is recognizing when an overall system can be reduced in size and weight. 
+Multiple fleets shared savings of around 150 lbs. they had achieved by going to a horizontal exhaust 
+system from vertical exhaust stacks on their tractors. As emissions regulations have significantly cleaned 
+up a truck’s exhaust, it now can be expelled under the tractor, eliminating the weight and expense of long 
+exhaust pipes and their associated bracketry. For fleets that operate off-road in the grass, the underbody 
+exhaust may cause a forest fire, so this option is not viable.
+
+## 5 Major Lightweighting Options for Tractors
+
+When considering reducing weight from a vehicle, the common method is to evaluate each major system 
+individually. Each system has its function and unique performance parameters, and the benefit of weight 
+reduction varies across the different systems — reducing wheel weight reduces both tare weight and 
+rolling resistance, whereas a reduction in the frame is just tare weight. This section gives examples of 
+lightweighting components and options available to fleets from various tractor manufacturers. These are 
+the options that stood out to the study team, and the descriptions given are meant to show many of the 
+features of each technology set, but this information likely does not exhaustively uncover all of the 
+opportunities available in the marketplace.
+
+### 5.1 Powertrain
+
+The powertrain largely consists of the engine and its ancillary systems that include cooling, exhaust and 
+emissions, transmission, driveline, and drive axle(s). See Figure 8 for an image of the powertrain [3].
+
+---
 
 <!-- page: 32 -->
-Confidence Report on Lightweighting (text and Figure 8: Heavy Truck Powertrain (Photo Courtesy of Detroit))
+
+Confidence Report on Lightweighting
+
+February 15, 2021 Page 32
+
+> **Figure 8 — Heavy Truck Powertrain (Photo Courtesy of Detroit)**
+> Type: photograph
+> Axes: none
+> Series: none
+> Values: none
+> Notes: Photo Courtesy of Detroit
+
+Certainly, there is an opportunity to reduce weight via right-sizing, i.e. specifying the best powertrain for 
+the vehicle’s duty cycle, but unfortunately it’s not that simple. Resale value is another critical 
+consideration, and one which often affects engine selection. The optimum choice for the first user may 
+be a 13-liter engine, which has a lower initial purchase price and is up to 500 lbs. lighter than the 15-liter 
+option, with as much as 200 of those pounds coming from a material conversion to a lightweight compact 
+graphite iron (CGI) block. Engine weight reduction is especially important as that weight comes off the 
+often-overloaded front axle.
+
+Yet despite the generally lower cost of the 13-liter engine, the industry reports that both the drivers and 
+the resale market prefer the larger, heavier 15-liter option. And powertrains are candidates for even more 
+lightweighting. One OEM has introduced an 11-liter engine that is around 400 lbs. lighter than its 13-liter 
+engine while still providing 405 hp and up to 1550 lb. ft. of torque.
+
+Until the used truck buyers and the drivers are convinced that the smaller engines are sufficient for their 
+application, the transition to these lighter and lower cost engines will be slow. Rhein Associates predicts 
+the split of 15-, 13- and 11-liter engines in Figure 9, as essentially unchanged from prior years. [55]
+
+---
 
 <!-- page: 33 -->
-Confidence Report on Lightweighting (text and Figure 9: Engine Displacement in Class 8 Tractors)
+
+Confidence Report on Lightweighting
+
+February 15, 2021 Page 33
+
+> **Figure 9 — Engine Displacement in Class 8 Tractors**
+> Type: stacked area chart / line chart
+> Axes: Years (2015 to 2023) vs Engine displacement volume (0 to 400000)
+> Series: Zero Emission, >14.5L, 11.5L-14.5L, <11.5L
+> Values: (Estimated from chart) 2015: <11.5L approx 60,000, 11.5L-14.5L approx 180,000, >14.5L approx 100,000; 2023: <11.5L approx 70,000, 11.5L-14.5L approx 150,000, >14.5L approx 110,000
+> Notes: Source: RheinAssociates.com, Class 2 thru 8 Engine Forecast, 2020 Q4. North America Class 8 Engines By Displacement.
+
+One OEM that produces a 13-liter engine, sees most line-haul customers aiming for 455 hp, so they select 
+the 13-liter engine over the 11-liter version. Residual value is a factor, though the weight sensitive fleet 
+may select the 11-liter engine. Looking ahead however, one weight-sensitive fleet wondered if a 
+combination of downspeeding and lightweighting could bring the engine size down to 10 liters, as they 
+found that the aerodynamic and rolling resistance improvements meant that their trucks require much 
+lower horsepower. In one large fleet, the 15-liter engine is standard because it is reliable with good fuel 
+economy, and only its weight-sensitive bulk haulers use the reduced weight 13-liter engine.
+
+As for other elements on the powertrain, a diesel exhaust fluid (DEF) tank is available in 23-, 16- and 9.5-
+gallon sizes. A 9.5-gallon tank will last for 200 of fuel, yet the driver often will buy one size larger and get 
+the 16-gallon tank because they want to leave the refill container at home. DEF weighs a little over 9 
+lbs./gal.
+
+In transmissions, weight actually is increasing, as the popular move today is from manuals to automated 
+manuals (AMTs), as AMTs are more fuel efficient and make the truck easier to drive, which is critical in
+today’s driver shortage, and therefore still represents a good investment despite their weight increase of 
+150 to 500 lbs.
+
+Finally, in spec’ing a new truck, a fleet can select an aluminum clutch housing instead of a steel one, and 
+depending on the model, the weight reduction varies from 53 to 85 lbs.
+
+### 5.2 Drive Shafts
+
+Lightweighting efforts have seen some impressive innovations in the drive shaft, often called the 
+propshaft. The standard in drive shafts is a steel construction, yet a fleet can buy a lightweight aluminum 
+
+---
 
 <!-- page: 34 -->
-Confidence Report on Lightweighting (text and Figure 10: Aluminum Drive Shaft (Photo Courtesy of Dana Spicer))
+
+Confidence Report on Lightweighting
+
+February 15, 2021 Page 34
+
+model with a claimed weight savings of 100 lbs. over the steel product. (See Figure 10.) They also will see 
+increased efficiency thanks to reduced rotating inertia from eliminating the center bearing and U-joint [5].
+
+> **Figure 10 — Aluminum Drive Shaft (Photo Courtesy of Dana Spicer)**
+> Type: photograph
+> Axes: none
+> Series: none
+> Values: none
+> Notes: Photo Courtesy of Dana Spicer
+
+### 5.3 Front Axles & Suspensions
+
+The front steer axle cannot support more than 13,200 lbs. of weight because it has single wheels, and this 
+is the maximum rating on typical 22.5” tires. Therefore, the capacity of this axle is carefully managed using 
+a lightweight axle, optimizing 5th wheel positions, and even by adjustments on the rearmost trailer 
+tandem.
+
+The standard front axle is a forged I-beam construction with the basic steer, spindle, and braking 
+components. Design innovations in front axles and suspensions have greatly reduced the weights of those 
+features. One fabricated steer axle product is 118 lbs. lighter than the traditional I-beam forged axle.
+
+Improved integration on the forged steel I-beam axle, called an integrated air disc brake (IADB) [6], in 
+which a steering knuckle incorporates the air disc brake mounting, also reduces the number of 
+components, and in turn, the weight. With the growth of air disc brakes, there have been questions as to 
+whether the disc brake or the drum brake is heavier. This integrated mounting scheme means that air disc 
+brakes bring no net increase in weight over the S-cam brake drum system. In fact, it means that the wheel-end weight is reduced by 38 lbs., for a total axle reduction of 76 lbs. Other manufacturers mentioned the 
+process of improved integration as offering the ability to carve out another 24 lbs. from the steer axle. 
+Finally, years ago, forged aluminum I-beams were available for steer axles, yet there is no indication that 
+they will come back.
+
+### 5.4 Rear Axles & Suspensions
+
+The rear tandem has been a focal point for innovation, largely driven by fuel economy efforts. Leading 
+suspension companies have reduced the weight of these systems by as much as 250 to 300 lbs. (See Figure 
+11.) [6]
+
+---
 
 <!-- page: 35 -->
-Confidence Report on Lightweighting (text and Figure 11: Lightweight Tandem Suspension System (Photo Courtesy of Hendrickson))
+
+Confidence Report on Lightweighting
+
+February 15, 2021 Page 35
+
+> **Figure 11 — Lightweight Tandem Suspension System (Photo Courtesy of Hendrickson)**
+> Type: photograph
+> Axes: none
+> Series: none
+> Values: none
+> Notes: Photo Courtesy of Hendrickson
+
+Rear suspensions are rated for 34,000 and 40,000 lbs. While the bridge limit is 34,000 lbs. and it seems 
+that 40,000 lbs. rating is overly heavy and costly, the reality from the tractor OEM perspective is that they 
+have no control over the weight of the trailer, so, nearly every fleet buys the heavier and more expensive 
+40,000-rated suspension system “just in case.” Perhaps the axle engineers anticipated a heavier 
+powertrain? See Section 6 on electrification and the increased weight.
+
+Efforts to reduce rolling resistance and save fuel are driving the adoption of 6x2 axle configurations, which 
+have just one driven axle, instead of the standard 6x4, which has two. At the expense of some traction 
+the weight reduction offered by 6x2s is huge — about 400 lbs. (See Figure 12.) 6x2s have been thoroughly 
+studied by NACFE and the full Confidence Report on 6x2 axles can be found here. [49]
 
 <!-- page: 36 -->
-Confidence Report on Lightweighting (text and Figure 12: 6x2 Axle Setup (Photo Courtesy of Meritor))
+
+Confidence Report on Lightweighting
+
+> **Figure 12 — 6x2 Axle Setup (Photo Courtesy of Meritor)**
+> Type: photograph
+> Axes: none
+> Series: none
+> Values: none
+> Notes: none
+
+Manufacturers are going one step further with 6x2 axles by offering the non-driven axle as a lift axle, which further reduces rolling resistance and also improves tire life for the instances when lighter loads are being carried. However, manufacturers state that the lift axle has a marginal weight increase over a more traditional 6x2 configuration, so this option is good for fuel economy, but less so for freight efficiency.
+
+For the driven axles, choosing an aluminum differential carrier will reduce the axle weight by 80 to 85 lbs. [7]. That technology is priced at a premium over ductile iron carriers — and for that reason, it is commonly selected by the bulk haulers of Category 1.
+
+It is imperative to manage the weight distribution on the rear tandem and on the trailer to maintain compliance with road and bridge weight limits. Most 53' trailers have an adjustable sliding tandem on the rear, and the adjustment can change the load on the tractor tandem by hundreds of pounds and also can have a slight effect on the steer axle. (See Figure 13.) The two main hole-spacing options are 4" and 6". An adjustment of 4" equates to 250 lbs. on the tandem, and 400 lbs. per hole for 6" spacing.
+
+February 15, 2021
+NACFE
+Page 36
+
+---
 
 <!-- page: 37 -->
-Confidence Report on Lightweighting (text and Figure 13: Sliding Tandem Adjustment Detail)
+
+Confidence Report on Lightweighting
+
+> **Figure 13 — Sliding Tandem Adjustment Detail**
+> Type: photograph
+> Axes: none
+> Series: none
+> Values: none
+> Notes: none
+
+## 5.5 Wheel-Ends (Hubs and Brakes)
+
+The wheel-end components generally consist of the wheel hub and the brake system. At two components per axle and multiple axles per vehicle, a weight savings in any wheel-end component will be doubled. Wheel hubs on tractors are made of ductile iron and aluminum. The conventional ductile iron hubs weigh about 41 lbs., but through optimization with ductile iron or aluminum, that can drop as much as 10 lbs. per hub (20 lbs. per axle). The lightest weight hubs are cast aluminum, and these are made with a standard grade A356-T6 in a permanent mold. There is an additional opportunity to reduce the weight of hubs using stronger cast aluminum alloys. Examples include the military-grade A206 and a new commercial grade A354 alloy that are 50% stronger than A356-T6. Hubs are a maintenance component, and because TCO is often the most important fleet metric, the hub system that is most robust is likely to be a fleet favorite.
+
+In the US, most heavy trucks use drum brake products. The standard system in a long-haul truck is an aluminum hub and a cast iron drum. However, there is steady growth in air disc brakes, perhaps following the lead from Europe where they are dominant over drum brakes. The weight differences between them were discussed briefly in Section 5.3 on front axles.
+
+February 15, 2021
+NACFE
+Page 37
+
+---
 
 <!-- page: 38 -->
-Confidence Report on Lightweighting (text and Figure 14: Steel-Shell Brake Drum)
+
+Confidence Report on Lightweighting
+
+In order to optimize braking performance in certain duty cycles, a truck may have disc brakes on some axles and drums on others. Regardless of the type, the target life of a brake is 500,000 miles with no maintenance.
+
+For some fleets, this 500,000-mile lifespan represents the entire time they own a truck, so they never have to do a brake job.
+
+Whether the air disc brake or the brake drum is lighter in weight will depend on the axle, (is it steer or tandem or trailer), brake size, whether the brake is spec'd with a hat or not, and whether the drum needs to be 8.625" wide or the more common 16.5 x 7 (7" liner width).
+
+The conventional brake drum is cast of gray iron and is very heavy. The major innovation in drums has been the steel wrapped drum. A steel shell incorporates a spun-cast iron lining which substantially reduces the overall weight. (See Figure 14.) This is the lightest option for braking [7, 8, 9]. The standard 16.5 x 7 drum in gray iron weighs 112 lbs. whereas the steel shell model weighs 84 lbs., saving 28 lbs., or 168 lbs. total on a tractor and 112 lbs. on the trailer. One fleet reported a vibration issue with the steel shell drum, and interestingly made the comment, "The heavier the brake, the better it works."
+
+> **Figure 14 — Steel-Shell Brake Drum**
+> Type: photograph
+> Axes: none
+> Series: none
+> Values: none
+> Notes: none
+
+Air disc brakes enjoy the majority of the brake market share in Europe and represent a smaller yet growing market share in North America. Their attraction for fleets is the long life, improved performance and reduced maintenance. Fleets believe that there will be no disc changes over the life of the vehicle for the first owner, and just one pad change. Air disc brakes also are believed to perform better in stopping distance with resistance to fade, in comparison to iron drums. As engineers gain experience with the product, they can optimize the design to the application and this can mean a smaller diameter, and lower weight brake disc. One manufacturer ranked the brake products from lightest to heaviest — the steel shell drum was the lightest, followed by the 410 mm diameter brake disc; and the heaviest were the 434 mm disc and a cast iron drum with a similar weight. On the other hand, considering only vehicle weight, a vehicle OEM data book lists disc brakes as resulting in an 18 lbs. increase for every wheel. That is only a
+
+February 15, 2021
+NACFE
+Page 38
 
 <!-- page: 39 -->
 

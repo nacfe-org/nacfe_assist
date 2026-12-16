@@ -11,8 +11,29 @@ Acknowledgements and study team list.
 Table of contents.
 
 <!-- page: 5 -->
-<!-- page: N (unnumbered) -->
-Executive Summary overview page.
+
+Confidence Report on 6x2 Axles Update
+
+July 11, 2017 5
+
+Executive Summary
+
+OVERVIEW
+
+The fuel costs faced by the trucking industry have been swiftly and steadily rising over the past decade. In 2014 diesel fuel costs were $0.58 per mile, costing the industry as much per annum as the costs of drivers' wages and benefits combined. Despite recent fuel cost decreases, to $0.40 per mile in 2015, all indications are that fuel price volatility will continue, forcing the industry to find solutions that increase its fuel efficiency in order to stay profitable. Additionally, the U.S. EPA and NHTSA have finalized the details for the Greenhouse Gas Phase 2 (GHGp2) regulations requiring tractor, trailer, and engine OEMs to offer and produce more fuel-efficient equipment.
+
+Fortunately, myriad technologies that can cost-effectively improve the fuel efficiency of Class 8 trucks are readily available on the market today. Unfortunately, multiple barriers have stymied industry adoption of such technologies, including a lack of data about the true performance gains these technologies offer, and a lack of confidence in the payback for investment into these technologies. To overcome those barriers and facilitate the industry's trust in and adoption of the most promising fuel-efficiency technologies, the North American Council for Freight Efficiency (NACFE) partnered with Carbon War Room (CWR) to form Trucking Efficiency. The work of Trucking Efficiency has begun by producing a series of Confidence Reports, of which this addendum on 6x2 axle technologies is the sixteenth.
+
+This report is an update to the original 6x2 Confidence Report published in January of 2013. While new 6x2 axles have been announced since the publication of the original 6x2 Confidence Report, many of the refinements that have occurred are in the way fleets are implementing 6x2s and the accompanying technologies that are being used alongside them. Therefore, the conclusions on fuel savings as well as the benefits and challenges from the original report still largely hold. This report reviews an emerging solution of liftable 6x2s as well as traditional 6x2s.
+
+The goals of this addendum are: (a) to discuss the lessons learned by some of the early adopters of 6x2s; (b) to understand the refinements implemented by fleets that continue to realize the benefits; and (c) to describe the new 6x2 products that have been introduced or announced.
+
+TRUCKING EFFICIENCY CONFIDENCE REPORT UPDATE
+6x2 AXLE TECHNOLOGY UPDATE
+
+TRUCKING EFFICIENCY CONFIDENCE REPORT PAGE 1
+
+---
 
 <!-- page: 6 -->
 
@@ -101,8 +122,51 @@ wear. Selecting a retread trailer tire for the free-rolling axle may result in t
 > Notes: Grid cells contain action labels: Consider Testing, Quickly Invest in Testing, Adopt Technology, Invest in Testing, Invest in Technology, Work with Manufacturer, Wait for Next-Generation Products.
 
 <!-- page: 9 -->
-<!-- page: N (unnumbered) -->
-About Trucking Efficiency, Carbon War Room, and NACFE.
+
+Confidence Report on 6x2 Axles Update
+
+July 11, 2017 9
+
+TRUCKING EFFICIENCY CONFIDENCE REPORT PAGE 5
+
+Trucking Efficiency
+
+Trucking Efficiency is a joint effort between NACFE and Carbon War Room to double the freight efficiency of North American goods movement by eliminating barriers associated with information, demand, and supply.
+
+Worldwide, heavy-duty freight trucks emit 1.6 gigatons of CO2 emissions annually—5.5% of society's total greenhouse gas emissions—due to the trucking sector's dependence on petroleum-based fuels. With fuel prices still commanding nearly 40% of the cost of trucking, the adoption of efficiency technologies by all classes of trucks and fleets offers significant cost savings to the sector while reducing emissions. These technologies are relatively cheap to implement and widely available on the market today.
+
+Trucking Efficiency provides detailed information on cost-effective efficiency technologies, including data from across a variety of fleets and best practices for adoption. This Confidence Report series from Trucking Efficiency aims to serve as a credible and independent source of information on fuel efficiency technologies and their applications.
+
+In order to generate confidence on the performance claims of efficiency technologies, Trucking Efficiency, via these reports, gathers and centralizes the multitude of existing sources of data about the performance results of different technology options when employed in a variety of vehicle models and duty cycles, and makes all of that data openly accessible and more easily comparable. Furthermore, we assess the credibility of the available data, and provide an industry-standardized ranking of confidence in performance results, including ROI and efficiency gains.
+
+www.truckingefficiency.org
+
+Carbon War Room
+
+Carbon War Room (CWR) was founded in 2009 as a global nonprofit by Sir Richard Branson and a group of like-minded entrepreneurs. It intervenes in markets to accelerate the adoption of business solutions that reduce carbon emissions at gigaton scale. In 2014, CWR merged with and now operates as part of Rocky Mountain Institute (RMI). RMI engages businesses, communities, institutions, and entrepreneurs to transform global energy use to create a clean, prosperous, and secure low-carbon future. RMI has offices in Basalt and Boulder, Colorado; New York City; Washington, D.C.; and Beijing.
+
+www.carbonwarroom.com
+
+NACFE
+
+The North American Council for Freight Efficiency works to drive the development and adoption of efficiency-enhancing, environmentally beneficial, and cost-effective technologies, services, and methodologies in the North American freight industry by establishing and communicating credible and performance-based benefits. The Council is an effort of fleets, manufacturers, vehicle builders, and other government and non-governmental organizations coming together to improve North American goods movement.
+
+www.nacfe.org
+
+ROCKY MOUNTAIN INSTITUTE
+WAR ROOM
+CARBON
+
+GET INVOLVED
+
+Trucking Efficiency is an exciting opportunity for fleets, manufacturers, and other trucking industry stakeholders.
+
+Learn more at www.truckingefficiency.org
+Or contact: Mike Roeth at mroeth@carbonwarroom.com
+
+NACFE
+
+Trucking Efficiency welcomes outside views and new partners in our efforts to help accelerate the uptake of profitable, emission-reducing trucking technologies.
 
 <!-- page: 10 -->
 

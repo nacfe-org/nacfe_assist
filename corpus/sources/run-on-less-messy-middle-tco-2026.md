@@ -2,7 +2,24 @@
 Cover page of the report: Forecasting the TCO of Powertrain Alternatives: The Messy Middle Cost Report by NACFE.
 
 <!-- page: 2 -->
-Abstract and copyright page.
+
+## ABSTRACT
+
+This report analyzes the shifting financial landscape of the commercial freight industry as it navigates the Messy Middle of decarbonization. It provides a comprehensive Total Cost of Ownership (TCO) framework for Class 8 vehicles, evaluating four primary powertrains — diesel, CNG/RNG, battery electric (BEV), and hydrogen fuel cell (FCEV) — across five distinct duty cycles and three timeframes (2025, 2028, and 2035).
+
+Moving beyond national averages, the study demonstrates that the TCO of a given technology is not universal but rather defined by fleet-specific variables such as utility rates, duty cycles, and asset utilization. Key findings reveal a “diesel escalator,” where rising emissions compliance costs and maintenance complexity erode the incumbent’s long-term advantage. Conversely, the analysis highlights the aggressive cost-reduction curve of BEVs, which are projected to achieve the lowest net TCO in every modeled duty cycle by 2035, driven by a significant forecasted drop in vehicle purchase prices and a maturing secondary market.
+
+Critically, the report assumes no incentives in its forecasts. This provides a conservative, data-driven framework that allows fleet managers to calculate their own bespoke TCOs. By disaggregating capital and operating expenses, this report arms fleets, OEMs, and policymakers with the necessary variables to move from reactive procurement to proactive, strategic cost leadership in a rapidly evolving market.
+
+> **Figure — Photograph**  
+> Type: photograph  
+> Notes: Headshot photo of Gerard Westhoff and background images of freight trucks; decorative with no data.
+
+> “TCO analysis weighs up the upfront investment costs in a vehicle, but also the operating and fuel costs over the lifetime of that vehicle. Now, electric trucks and other alternative fuel vehicles are often significantly more expensive upfront than a diesel or a natural gas vehicle, but over their lifetime they can save a lot of money in fuel costs, operating costs, and maintenance costs.”
+> 
+> — Gerard Westhoff, Senior Associate, Carbon-free Transportation, RMI
+
+© 2026 North American Council for Freight Efficiency. All rights reserved. The contents of this document are provided for informational purposes only and do not constitute an endorsement of any product, service, industry practice, service provider, manufacturer, or manufacturing process. Nothing contained herein is intended to constitute legal, tax, or accounting advice, and NACFE assumes no liability for use of the report contents. No portion of this report or accompanying materials may be copied, reproduced, or distributed in any manner without express attribution to the North American Council for Freight Efficiency.
 
 <!-- page: 3 -->
 Authors, Acknowledgements, and Fiscal Support.
@@ -23,16 +40,116 @@ Table of Contents (page 7).
 Table of Figures (page 8).
 
 <!-- page: 9 -->
-Executive Summary title page and report team acknowledgments.
+
+# FORECASTING THE TCO OF POWERTRAIN ALTERNATIVES: The Messy Middle Co$t Report
+
+The commercial freight industry is navigating the Messy Middle of decarbonization, and fleet managers are facing unprecedented complexity in their vehicle procurement decisions. This report is designed to guide fleet owners through the financial realities of this transition by analyzing the Total Cost of Ownership (TCO) across four distinct commercial powertrains: legacy diesel, compressed natural gas/renewable natural gas (CNG/RNG), battery electric (BEV), and hydrogen fuel cell (FCEV).
+
+By combining real-world operational data from Run on Less – Messy Middle with industry trends, this report provides baseline TCO estimates across multiple duty cycles and forward-looking timeframes. Importantly, the North American Council for Freight Efficiency’s (NACFE) estimates are not intended to be a final, universal ruling for every fleet, but rather a starting point for discussion. The true value of this report lies in its comprehensive framework — arming fleet managers with the exact variables they need to calculate their own bespoke TCOs and, ultimately, beat NACFE’s estimated timelines for achieving cost parity with diesel. Beyond the fleets themselves, this framework is designed to assist the entire ecosystem supporting them — from OEMs and infrastructure providers to utilities and policymakers — by providing the data-driven variables needed to estimate costs accurately and align on the true drivers of parity.
+
+The report focused solely on Class 8 vehicles, includes multiple fuel choices, grounds its assumptions in real-world data — from Run on Less – Messy Middle and other sources — provides forecast out to 2035, accounts for duty cycles and utilization and highlights the variables that matter when determining TCO. Critically, the analysis assumes zero incentives in its TCO calculations. This provides a worst-case scenario that reveals when parity occurs organically through technology improvements and operational savings.
+
+### ACKNOWLEDGMENTS
+
+**NACFE Report Team:**
+- **Mike Roeth**, NACFE Executive Director
+- **Emilia Sibley**, Lead Author, NACFE Emerging Technologies Consultant
+- **Rob Graff**, NACFE Senior Technical Advisor
+- **Jeff Seger**, NACFE Clean Energy Consultant
+- **Rick Mihelic**, NACFE Director of Emerging Technologies
+- **Yunsu Park**, NACFE Director of Engineering
+- **Nick Pesta**, RMI Senior Associate, Carbon-free Transportation
+- **Nocona Sanders**, RMI Senior Associate, Carbon-free Transportation
+- **Gerard Westhoff**, RMI Senior Associate, Carbon-free Transportation
+- **James Brown**, Producer/Director, JBM Creative Inc.
+- **Denise Rondini**, NACFE Communications Director
+- **Kim Ehrenhaft**, NACFE Design Director
+- **Mike McHorse**, NACFE Director of Industry Engagement
+- **Emily Long**, NACFE Events & Partnerships Manager
+
+---
+
+© 2026 North American Council for Freight Efficiency. All rights reserved. The contents of this document are provided for informational purposes only and do not constitute an endorsement of any product, service, industry practice, service provider, manufacturer, or manufacturing process. Nothing contained herein is intended to constitute legal, tax, or accounting advice, and NACFE assumes no liability for use of the report contents. No portion of this report or accompanying materials may be copied, reproduced, or distributed in any manner without express attribution to the North American Council for Freight Efficiency.
 
 <!-- page: 10 -->
 Sponsors page for Run on Less – Messy Middle.
 
 <!-- page: 11 -->
-Participating Fleets page 3.
+
+# PARTICIPATING FLEETS
+
+- **4GEN LOGISTICS**
+  - Powertrain: ELECTRIC
+  - Vehicle: Volvo
+  - Location: Rialto, CA
+
+- **ALBERT TRANSPORT INCORPORATED**
+  - Powertrain: DIESEL
+  - Vehicle: Freightliner
+  - Location: Laredo, TX
+
+- **Frito-Lay (Good fun!)**
+  - Powertrain: BIODIESEL
+  - Vehicle: Volvo
+  - Location: Topeka, KS
+
+- **JOYRIDE LOGISTICS LLC**
+  - Powertrain: ELECTRIC
+  - Vehicle: Windrose
+  - Location: Phoenix, AZ
+
+- **Kleysen GROUP LTD.**
+  - Powertrain: NATURAL GAS
+  - Vehicle: Kenworth
+  - Location: Edmonton, AB
+
+- **MESILLA VALLEY TRANSPORTATION**
+  - Powertrain: DIESEL
+  - Vehicle: International
+  - Location: El Paso, TX
+
+- **nevoya**
+  - Powertrain: ELECTRIC
+  - Vehicle: Freightliner
+  - Location: Colton, CA
+
+- **PENSKE**
+  - Powertrain: FUEL CELL
+  - Vehicle: Hyundai
+  - Location: Lancaster, TX
 
 <!-- page: 12 -->
-Participating Fleets page 4.
+
+# PARTICIPATING FLEETS
+
+- **Pilot**
+  - Powertrain: FUEL CELL
+  - Vehicle: Hyundai
+  - Location: Bloomington, CA
+
+- **SAIA LTL Freight**
+  - Powertrain: ELECTRIC
+  - Vehicle: Tesla
+  - Location: Stockton, CA
+
+- **SCHNEIDER**
+  - Powertrain: RENEWABLE DIESEL
+  - Vehicle: International
+  - Location: Phoenix, AZ
+
+- **UPS**
+  - Powertrain: NATURAL GAS
+  - Vehicle: Kenworth
+  - Location: Salt Lake City, UT
+
+- **Wegmans**
+  - Powertrain: NATURAL GAS
+  - Vehicle: Peterbilt
+  - Location: Rochester, NY
+
+---
+
+Some of the vehicle-manufacturer pairings that participated in Run on Less – Messy Middle are part of California Climate Investments, a statewide initiative that puts billions of cap-and-trade dollars to work reducing greenhouse gas emissions, strengthening the economy, and improving public health and the environment — particularly in disadvantaged communities.
 
 <!-- page: 13 -->
 Executive Summary: Study Objectives, Average TCO Is Not Enough, Key Findings By Powertrain, and Key Findings By Duty Cycle.
@@ -45,7 +162,41 @@ Executive Summary: Study Objectives, Average TCO Is Not Enough, Key Findings By 
 > Notes: Figure ES1 heading in document text.
 
 <!-- page: 14 -->
-Executive Summary: Key Findings By Duty Cycle (continued), The TCO Equation, TCO Components, and Beyond TCO: Revenue & Total Operating Economy.
+
+> “We’ve got to make this cost effective. And so for us, it’s a case of how do we prove that the benefits of electrification go beyond decarbonization; we’ve got to make this cheaper, we’ve got to make this a better experience and it’s going to be greener.”  
+> – **John Verdon**, Co-founder and Chief Commercial Officer, Nevoya
+
+- **Long-Haul Over The Road (OTR):** Diesel remains the cost leader through 2028, but BEVs achieve parity and narrowly win the segment by 2035. The current $0.61 per mile cost gap favoring diesel is projected to flip by 2035, with BEVs ultimately undercutting diesel by $0.09 per mile.
+
+- **Regional Linehaul:** This duty cycle represents the primary shift in the model. By 2035, BEVs will transition from being twice as expensive as diesel today to becoming the most cost-effective powertrain overall ($0.94/mile vs. $1.00/mile for diesel). Notably, by 2035, the TCO for diesel, CNG/RNG, and FCEV all begin to converge within a narrow band.
+
+- **Regional Return-to-base (RTB):** RTB represents the strongest economic case for electrification. By 2035, BEVs will provide a 12% TCO advantage over diesel ($1.13/mile for BEV vs. $1.29/mile for diesel). Drivers being home daily allows for predictable, overnight depot charging, securing the lowest possible energy rates.
+
+- **Urban/Metro Pickup & Delivery (P&D):** In 2025, ZEVs are severely penalized by low utilization, with per-mile costs often exceeding $4.00. However, by 2035, the projected drop in vehicle prices and maintenance savings allow BEVs to finally undercut diesel organically, reaching $1.92/mile vs. $2.43/mile.
+
+- **Drayage/Port Shuttles:** This sector follows a trajectory similar to RTB, showing very high potential for BEV adoption. The BEV TCO is projected to drop by nearly 50% over the next decade, ultimately becoming $0.19 cheaper per mile than diesel by 2035.
+
+## The TCO Equation
+
+Fleets must start by estimating all the component costs of the vehicle over its lifetime. Fleets must then combine and boil these costs down into the one metric that matters most to the bottom line: Total Cost of Ownership Per Mile ($/mi).
+
+The basic math looks like this:
+
+TCO Per Mile ($/mi) = [Total Capital Costs + Total Operating Costs] ÷ Total Lifetime Miles
+
+To further break this down into the specific components discussed in this report, the equation looks like this:
+
+TCO Per Mile ($/mi) = [Total CapEx (Vehicle Cost - Residual Value + Charging & Fueling Infrastructure - Incentives & Grants + Financing Fees) + Total OpEx (Fuel & Electricity + Maintenance & Repair + Insurance + Regulatory Penalties)] ÷ Total Lifetime Miles
+
+## TCO Components
+
+The capital expenditures are the fixed upfront investments (and incentives) required to put a vehicle on the road and pay for infrastructure installations. CapEx includes vehicle cost, residual value, and charging and fueling infrastructure costs. Operating expenses (OpEx) refers to the day-to-day financial expenditures that are essential for the fleet to operate. For the purpose of this report that includes fuel and electricity, maintenance and repair, insurance and regulatory penalties.
+
+## Beyond TCO: Revenue & Total Operating Economy
+
+Revenue is defined as the income generated per mile or per load. While TCO calculates the strict cost of running the truck, subtracting TCO from revenue determines the Total Operating Economy — the actual profitability of the asset.
+
+This matters because TCO only tells half the financial story. If an emerging technology costs slightly more to operate but unlocks exclusive, high-paying freight contracts, guaranteed volumes, or additional operational time, the overall profitability of that truck might actually exceed that of a cheaper diesel asset.
 
 <!-- page: 15 -->
 Executive Summary: Sensitivity Analysis and Overall Themes (1 to 3).
@@ -58,7 +209,31 @@ Executive Summary: Sensitivity Analysis and Overall Themes (1 to 3).
 > Notes: Four separate tornado charts for Diesel, CNG/RNG, BEV, and FCEV.
 
 <!-- page: 16 -->
-Executive Summary: Overall Themes (4 to 6), Duty Cycle Themes, and Action Plan.
+
+> “Everybody knows [hydrogen fuel cell] trucks are expensive. The cost of these trucks will come down over time and become much more competitive against their counterparts. The OEMs are going to play a key role in terms of developing products that are both efficient, operate and perform in the duty cycle, and are cost effective.”  
+> – **Bill Zobel**, Director Alternative Fuels, Pilot
+
+4. **Utilization Dictates the Economics:** Because ZEVs currently carry a massive upfront purchase price, they require high daily mileage to spread out that initial CapEx and allow their cheaper fuel and maintenance costs to generate a return on investment. Conversely, in low-mileage applications, that high sticker price cannot be amortized as quickly, making it difficult to achieve TCO parity without aggressive incentives or finding creative ways to increase utilization or extending the vehicle’s trade cycle.
+
+5. **The Maturation of ZEV Residual Values:** A key driver of the 2035 results is the establishment of a secondary market for ZEVs. In the 2025 and 2028 charts, the residual values for both BEVs and FCEV are negligible, meaning early adopters are absorbing the full depreciation risk. By 2035, the residual values for both powertrains expand significantly across all duty cycles as secondary buyers, parts markets, and recycling scales emerge, pulling the Net TCO down and making the financial case much stronger.
+
+6. **Hydrogen Faces an Uphill Battle:** FCEV is consistently the most expensive powertrain in 2025 and 2028 across all duty cycles, heavily burdened by massive vehicle costs and expensive fuel. While FCEV costs plummet by 2035 — narrowing the gap significantly in high-mileage scenarios like long-haul OTR — it still struggles to match the per-mile economics of BEVs or legacy diesel in almost every application.
+
+## Duty Cycle Themes
+
+In addition to overall themes, the study team found themes based on vehicle duty cycles inducing long-haul ORT, regional linehaul, regional RTB, urban P&D and Drayage.
+
+For long-haul OTR, diesel maintains its crown in 2025 and 2028, though CNG/RNG offers a compelling near-term hedge for long-haul fleets looking to avoid diesel’s rising costs while using established fueling networks. Looking toward 2035, the high fuel consumption of this cycle allows BEV’s cheaper operational costs to finally overcome diesel’s lower upfront CapEx.
+
+Regional linehaul sees the most dramatic shift. By 2035, BEVs go from being the most expensive option today to the cheapest overall. The strongest financial case for BEVs in this segment is the combination of high mileage and minimal public charging. As longer-range BEVs enter the market, more linehaul lanes can be completed using only depot-sourced energy, maximizing infrastructure savings while still amortizing the CapEx over high annual miles.
+
+Regional RTB and Drayage rack up enough daily miles to generate significant fuel and maintenance savings, but their predictable, return-to-base nature avoids the public charging infrastructure hurdles that keep diesel leading in long-haul OTR through 2028. By 2035, BEVs aren’t just achieving parity; they are decisively beating diesel. Because the upfront purchase price of a BEV is projected to drop below diesel by this timeframe, these operational savings go directly to the bottom line.
+
+In the low mileage of Urban P&D keeping upfront capital costs low is paramount. This allows diesel to remain the undisputed financial leader in the near term, with CNG/RNG serving as a close alternative for fleets looking to avoid diesel’s upcoming maintenance spikes. Meanwhile, both BEVs and FCEV are severely penalized in 2025 by this low utilization, often costing more than $4.00 per mile. To bridge this gap today, urban delivery fleets can find creative ways to increase their daily miles driven or aggressively lowering their vehicle costs through grants and incentives.
+
+## Action Plan
+
+There is no universal TCO. Fleet managers must do the work to construct a TCO analysis that is tailored to their fleet-specific routes and costs. Thankfully, several free online TCO calculators exist that can jump-start this process for fleets, which NACFE lists out in the report’s Appendix. However, before making a procurement
 
 <!-- page: 17 -->
 Executive Summary: Pre-Analysis Checklist and Step-by-Step Analysis Exercise.

@@ -14,7 +14,21 @@ Table of Contents (continued)
 Table of Figures
 
 <!-- page: 6 -->
-Executive Summary page
+
+> **Photograph**
+> Decorative photograph of a Hogan tractor-trailer with NACFE logo; contains no data.
+
+# LOW ROLLING RESISTANCE TIRES CONFIDENCE REPORT
+
+This report is an update of a previously published report on low rolling resistance tires in order to examine new technology that has emerged in the meantime. See NACFE’s reports here.
+
+The COVID-19 pandemic has illustrated the important role the trucking industry plays in bringing us critical goods. And although fuel costs have dropped due to the virus, they are still a significant part of the expense to operate a tractor-trailer in North America. Fuel costs are now approximately $0.43 per mile, accounting for 24% of a fleet’s total operating costs—the second largest expense for fleets behind only driver wages. The price per gallon for diesel as of April 2020 is around $2.48 and all indications are that fuel prices will continue to be volatile. Therefore, the industry needs solutions that reduce its fuel dependency if it is to stay profitable.
+
+In addition, the United States Environmental Protection Agency (EPA) and the National Highway Traffic Safety Administration (NHTSA) have enacted greenhouse gas emissions regulations on commercial vehicles extended to 2030 that require manufacturers to develop and sell technologies to improve efficiency. These factors have driven fleets, manufacturers, and others to improve the efficiency of over-the-road tractor-trailers.
+
+---
+
+© 2020 North American Council for Freight Efficiency. All rights reserved. The contents of this document are provided for informational purposes only and do not constitute an endorsement of any product, service, industry practice, service provider, manufacturer, or manufacturing process. Nothing contained herein is intended to constitute legal, tax, or accounting advice, and NACFE assumes no liability for use of the report contents. No portion of this report or accompanying materials may be copied, reproduced, or distributed in any manner without express attribution to the North American Council for Freight Efficiency.
 
 <!-- page: 7 -->
 Executive Summary page
@@ -27,10 +41,12 @@ Executive Summary page
 > Notes: Shows CRR = F/W formula over a tire diagram showing weight felt at contact patch (W) and force needed to keep tire rolling (F), alongside a photograph of a mechanic checking tire pressure and a photograph of dual wheels.
 
 <!-- page: 8 -->
-Executive Summary page
+
+This is a copyright, about us, or boilerplate page.
 
 <!-- page: 9 -->
-Executive Summary page
+
+This is a copyright, about us, or boilerplate page.
 
 <!-- page: 10 -->
 Executive Summary page
@@ -60,10 +76,12 @@ Executive Summary page
 > Notes: Confidence Rating scale shown at top right (Low = Red, Medium = Gray, High = Blue). "Low Rolling Resistance Tires" circle is placed spanning the border between Quickly Invest in Testing and Adopt Technology at approx. Payback 1.5.
 
 <!-- page: 12 -->
-Executive Summary page
+
+This is a copyright, about us, or boilerplate page.
 
 <!-- page: 13 -->
-Executive Summary page
+
+This is a copyright, about us, or boilerplate page.
 
 <!-- page: 14 -->
 Confidence Report on Low Rolling Resistance Tires
@@ -103,7 +121,7 @@ The primary finding of the 2019 Annual Fleet Fuel Study is that the 21 fleets st
 > Axes: None
 > Series: None
 > Values: None
-> Notes: Logos include NFI, UPS, C.R. England, Frito Lay, Challenger Motor Freight, Ryder, Bison Transport, Cardinal, Crete Carrier, NACFE, Nussbaum, Schneider, Hirschbach, Paper Transport Inc., Prime Inc., C&S Wholesale Grocers, Werner Enterprises, Esilla Valley Transportation, U.S. Express Inc., CFI, Maverick.
+> Notes: Logos include NFI, UPS, C.R. England, Frito Lay, Challenger Motor Freight, Ryder, Bison Transport, Cardinal, Crete Carrier, NACFE, Nussbaum, Schneider, Hirschbach, Paper Transport Inc., Prime Inc., C&S Wholesale Grocers, Werner Enterprises, Mesilla Valley Transportation, U.S. Express Inc., CFI, Maverick.
 
 <!-- page: 16 -->
 Confidence Report on Low Rolling Resistance Tires

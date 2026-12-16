@@ -2,7 +2,18 @@
 Cover page: Title graphic for "The Messy Middle: A Time for Action" by NACFE.
 
 <!-- page: 2 -->
-Abstract and copyright page.
+
+**ABSTRACT** This report describes each of the many technologies that exist in the messy middle and for the zero-emissions future. It is intended to provide a framework for fleets, manufacturers and others to navigate this exciting, albeit messy middle. It may not be all-inclusive and it is not intended to offer details of each option in order to make adoption decisions.
+
+> **Photograph**
+> Type: photograph
+> Notes: Portrait photograph of Rick Mihelic; decorative with no data.
+
+“During the messy middle, fleets will need to be open to changing operations to optimize for the new technologies, like adding stops for charging of battery electric vehicles in regional and long haul operations and improving intermodal rail use.”
+
+— Rick Mihelic, Director of Emerging Techologies, NACFE
+
+© 2023 North American Council for Freight Efficiency. All rights reserved. The contents of this document are provided for informational purposes only and do not constitute an endorsement of any product, service, industry practice, service provider, manufacturer, or manufacturing process. Nothing contained herein is intended to constitute legal, tax, or accounting advice, and NACFE assumes no liability for use of the report contents. No portion of this report or accompanying materials may be copied, reproduced, or distributed in any manner without express attribution to the North American Council for Freight Efficiency.
 
 <!-- page: 3 -->
 Authors, acknowledgements, and 2023 fiscal support page.
@@ -17,7 +28,35 @@ Table of Contents (continued).
 Table of Figures.
 
 <!-- page: 7 -->
-Executive Summary.
+
+> **Photograph**
+> Type: photograph
+> Notes: Decorative header photograph showing a wooden signpost at a fork in the road.
+
+THOUGHT LEADERSHIP REPORT EXECUTIVE SUMMARY – THE MESSY MIDDLE
+
+# THE MESSY MIDDLE: A TIME FOR ACTION
+
+The messy middle is a time between now and when the trucking industry gets to the zero-emission movement of freight. In 2019, the North American Council for Freight Efficiency (NACFE) began using the term and it has since caught on and is used by many people involved in the transportation of goods.
+
+During the messy middle, fleets will be faced with a number of powertrain options including advanced diesel, renewable fuels, natural gas, hydrogen, hybrids, battery electric power and hydrogen fuel cells with no one right solution for every duty cycle. Having a variety of choices can make it difficult for fleets to determine which options are best for them.
+
+In order to help fleets navigate the messy middle, NACFE took a deep dive look at the various options available to fleets, analyzed their benefits and challenges, compared solutions and laid out the factors fleet managers need to consider when deciding which technology or technologies to deploy in their operations over the next several decades.
+
+While the messy middle can be complicated, NACFE does not view messy as bad, but rather sees it as a time where fleets will have to evaluate many options and look beyond just the truck to the infrastructure needed to support that truck. It is critical that fleets have reliable data on which to base their decisions in order to make proper choices.
+
+### ACKNOWLEDGMENTS
+
+**NACFE Report Team:**
+* **Mike Roeth**, Executive Director, NACFE
+* **Jeff Seger**, Clean Energy Consultant & Lead Author, NACFE
+* **Rick Mihelic**, Director, Emerging Technologies, NACFE
+* **Denise Rondini**, Director, Communications, NACFE
+* **Kim Ehrenhaft**, Design Director, NACFE
+
+---
+
+© 2023 North American Council for Freight Efficiency. All rights reserved. The contents of this document are provided for informational purposes only and do not constitute an endorsement of any product, service, industry practice, service provider, manufacturer, or manufacturing process. Nothing contained herein is intended to constitute legal, tax, or accounting advice, and NACFE assumes no liability for use of the report contents. No portion of this report or accompanying materials may be copied, reproduced, or distributed in any manner without express attribution to the North American Council for Freight Efficiency.
 
 <!-- page: 8 -->
 > **Figure ES 1 — This graphic demomstrates where the industry is today and where it will be in the future.**
@@ -28,7 +67,53 @@ Executive Summary.
 > Notes: The messy middle: a time for action. Present: Technology immature, Many unknowns & challenges, Legacy Diesels, Natural Gas. "Messy middle": Many optimization solutions, Growing infrastructure, Multi-fuel choices, Innovation & maturation, Facts replacing estimates, Learning curves, Diesel Advancements, Natural Gas, Hybrids, Hydrogen ICE, Battery Electric, Hydrogen Fuel Cells, Renewable Natural Gas & Diesel, More. Future 2050: Fast charging, Hydrogen everywhere, Long-life, low-cost batteries, Acceptable weights & costs, CBEV & HFCEV from Clean Energy. North American Council for Freight Efficiency.
 
 <!-- page: 9 -->
-Executive Summary (continued).
+
+THOUGHT LEADERSHIP REPORT EXECUTIVE SUMMARY – THE MESSY MIDDLE
+
+## Conclusions
+
+The primary conclusion of the report is that it is now time for fleets to act and begin to wade into the messy middle in order to get to a zero-emissions future. Waiting is no longer an option.
+
+Other conclusions include:
+
+* **All stakeholders should support fleets in making the right adoption decisions.** This includes OEMs, suppliers, utilities, charger manufacturers, regulators, etc.
+* **Decisions should include a realistic understanding of your pipeline capabilities.** Each stakeholder needs to realistically evaluate their strengths and weaknesses and not over-promise solutions.
+* **An even higher level of collaboration is essential.** Fleets cannot traverse the messy middle on their own. They need to engage with utilities, governmental agencies, charging equipment manufacturers, OEMs, and others to leverage all the available knowledge.
+
+## The Decision-Making Process
+
+Fleets need to take a disciplined approach and use guiding principles to make sound decisions. The study team identified key factors for fleets to consider while making decisions.
+
+These include:
+
+**Well-to-wheel impact factors** — When opting for an alternative fuel, fleets need to know where the energy being used to produce the fuel is coming from to ensure they are truly reducing emissions.
+
+**Regulatory factors** — Fleets need to stay informed on regulatory developments over the next five to 10 years. More areas of the country are developing zero-emissions standards for vehicles.
+
+**Duty cycles** — When it comes to alternative fuels, duty cycle matters. How far the vehicle travels, the load, how often it returns to base, how many hours a day it operates, all determine which option to choose.
+
+**Energy/fuel pricing** — The cost and volatility of the fuel or energy source needs to be understood along with the fleet’s energy demand.
+
+**Customer/shipper goals** — More companies are making sustainability commitments and goals. Fleets need to understand how their powertrain solutions address these needs.
+
+## Framework for Powertrain Decision
+
+NACFE developed a best practice for decision making to help fleets evaluate their options.
+
+* Start with battery electric trucks. If they meet your needs and the cost and timing is right, this can be the simplest path forward and a single change for your fleet.
+* If BEVs don’t work, the next consideration might be hydrogen fuel cell vehicles, given another zero-emissions pathway with probably a better solution for long haul. (This assumes that the technology matures, and green hydrogen becomes more available.)
+* Natural gas, hybrids, renewable fuels and hydrogen internal combustion engines are options in the messy middle that fleets might deploy if their strategies to decarbonize cannot be supported in a timely manner by zero-emissions solutions.
+* In some cases, it may make sense to stay with a diesel strategy working to make the equipment and operations as efficient as possible, leading to a later decision to move to zero-emission vehicles.
+
+## ABOUT NACFE
+
+The North American Council for Freight Efficiency (NACFE) works to drive the development and adoption of efficiency enhancing, environmentally beneficial, and cost-effective technologies, services, and operational practices in the movement of goods across North America. NACFE provides independent, unbiased research, including Confidence Reports on available technologies and Guidance Reports on emerging ones, which highlight the benefits and consequences of each, and deliver decision-making tools for fleets, manufacturers, and others. NACFE partners with RMI on a variety of projects including the Run on Less demonstration series, electric trucks, emissions reductions, and low-carbon supply chains. Visit NACFE.org or follow us on Twitter @NACFE_Freight.
+
+## GET INVOLVED
+
+NACFE could use the assistance of fleets, manufacturers and other trucking industry stakeholders in improving freight efficiency. Become a part of this exciting opportunity.
+
+Learn more at www.nacfe.org or contact Mike Roeth at mike.roeth@nacfe.org
 
 <!-- page: 10 -->
 # 1 INTRODUCTION

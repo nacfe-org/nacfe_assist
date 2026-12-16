@@ -2,7 +2,30 @@
 Cover page.
 
 <!-- page: 2 -->
-Abstract and front matter.
+
+# ABSTRACT
+
+This report provides a data-driven lifecycle assessment of commercial vehicle emissions during trucking’s Messy Middle. Drawing from real-world performance data collected from 14 vehicles across 13 fleets during Run on Less – Messy Middle, this report evaluates the technical and environmental trade-offs of four powertrains: advanced diesel, natural gas, battery electric and hydrogen fuel cell electric.
+
+A well-to-wheel accounting balances operational demand with climate consequences and looks at carbon intensity and public health impacts.
+
+Core findings include the following:
+
+* **Molecules Matter More Than Metal:** The total lifecycle carbon footprint of a commercial vehicle is determined far more by its fuel or energy origin than the mechanical architecture of the engine block.
+* **Operational Parity Achieved:** The era of underpowered alternative energy trucks is over.
+* **Grid and Infrastructure Dependency:** While zero-tailpipe options eliminate immediate street-level air pollution, their total environmental legitimacy remains highly sensitive to upstream regional grid composition.
+
+This report arms fleet operators, original equipment manufacturers, industry stakeholders and policymakers, with an unbiased framework to navigate the environmental realities of freight decarbonization. By evaluating localized operational variables against rigorous environmental modeling, this report provides industry with the necessary information to transition from reactive procurement to proactive, long-term strategic asset management.
+
+> Photograph of Lori Clark.
+
+> Photograph of a commercial truck in the background.
+
+> “The Dallas-Fort Worth area struggles with air pollution, and heavy-duty diesel trucks are a really big part of that. This [Penske’s FCEV Hyundai XCIENT] is a real-world deployment, that shows that reducing emissions is real. This isn’t the future, this isn’t pie in the sky. It’s not aspirational. It is here. It is now. It is tangible. If we can reduce emissions in the Dallas-Fort Worth area, we can impact the entire country and the entire logistics supply chain.”
+>
+> — Lori Clark, Senior Program Manager, Dallas-Fort Worth Clean Cities
+
+© 2026 North American Council for Freight Efficiency. All rights reserved. The contents of this document are provided for informational purposes only and do not constitute an endorsement of any product, service, industry practice, service provider, manufacturer, or manufacturing process. Nothing contained herein is intended to constitute legal, tax, or accounting advice, and NACFE assumes no liability for use of the report contents. No portion of this report or accompanying materials may be copied, reproduced, or distributed in any manner without express attribution to the North American Council for Freight Efficiency.
 
 <!-- page: 3 -->
 Authors, acknowledgements, and fiscal support.
@@ -29,16 +52,107 @@ Table of Figures.
 Table of Figures (continued).
 
 <!-- page: 11 -->
-Executive Summary.
+
+# EXECUTIVE SUMMARY – FROM SOURCE TO HIGHWAY: THE MESSY MIDDLE EMISSIONS REPORT
+
+# FROM SOURCE TO HIGHWAY:
+# The Messy Middle Emissions Report
+
+Vehicle emissions are an exceptionally broad and complex subject when it comes to understanding the contribution North American freight movement has on the environment and the people who inhabit it. There are environmental and health effects which result from the operation of vehicles, their production, the production of fuel, and the disposal of materials after their use.
+
+Transportation emissions are generally categorized into two main groups:
+
+*   **Greenhouse Gases (GHGs):** Gases that trap heat in the atmosphere and contribute to global warming. The most common are carbon dioxide (CO2) and methane (CH4).
+*   **Air Pollutants:** Also known as criteria emissions. These are substances harmful to human health or the immediate environment, such as nitrogen oxides (NOx), sulfur oxides (SOx), and particulate matter (PM).
+
+Since the 1990s, the amount of NOx and soot released by a single truck has plummeted. Using advanced filters and chemical treatments in the exhaust, manufacturers have reduced these pollutants by more than 96%. Soon it will take approximately 100 trucks built to 2027 standards to equal the pollution of just one truck from the 1990s. This is an incredible engineering feat and points toward significantly improved air quality across North America.
+
+Furthermore, no longer can the environmental footprint of a heavy-duty vehicle be assessed solely by the composition of gases exiting its tailpipe. Instead, a comprehensive accounting requires a well-to-wheel perspective that integrates the well-to-tank emissions generated during energy production and distribution with the tank-to-wheel emissions produced during vehicle operation. For example, in the case of Battery Electric Vehicles, the vehicle itself has very little emissions. However, emissions are moved from the vehicle itself to the powerplant that is producing the electricity that is used to charge the batteries. If that source is mostly hydroelectric or nuclear, it has a very different emissions signature than if that electricity is produced by coal combustion.
+
+### ACKNOWLEDGMENTS
+**NACFE Report Team:**
+**Mike Roeth**, NACFE Executive Director
+**Ken North**, Lead Author, NACFE Emerging Technologies Consultant
+**Kevin Otto**, NACFE Electrification Technical Lead
+**Rachel Ellenberger**, NACFE Industry Engagement Manager
+**Nocona Sanders**, RMI Senior Associate, Carbon-free Transportation
+**Rick Mihelic**, NACFE Director of Emerging Technologies
+**James Brown**, Producer/Director, JBM Creative Inc.
+**Denise Rondini**, NACFE Communications Director
+**Kim Ehrenhaft**, NACFE Design Director
+**Mike McHorse**, NACFE Director of Industry Engagement
+**Emily Long**, NACFE Events & Partnerships Manager
+
+***
+
+© 2026 North American Council for Freight Efficiency. All rights reserved. The contents of this document are provided for informational purposes only and do not constitute an endorsement of any product, service, industry practice, service provider, manufacturer, or manufacturing process. Nothing contained herein is intended to constitute legal, tax, or accounting advice, and NACFE assumes no liability for use of the report contents. No portion of this report or accompanying materials may be copied, reproduced, or distributed in any manner without express attribution to the North American Council for Freight Efficiency.
 
 <!-- page: 12 -->
 Sponsors.
 
 <!-- page: 13 -->
-Participating Fleets.
+
+# PARTICIPATING FLEETS
+
+*   **4Gen Logistics**
+    ELECTRIC
+    Volvo
+    Rialto, CA
+*   **Albert Transport Incorporated**
+    DIESEL
+    Freightliner
+    Laredo, TX
+*   **Frito Lay Good food!**
+    BIODIESEL
+    Volvo
+    Topeka, KS
+*   **Joyride Logistics LLC**
+    ELECTRIC
+    Windrose
+    Phoenix, AZ
+*   **Kleysen Group Ltd.**
+    NATURAL GAS
+    Kenworth
+    Edmonton, AB
+*   **Mesilla Valley Transportation**
+    DIESEL
+    International
+    El Paso, TX
+*   **Nevoya**
+    ELECTRIC
+    Freightliner
+    Colton, CA
+*   **Penske**
+    FUEL CELL
+    Hyundai
+    Lancaster, TX
 
 <!-- page: 14 -->
-Participating Fleets (continued).
+
+# PARTICIPATING FLEETS
+
+*   **Pilot**
+    FUEL CELL
+    Hyundai
+    Bloomington, CA
+*   **Saia LTL Freight**
+    ELECTRIC
+    Tesla
+    Stockton, CA
+*   **Schneider**
+    RENEWABLE DIESEL
+    International
+    Phoenix, AZ
+*   **UPS**
+    NATURAL GAS
+    Kenworth
+    Salt Lake City, UT
+*   **Wegmans**
+    NATURAL GAS
+    Peterbilt
+    Rochester, NY
+
+Some of the vehicle-manufacturer pairings that participated in Run on Less – Messy Middle are part of California Climate Investments, a statewide initiative that puts billions of cap-and-trade dollars to work reducing greenhouse gas emissions, strengthening the economy, and improving public health and the environment — particularly in disadvantaged communities.
 
 <!-- page: 15 -->
 Executive Summary (continued).
@@ -73,7 +187,37 @@ Executive Summary (continued).
 *Note: CI reduction factors are estimates based on typical CARB LCFS pathways for the respective fuel sources [140].
 
 <!-- page: 18 -->
-Executive Summary (continued).
+
+currently match, even with advanced renewable diesel blends. As the industry advances, the HELM platform’s ability to share components while adapting heads and induction systems for different fuels may be a significant factor in fleets’ decarbonization strategies.
+
+The Run on Less – Messy Middle natural gas group has effectively rewritten the narrative for methane-based transportation. Through the data provided by Kleysen, UPS and Wegmans, a conclusion was formed. This technology has graduated from niche application to primary mover. Key takeaways supporting this conclusion are as follow.
+
+*   **Parity is Here:** The Cummins X15N engine successfully powered 140,000-lb. loads in Canada and 70-mph triple trailers in Utah. The era of the underpowered natural gas truck is over.
+*   **The Molecule Matters:** The environmental impact of these trucks is defined by their fuel source. While fossil gas offers incremental gains, RNG offers transformative, potentially carbon-negative results that exceed even electrification in the short term.
+*   **Specialization:** The variation in MPG (from 4.5 to 6.7) highlights the importance of spec’ing and the impact of ton/mile operations.
+
+In the Messy Middle, the natural gas group demonstrated that fleets do not need to wait for a BEV breakthrough to make massive strides in sustainability. The hardware is ready, the fuel is potent, and as these three fleets have proven, the natural gas truck is ready to work.
+
+## Fleet Group #3: Battery Electric Vehicles
+
+Tailpipe, or tank-to-wheel, emissions from a BEV in operation are virtually zero. The vehicle propulsion system emits no NOx, PM, or CO2 during operation, providing immediate air quality benefits in local operating environments. Therefore, discussions about BEV emissions must revolve around the well-to-tank supply of energy to the vehicle batteries.
+
+The electrification of the Class 8 heavy-duty trucking sector represents one of the most significant engineering transformations in the history of commercial transportation. Moving beyond simple drivetrain substitution, the development of the battery electric heavy-duty truck requires a fundamental re-evaluation of chassis architecture, aerodynamic optimization, thermal management, and auxiliary system integration.
+
+The following fleets participated in Run on Less – Messy Middle with battery electric vehicles.
+
+*   4Gen Logistics, Rialto, CA
+*   Joyride Logistics, Phoenix, AZ
+*   Nevoya, Colton, CA
+*   Saia, Stockton, CA
+
+The transition to Class 8 BEVs is driven by the convergence of high-voltage power electronics, structural packaging innovation, and aerodynamic optimization. The divergence in engineering approaches — between the Volvo and Freightliner and the native architectures of Tesla and Windrose — represents a market in transition. Adapted trucks offer a lower barrier to entry and easier serviceability for existing fleets, using proven 400V/660V systems and standard transmissions. However, the future of long-haul trucking lies with native 800V/1000V architectures. The ability to integrate 700 to 1000 kWh batteries, charge at megawatt rates, operate with extreme aerodynamic efficiency, is collectively essential to achieving parity with diesel range and payload.
+
+Technologically, the permanent magnet motor with carbon-sleeved rotors, coupled with mechanical disconnect clutches and steer-by-wire systems,
+
+> "We understand being a drayage company in and out of the ports, how much pollution they’re dealing with down in that area and, and how this effort can help reduce that. For us, it was just about if we’re going to do it, let’s do it. Let’s be aggressive. There was no dip your toe in. We jumped in with both feet sometimes maybe a little bit over our head."
+> 
+> **– Brad Bayne, VP of Strategic Initiatives, Duncan Trucking/4Gen Logistics**
 
 <!-- page: 19 -->
 Executive Summary (continued).
@@ -89,7 +233,30 @@ Executive Summary (continued).
 *Note: Joyride's emissions are 0 g/mi when accounting for Electrify America's RECs; approximately 536 g/mi if strictly using the weighted average of the physical grids (AZ/NV/TX/CA) without credit offsets.
 
 <!-- page: 20 -->
-Executive Summary (continued).
+
+the performance characteristics of battery-only trucks — specifically range anxiety remedied through fast refueling time, and vehicle performance loss in winter weather minimized by cold resilient attributes of a FCEV powertrain. Through a designed architecture that integrates dual-stack fuel cells, high-voltage battery buffering, and advanced thermal management, the XCIENT has the potential to replicate the operational utility of a diesel truck without the environmental cost.
+
+The participants of Run on Less – Messy Middle confirm FCEVs have the potential to successfully navigate today’s Messy Middle. Data from Pilot Travel Centers and Penske Logistics suggest that these vehicles, when ultimately optimized for North America use, can handle the rigorous demands of long-haul trucking — from the climbing grades of California to the heat and speed of Texas.
+
+The contrast between the two fleets — one leveraging regenerative braking in hills to achieve 8.089 mi/kg, the other maintaining steady-state cruise at 7.703 mi/kg — illustrates the versatility of the powertrain. Furthermore, the revelation of the hotel load efficiency, where the vehicles spent more than 80% of their time powering auxiliary systems without idling an engine, represents a massive, often overlooked operational and emissions benefit.
+
+Ultimately, these two units serve as hydrogen pioneers. They demonstrate when the vehicle technology is paired with a developing fuel supply chain — whether centralized like Pilot’s or modular like OneH2’s in the Penske truck — the result has the potential to be a viable, scalable, and zero-emission replacement for the heavy-duty diesel truck. The question is no longer if the technology works, but how fast the infrastructure and vehicles can mature to meet it.
+
+## Emissions Summary & Cross-Fleet Comparison
+
+Argonne National Laboratory’s GREET model was used to calculate well-to-wheel emissions.
+
+Emissions variations within a specific powertrain category are the result of differences in truck efficiency as the processes to source, refine, and transport fuels differ by geographic region.
+
+The highest emissions are produced by the diesel and hydrogen trucks. The diesel trucks are increasingly more energy efficient, yet they remain bound to their emissions by way of the internal combustion mechanism. The hydrogen trucks deliver clean road transportation, yet the upstream emissions profile for fossil-derived hydrogen prevents the fuel cell trucks from being low emission. While hydrogen fuel cells produce no tailpipe carbon emissions, the overall emissions profiles are still quite high. Because the hydrogen is produced via the SMR of fossil-based natural gas, there still are considerable emissions in the well-to-pump portion of the fuel life cycle. Green hydrogen, produced via renewable sources, would result in lower net emissions, but none of the hydrogen used in the Run was green hydrogen.
+
+The 50% RD - Phoenix, AZ truck experienced some emissions reductions from using 50% renewable diesel sourced from tallow, but because half of its fuel is still fossil diesel, overall emissions remain high compared to other trucks in the Run. Notably, however, the BD - Topeka, KS truck has very low net emissions. Because it primarily uses biodiesel sourced from soybeans, the upstream emissions are negative, countering some of the on-road combustion emissions.
+
+Like the hydrogen trucks, the electric trucks also have no tailpipe emissions. Their carbon emissions result from the upstream processes associated with electricity generation. Electric - Colton, CA, Electric - Rialto, CA, and Electric - Stockton, CA results assume California grid intensities. Roughly two-thirds of the state’s electricity is now generated from renewable and zero-emissions sources, but the remaining generation accounts for the non-zero upstream emissions of these truck. The Electric - Phoenix, AZ result assumes a grid intensity comparable to the Western US grid. Because many states in this region have higher amounts of electricity generated from sources such as coal and natural gas compared to
+
+> “UPS is very committed to be a sustainable corporate partner. We want to see a 50% reduction in CO2 emissions coming out of our small package operations here in the US. Along with that, we want all of our US operations to be 100% fueled by renewable energy. By 2050, our goal is to be carbon neutral.”
+> 
+> **– Nate Branch, Director of Transportation, UPS**
 
 <!-- page: 21 -->
 Executive Summary (continued).
@@ -102,13 +269,86 @@ Executive Summary (continued).
 > Notes: Legend indicates colors for Landfill NG, Fossil NG, Fossil Diesel, Biodiesel, 50% Renewable Diesel, Hydrogen, Electric.
 
 <!-- page: 22 -->
-Executive Summary (continued).
+
+## Comparative Analysis: Navigating the Messy Middle
+
+As fleet operators evaluate their options for decarbonization, they are faced with a matrix of choices: clean diesel, fossil diesel, RNG, BEV, and FCEV. Each has a distinct health impact profile when analyzed from a lifecycle perspective.
+
+RNG represents a unique opportunity to decouple heavy-duty trucking from the challenges of diesel. RNG is chemically identical to fossil methane but is derived from biogenic sources like dairy manure, landfills, and wastewater treatment plants. From a criteria pollutant standpoint, modern natural gas engines are inherently cleaner than diesel. They use spark ignition and stoichiometric combustion, which produces significantly less NOx than the compression-ignition diesel cycle — often 90% below current EPA standards. Furthermore, because they do not rely on high-pressure injection of liquid fuel, they produce virtually zero PM.
+
+The battery-electric truck is the gold standard for local health. With zero tailpipe emissions, a BEV eliminates street-level NOx, PM, and VOCs entirely. In a 31-county study, replacing the legacy diesel fleet with BEVs yielded the highest theoretical health savings, valued at approximately $34.4 billion over a 15-year period. However, the well-to-wheel reality adds nuance. Run on Less BEV fleets demonstrate, while the trucks are clean, the grid which fueled their charging activity varies in upstream emission output.
+
+FCEVs, Hydrogen - Lancaster, TX and Hydrogen - Rialto, CA, offer a middle ground. Like BEVs, they have zero tailpipe emissions (emitting only water vapor). Their health impact is entirely determined by the production method of the hydrogen.
+
+If hydrogen is made from natural gas without carbon capture, the upstream criteria pollutants (from the SMR plants) and GHG emissions are significant, offering little advantage over diesel on a lifecycle basis.
+
+If hydrogen is produced via renewables, FCEVs offer the same zero-emission health profile as BEVs but with the range and fueling speed benefit of diesel.
+
+## Key Findings
+
+The study team identified key findings impacting the transition of the North American heavy-duty trucking industry. See Figure ES6.
+
+1.  **Fuel/Energy Origin Outweigh Engine/Powertrain Technology:** The carbon footprint of a truck is determined more by the origin of the fuel molecule than the metal of the engine block. For example, RNG derived from dairy waste has the potential to make a vehicle carbon-negative, regardless of the internal combustion engine’s inherent inefficiency. A BEV can only be as clean as the grid that charges it. BEV operational carbon reductions can range from 62% to more than 99% depending on whether the truck is charged on a fossil-heavy grid or a clean, nuclear/hydro-backed grid, like Northern California. California’s grid puts BEVs on par with RNG and biodiesel today.
+2.  **Alternative Fuels Achieve Diesel-Like Performance:** The era of yesterday’s underpowered alternative energy truck is over. The latest 15-liter natural gas engines successfully powered 140,000-lb. loads in Canadian conditions and maintained highway speeds with triple trailers across US highways, proving they can handle the most demanding heavy-haul applications. This expanded powertrain capability brings a new reality to decarbonizing heavy haul/long distance route segments. Renewable natural gas, renewable diesel, and biodiesel are positioned to significantly reduce emissions within these segments.
+3.  **Decarbonization as a Public Health Need:** The health impact from freight emissions are large and unevenly distributed. Fossil fuel emissions (diesel and coal) cost the US economy between $100 billion and $1 trillion annually in health damages, according
+
+> “With sustainability you are leaving a better future for those in the next generation. It makes you feel good that you’re stepping in the right direction in terms of being greener. Aside from the new technology coming in, it makes you feel like we’re trying to make the world a little better place too.”
+> 
+> **– Kevin Proberts, LD&T Sr. Resource/Fleet, Frito-Lay**
 
 <!-- page: 23 -->
-Executive Summary (continued).
+
+EXECUTIVE SUMMARY – FROM SOURCE TO HIGHWAY: THE MESSY MIDDLE EMISSIONS REPORT
+
+to the US Congress’ Joint Economic Committee. Reducing emissions in populated freight corridors leads to significant reductions in negative health outcomes and healthcare cost expenditures. A transition of the oldest diesel trucks in major cities to any modern alternative (RNG, BEV, or FCEV) would yield immediate, high-value health returns.
+
+4. **The Driver Impact:** Drivers have as significant an impact on fuel economy and emissions reductions as do the truck technologies. Well-driven trucks on predictable, well-known routes where operations are optimized to avoid congestion and delays can achieve significantly better performance with all fuel types.
+
+5. **Fleets Should Include Emissions Considerations in their Decisions:** As fleets look to the many options available when considering their next truck purchases, it is important to include emissions considerations along with operational and total cost of ownership in decision making.
+
+> **Figure ES6 — EMISSIONS REPORT KEY FINDINGS**
+> Type: infographic
+> Series: Messy Middle Emissions Report Key Findings
+> Values:
+> 1. Fuel/Energy Origin Outweigh Engine/Powertrain Technology: The carbon footprint of a truck is determined more by the origin of the fuel molecule than the metal of the engine block.
+> 2. Alternative Fuels Achieve Diesel-Like Performance: The era of yesterday's underpowered alternative energy truck is over.
+> 3. Decarbonization as a Public Health Imperative: The health impact from freight emissions are large and unevenly distributed.
+> 4. The Driver Impact: Drivers have as significant an impact on fuel economy and emissions reductions as do the truck technologies.
+> 5. Fleets Should Include Emissions Considerations in Their Decisions: it is important for fleets to include emissions considerations along with operational and total cost of ownership in decision-making.
+> Notes: RUN ON LESS MESSY MIDDLE by NACFE
+
+Visit www.RunOnLess.com to download this and other Run on Less reports
 
 <!-- page: 24 -->
-1 INTRODUCTION
+
+From Source to Highway: The Messy Middle Emissions Report
+
+# 1 INTRODUCTION
+
+The North American Council for Freight Efficiency’s (NACFE) 2026 report on vehicle emissions stems from a yearlong effort of in-depth research, industry workshops, and fleet interviews, culminating in September 2025 with Run on Less – Messy Middle, an on-highway demonstration of 14 vehicles with varied powertrain solutions operating in real-world trucking scenarios.
+
+The Messy Middle refers to the transitional phase today in trucking where multiple energy sources and powertrain technologies coexist, replacing traditional fossil diesel engines. Fossil diesel describes the fuel derived from petroleum sources which historically has powered most trucks. By defining these terms at the outset, we aim to ensure all readers — regardless of their familiarity with industry jargon — understand the context and significance of this transition.
+
+Each section of the report can be read on its own or considered together as part of a larger comprehensive review on emissions and a summary of the 13 fleets and 14 trucks participating in NACFE’s Run on Less – Messy Middle.
+
+Today, a vast diversity of vehicle technology choices exist. There is also great diversity within our industry knowledge base regarding emission facts and powertrain considerations. However, everyone benefits from a deeper understanding of transportation emissions and the connected family of health, economic, and environmental consequences. Some readers may be well-versed in the complex science and engineering of vehicle emissions, while others will provide an important and meaningful contribution to industry outcomes, doing so without specialized education. This report is written for the benefit of all readers and industry stakeholders.
+
+In 2024, an estimated 8.4 million people in the US earned their living working in trucking and logistics — fields rich in varied backgrounds, education, and perspectives — yet everyone has the power to make work-related choices impacting the economics of transportation and the health of the people and planet [1].
+
+We start at the very beginning. What are emissions?
+
+At the basic level, emissions are defined as, “the act of sending out or discharging something.” In this report and in the context of environmental science, emissions refer to gas and particles released into the air from various sources.
+
+Transportation emissions are generally categorized into two main groups.
+1. **Greenhouse Gases (GHGs):** Gases that trap heat in the atmosphere and contribute to global warming. The most common are carbon dioxide (CO2) and methane (CH4).
+2. **Criteria Emissions:** Also known as air pollutants. These are substances harmful to human health or the immediate environment, such as nitrogen oxides (NOx), sulfur oxides (SOx), and particulate matter (PM).
+
+Three primary sources contribute to these two categories of emissions.
+1. **Tailpipe Emissions:** Exhaust from transportation vehicles.
+2. **Industrial Emissions:** Smoke and byproducts from factories and power plants.
+3. **Fugitive Emissions:** Unintentional leaks from pressurized equipment (like a gas pipe leak), emissions produced by forest fire, etc.
+
+July 16, 2026 | Page 24
 
 <!-- page: 25 -->
 2 SCOPE
@@ -123,19 +363,87 @@ Executive Summary (continued).
 Figure 1: North American heavy-duty vehicle population [3] [4] [5]
 
 <!-- page: 26 -->
-3 NACFE'S MISSION
 
-4 REPORT METHODOLOGY
+From Source to Highway: The Messy Middle Emissions Report
+
+* **Well-to-Tank (WTT):** Upstream emissions from energy production, feedstock agriculture, and fuel distribution.
+* **Tank-to-Wheel (TTW):** Operational emissions produced during vehicle use.
+* **Emissions Species:** The scope covers GHGs, primarily CO2 and CH4, and criteria pollutants such as NOx, SOx, and PM.
+
+The report focuses on the North American heavy-duty vehicle population (US and Canada), with a focus on Class 8 trucks operating in line-haul or long regional haul applications. Participating fleets — including national carriers like UPS, Schneider, Frito-Lay, and Mesilla Valley Transportation — demonstrated these technologies across varied topographies ranging from the coastal plains to the Rocky Mountains and the high deserts of the Southwest.
+
+The report also assesses the technical and practical implications of these technologies through three primary lenses.
+1. **Human Health:** Evaluating the "silent pandemic" of respiratory and cardiovascular disease caused by fossil fuel emissions, including an economic valuation of health damages estimated at between $100 billion and $1 trillion annually in the US [6].
+2. **Economic Valuation:** Analyzing the cost of inaction, the macroeconomic impacts of climate change, and the social cost of carbon.
+3. **Environmental Stewardship:** Examining the correlation between fossil fuel reliance and global temperature rise, the trajectory of future climate change, and the urgency of decarbonization.
+
+# 3 NACFE’S MISSION
+
+NACFE’s overriding principle is to provide an unbiased perspective while reporting on technologies. NACFE recognizes that it also has vested interests and an agenda. NACFE’s mission is to improve the efficiency of North American goods movement. NACFE pursues this goal in two ways: By improving the quality of the information flow and by highlighting successful adoption of technologies. NACFE’s Confidence Reports assist in information flow, while the Run on Less demonstrations and Fleet Fuel Studies highlight adoption success and provide benchmarks for fleets.
+
+NACFE also recognizes that emerging and future technologies require an unbiased review to help fleets consider deploying them and for manufacturers to learn and adapt their products and solutions to better meet fleets’ needs. To that end, NACFE started publishing Guidance Reports on emerging and future technologies. As of mid-2025, NACFE has published 11 Guidance Reports on electric and hydrogen fuel cell trucks.
+
+NACFE shares its research free of charge to the industry, conducting and participating in information-sharing events including workshops, panel discussions, and conferences.
+
+# 4 REPORT METHODOLOGY
+
+This report is the culmination of a year-long research initiative designed to provide an unbiased technical perspective on the trucking industry’s transition to sustainable energy. The methodology integrates industry expertise with real-world performance data and rigorous environmental modeling.
+
+July 16, 2026 | Page 26
 
 <!-- page: 27 -->
-Report Methodology (continued).
+
+From Source to Highway: The Messy Middle Emissions Report
+
+1. **Data Foundation:** The primary vehicle operational data was gathered during the September 2025 Run on Less – Messy Middle demonstration.
+    * **Demonstration Scope:** 14 vehicles across 13 distinct fleets were monitored over an 18-day period beginning September 8, 2025.
+    * **Real-World Parameters:** Vehicles operated in actual commercial duty cycles, hauling real freight across diverse North American topographies and climates to ensure the data reflected standard industry challenges.
+    * **Telematics:** Performance data for all participants was collected and analyzed via Geotab telematics systems.
+
+2. **Environmental Accounting:** The report rejects simple tailpipe analysis in favor of a comprehensive well-to-wheel perspective.
+    * **Well-to-Tank (WTT):** Includes emissions generated or avoided during energy extraction, refining, agriculture (for biofuels), and distribution.
+    * **Tank-to-Wheel (TTW):** Covers operational emissions produced during vehicle use.
+    * **GREET Modeling:** Carbon intensity and GHG emissions were calculated using Argonne National Laboratory’s GREET model (Greenhouse Gases, Regulated Emissions and Energy Use in Transportation) [7]. The GREET model is recognized as the industry's gold standard for life cycle assessment (LCA). GREET considers a full WTW perspective of emission analysis, accounting for the following.
+        * Feedstock Stage: Harvesting, mining, and land-use changes.
+        * Fuel/Energy Stage: Refining, processing, and distribution (the well-to-pump phase).
+        * Vehicle Operations: Efficiency and emissions during actual use (the tank-to-wheels phase).
+
+> "As we look at the communities we operate in, we want to make sure we are being good stewards. We're not noisy, we're not reckless, and we certainly are reducing our carbon footprint. And most of our clientele expect us to reduce our carbon footprint."
+> — Phil Rivard, VP Distribution Services, Kleysen Group
+
+3. **Health Impact Quantification:** To move beyond atmospheric science into human consequences, the report leverages the US Environmental Protection Agency’s (EPA) COBRA model (CO-Benefits Risk Assessment). COBRA uses a sophisticated atmospheric model to translate changes in particulate matter (PM2.5) and its precursors (SO2, NOx, NH3, and Volatile Organic Compounds) into health outcomes. It specifically measures the following.
+
+July 16, 2026 | Page 27
 
 <!-- page: 28 -->
-Report Methodology (continued).
 
-5 CONSIDERING WHY EMISSIONS MATTER
+From Source to Highway: The Messy Middle Emissions Report
 
-5.1 A Contrasting Story of Progress & Efficiency
+* **Health Incidences:** Estimates reductions in premature mortality, hospitalizations for heart and lung issues, asthma attacks, and lost workdays.
+* **Economic Value:** Converts those health outcomes into a dollar value, allowing for a benefit-cost analysis (BCA).
+* **Geographic Mapping:** Provides results at the county, state, or national level to show where health improvements will be most concentrated.
+
+4. **Regional Sensitivity & Grid Analysis:** The methodology accounts for the high degree of variability in North American energy sourcing.
+    * **Grid Intensity:** BEV emissions were calculated on the specific generation mix of the regional grid (e.g., the low-carbon California grid vs. the fossil-heavy Western US grid), intersecting with electric trucks operating in Run on Less – Messy Middle.
+    * **Fuel Feedstocks:** Modeling used specific feedstock origins, such as soybeans for biodiesel and tallow for renewable diesel, to determine accurate biogenic carbon loops.
+
+5. **Analysis Boundaries & Constraints:** The report focuses on emission analysis related to the activities of over-the-road transport and its connected energy supply chain.
+    * **Infrastructure Exclusion:** While energy for fuel refining and transport is included, emissions associated with the physical construction of vehicle manufacturing plants and fueling infrastructure (pipelines, power plants, chargers) were not considered in this specific analysis.
+    * **Baseline Comparisons:** Results were benchmarked against a standard Class 8 diesel truck achieving 6.5 MPG to provide a consistent reference point for avoided emissions.
+
+# 5 CONSIDERING WHY EMISSIONS MATTER
+
+Understanding why emissions matter requires an examination of how various pollutants interact with both human biology and the earth’s atmosphere. For decades, the focus of public debate was primarily on greenhouse gases like CO2 and their long-term impact on the climate. While these are critical, they represent only one part of the challenge. The combustion of fossil fuels also produces criteria pollutants, such as NOx and fine PM, which have immediate and localized effects on the health of people living near major roads and power plants.
+
+We must address emissions because of the direct and often invisible harm that chemical byproducts of combustion have on human health. When fossil fuels like coal, natural gas, or diesel are burned, they do not simply disappear; they are transformed into a mixture of gases and solid particles, potentially inhaled by anyone in their vicinity.
+
+## 5.1 A Contrasting Story of Progress & Efficiency
+
+While the challenges are significant, the trucking industry has a strong track record of improving its performance when faced with new regulations and economic pressure. Over the last 30 years, industry and regulators have made a massive effort to clean up truck engines and make them more fuel efficient.
+
+Since the 1990s, the amount of NOx and soot released by a single truck has plummeted. See Figure 2. Using
+
+July 16, 2026 | Page 28
 
 <!-- page: 29 -->
 Figure 2: Heavy-duty emissions reductions [8]
@@ -164,32 +472,128 @@ Figure 3: Industry progress on MPGs
 > Notes: NACFE FFS Efficiency
 
 <!-- page: 31 -->
-5.2 The Harm of Fine Particulate Matter
 
-5.3 Nitrogen Oxides & the Formation of Smog
+From Source to Highway: The Messy Middle Emissions Report
+
+## 5.2 The Harm of Fine Particulate Matter
+
+The most concerning of these combustion byproducts is fine particulate matter, referred to as PM2.5. These particles are defined by their size, which is less than 2.5 micrometers in diameter — roughly 30 times smaller than the thickness of a human hair. Because they are so small, they are not filtered out by the body’s natural defenses in the nose or throat. Instead, they travel deep into the lungs, reaching the tiny air sacs where oxygen enters the blood. Once there, these particles can cross directly into the bloodstream, where they cause inflammation throughout the body.
+
+Diesel particulate matter consists of a solid core of carbon, often called soot, which acts like a sponge, soaking up toxic chemicals, heavy metals, and carcinogens. When these soot particles enter the bloodstream, they deliver this toxicity directly to internal organs, a process that has been linked to a wide range of health problems, including asthma, decreased lung function, heart attacks, and premature death. The International Agency for Research on Cancer has officially classified diesel exhaust as a known human carcinogen, placing it in the same category as high-risk substances like asbestos and tobacco smoke [275].
+
+## 5.3 Nitrogen Oxides & the Formation of Smog
+
+Another concern for the trucking and power sectors is the production of NOx. These gases form during high-temperature combustion when nitrogen and oxygen in the air react with each other.
+
+NOx causes inflammation in the airways, making it harder for people with respiratory conditions like asthma to breathe. More significantly, NOx is a primary ingredient in the formation of ground-level ozone, commonly known as smog. When NOx reacts with other chemicals in the presence of sunlight, it creates ozone. When ozone is inhaled, it directly irritates and inflames the lining of the airways. Long-term exposure can lead to permanent scarring of lung tissue and is a major cause of death from respiratory failure.
+
+Heavy-duty trucks operate at street level, directly within the breathing zone of the public. Trucks release pollutants where people live, work, and go to school. This is particularly evident in urban centers near major ports, rail yards, and warehouse districts. These infrastructure nodes are overwhelmingly located in or near low-income neighborhoods.
+
+Research using satellite data has shown that people living in low-income neighborhoods are exposed to significantly higher levels of NO2 compared to those in wealthier areas. In some major US cities, this disparity reaches 28%, which means the air sampled in low-income neighborhoods had a concentration of NO2 28% higher than higher income neighborhoods. For example, in neighborhoods like the South Bronx or those surrounding the Port of Newark, childhood asthma rates are as high as one in four children — nearly four times the national average.
+
+A major reason these hotspots persist is the long lifespan of heavy-duty diesel trucks. A typical Class 8 truck is built to last for a million miles or more. This durability means that some of the trucks built before modern emissions standards were implemented are still on the road today. These older vehicles, known as the legacy fleet, are much more polluting than new models.
+
+As these diesel trucks age, they often move from long-haul routes into local drayage work. Because older trucks are cheaper to acquire and maintain — often because they lack complex exhaust cleaning systems — they congregate in the very communities already struggling with poor air quality.
+
+July 16, 2026 | Page 31
 
 <!-- page: 32 -->
-5.4 The Integrated Impact of the Power Grid
 
-5.5 Natural Gas & Methane Leakage
+From Source to Highway: The Messy Middle Emissions Report
 
-5.6 Science vs. Politics & Policy
+## 5.4 The Integrated Impact of the Power Grid
+
+While the focus of transport decarbonization is often on the vehicle's tailpipe, a complete understanding of emissions requires looking at energy sources. This is known as a well-to-tank or well-to-plug perspective. For electric vehicles, emissions are not necessarily eliminated, rather they are moved from the road to the power plant.
+
+Coal-fired power plants remain one of the most significant sources of SO2 and PM in North America. Unlike trucks, coal plants often use tall stacks to disperse their emissions high into the air. While this helps the plant meet local air quality rules, it creates a transboundary problem where the pollution travels hundreds of miles across state and national borders. It is estimated that nearly 98% of the health damage caused by a coal plant happens in a different county than where the plant is located. For instance, emissions from the Ohio River Valley frequently blow eastward, contributing to unhealthy air in New York and Maryland.
+
+## 5.5 Natural Gas & Methane Leakage
+
+Natural gas often is described as a more environmentally friendly fuel because it burns cleaner than coal and produces less CO2 during combustion. However, natural gas (CH4 or methane), is a greenhouse gas far more impactful on climate change than CO2 in the short term. Methane slip or leakage occurs at every stage of the process, from the well where it is drilled to the pipes that carry it to a power plant, or to a truck.
+
+If the total amount of methane that leaks into the air exceeds roughly 3.2%, the climate benefit of using natural gas instead of coal for electric power generation is completely lost, because methane is more than 80 times more effective at trapping heat than CO2 over a 20-year period. Therefore, while a natural gas truck might be better for local air quality, its total impact on the planet depends entirely on how well the industry controls leaks.
+
+## 5.6 Science vs. Politics & Policy
+
+Politics and policy may change their course direction quickly, priorities adjust, regulations alter, however the consequences of air pollution endure, unaffected by our ignorance or inattention to the matter. Emissions are a non-subjective fact of health and science. Fully separated from bias and opinion, we should care deeply about emissions. Earth has been set on a path of temperature escalation, an outcome that, without effective intervention, will breach tipping points — critical thresholds soon surpassed where changes in climate become irreversible.
+
+Scientists are concerned about several major systems that could collapse if the world continues to warm. This includes the melting of massive ice sheets in Antarctica, which would cause sea levels to rise and drown major cities and shipping ports. Another risk is the weakening of the ocean currents that regulate weather in the North Atlantic, which could lead to widespread crop failures.
+
+Researchers have identified four major risks, sometimes called the Four Horsemen of the climate endgame: famine, extreme weather, conflict over resources, and the spread of new diseases. These risks are why the transition in the trucking and energy sectors is so urgent. It is not just about cleaner air or saving money on fuel; it is about ensuring that the world remains a stable and safe place for people to live.
+
+July 16, 2026 | Page 32
 
 <!-- page: 33 -->
-5.7 The Path Forward
 
-6 EMISSIONS 101
+From Source to Highway: The Messy Middle Emissions Report
+
+## 5.7 The Path Forward
+
+The evidence from health science, climate research, and economics is conclusive. We can no longer afford to ignore the impact of truck and power plant emissions. The Messy Middle transition is both urgent and necessary.
+
+Decarbonizing the logistics sector is a defining challenge of our time. By understanding the why behind this effort — from the microscopic particulates that harm a child's lungs to the global systems that support our way of life — we can navigate this transition and build a transportation system that supports both a healthy economy and a healthy planet.
+
+# 6 EMISSIONS 101
+
+Vehicle emissions are an exceptionally broad and complex subject when it comes to understanding the contribution North American freight movement has on the environment and the people who inhabit it. Environmental and health effects result from the operation of vehicles, their production, the production of fuel, and the disposal of materials after their use. In addition, the transportation industry faces major changes in freight movement as we examine the Messy Middle and the different means of vehicle propulsion which are now available or will be available soon.
+
+Run on Less – Messy Middle demonstrated that the business of moving goods can be successfully accomplished by a variety of means. This includes vehicle propulsion from various energy derivatives, including fossil diesel, renewable diesel, biodiesel, electricity, fossil (conventional) natural gas, renewable natural gas, and hydrogen. From an emissions standpoint, each fuel option has different characteristics.
+
+Furthermore, the environmental footprint of a heavy-duty vehicle can no longer be assessed solely by the composition of gases exiting its tailpipe. Instead, a comprehensive accounting requires a WTW perspective that integrates the WTT emissions generated during energy production and distribution with the TTW emissions produced during vehicle operation. For example, in the case of a BEV, the vehicle itself has very few emissions, however, emissions are transferred from the vehicle to the powerplant producing the electricity used to charge the batteries. If that source is mostly hydroelectric or nuclear, the vehicle has a very different emissions signature than if its electricity is produced by coal combustion.
+
+> "It's all about reducing the emissions as we go forward to our overall goal."
+> — Leon Plummer, Director of Fleet Decarbonization and Sustainability, PepsiCo
+
+July 16, 2026 | Page 33
 
 <!-- page: 34 -->
-6.1 The Industry Baseline: Diesel Internal Combustion
 
-6.1.1 Mechanisms of Criteria Pollutant Formation
+From Source to Highway: The Messy Middle Emissions Report
 
-Figure 5: Diesel Exhaust Pollutant Formation
-Image created with Napkin Ai
+## 6.1 The Industry Baseline: Diesel Internal Combustion
+
+Despite the rapid ascent of alternative fuels, the diesel internal combustion engine (ICE) remains the backbone of North American freight movement, powering nearly all Class 8 trucks. The emissions profile of a diesel engine is dictated by the physics of compression ignition — a process that inherently generates specific criteria pollutants alongside greenhouse gases.
+
+### 6.1.1 Mechanisms of Criteria Pollutant Formation
+
+The combustion event in a diesel engine is a violent, high-pressure sequence that occurs in milliseconds. Within this brief window, the extreme conditions facilitate the formation of two primary categories of regulated criteria pollutants: NOx and PM. Figure 5 illustrates the pollutant pathway that results during diesel combustion.
+
+> **Figure 5 — Diesel Exhaust Pollutant Formation**
+> Type: schematic diagram
+> Series: Diesel Exhaust Pollutant Formation
+> Values: 
+> - Nitrogen Oxides (NOx): Nitrogen and oxygen react at high temperatures.
+> - Particulate Matter (PM): Insufficient oxygen to fully oxidize the hydrocarbon molecules.
+> - Volatile Organic Compounds (VOCs), Hydrocarbons, CO: Incomplete combustion near cooler walls.
+> Notes: Image created with Napkin Ai
+
+**NOx is the thermal penalty of efficiency:** NOx, a collective term for nitric oxide (NO) and nitrogen dioxide (NO2), is not a product of the fuel itself but rather a byproduct of the air used to burn it. In the diesel combustion process, air is compressed until it reaches temperatures sufficient to auto-ignite the injected fuel. When these localized combustion temperatures exceed approximately 2,700°F (1,500°C) and peak above 5,000°F, the stable diatomic nitrogen (N2) and oxygen (O2) molecules present in the intake air dissociate. These dissociated atoms can recombine to form NO and NO2.
+
+July 16, 2026 | Page 34
 
 <!-- page: 35 -->
-6.1.2 The Origin of Greenhouse Gas
+
+From Source to Highway: The Messy Middle Emissions Report
+
+This phenomenon, known as the thermal NOx mechanism, presents a fundamental engineering paradox: the high compression ratios and temperatures that make diesel engines thermodynamically efficient are the very conditions that maximize NOx production. Historically, engine designers have faced a trade-off, tuning an engine for maximum fuel economy (and thus lower CO2) inadvertently spikes NOx emissions.
+
+To mitigate this, modern engines employ exhaust gas recirculation (EGR), introduced widely in late 2002. EGR recirculates a portion of the oxygen-depleted exhaust gas back into the intake manifold. This dilutes the oxygen concentration in the cylinder and increases the specific heat capacity of the charge, thereby lowering peak combustion temperatures and inhibiting NOx formation at the source. Further reduction is achieved post-combustion via selective catalytic reduction (SCR) systems (standard since 2010), which inject a urea-based fluid (diesel exhaust fluid) to chemically convert NOx back into harmless nitrogen and water.
+
+**PM is the product of incomplete oxidation:** While NOx is a product of heat, PM is a product of chemistry and cooling. PM formation occurs in fuel-rich regions of the combustion chamber where there is insufficient oxygen to fully oxidize the hydrocarbon fuel molecules. As the piston descends during the expansion stroke and temperatures drop, these unburned or partially burned carbon chains agglomerate to form solid soot particles. These elemental carbon cores can absorb other compounds, including unburned hydrocarbons, sulfates from fuel sulfur, and ash from lubricating oil.
+
+The regulatory focus on PM specifically targets PM10 (particles 10 microns or smaller) and PM2.5 (2.5 microns or smaller) because of their respiratory hazards. To control these emissions, the industry relies on precise high-pressure fuel injection to atomize fuel and minimize rich pockets, along with DPF systems introduced in 2007. These ceramic filters physically trap soot, removing more than 99% of the mass. The trapped soot must be periodically oxidized (regenerated) into CO2, a process that occurs passively during high-load operation or actively via fuel injection into the exhaust stream to raise temperatures.
+
+**Other criteria pollutants:** Diesel combustion also produces Volatile Organic Compounds (VOCs), also known as hydrocarbons (HC), and carbon monoxide (CO). These result from incomplete combustion, typically occurring near the cool cylinder walls or during low-load operations where temperatures are insufficient to complete the oxidation reactions. While regulated, these pollutants are generally easier for modern diesel engines to control compared to NOx and PM.
+
+### 6.1.2 The Origin of Greenhouse Gas
+
+Unlike criteria pollutants, which are signs of combustion inefficiency, CO2 is the inevitable result of perfect hydrocarbon combustion. The carbon atoms in the diesel fuel bond with oxygen from the air to release energy. This chemical stoichiometry dictates that burning one gallon of diesel fuel, which weighs roughly 7 lbs., produces approximately 22.4 lbs. of CO2. With the US consuming upwards of 40 billion gallons of diesel annually, the aggregate output is substantial. Because CO2 production is directly proportional to fuel consumption, reductions in this category have historically been achieved solely through improvements in vehicle fuel economy — for example, improved aerodynamics, low rolling resistance tires, and better thermal efficiency. Figure 6 illustrates the distribution of GHG by gas category.
+
+***
+
+July 16, 2026
+NACFE (NORTH AMERICAN COUNCIL FOR FREIGHT EFFICIENCY)
+Page 35
 
 <!-- page: 36 -->
 Figure 6: US EPA GHG distribution [8]

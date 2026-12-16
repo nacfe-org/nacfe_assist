@@ -1152,14 +1152,30 @@ NACFE
 52
 
 <!-- page: 53 -->
+
 Electric Trucks Have Arrived: The Use Case For Terminal Tractors
 
-## 13 Appendix B – Lessons Learned
+# 13 APPENDIX B – LESSONS LEARNED
+
+> **Figure — LESSONS LEARNED: What NACFE learned while conducting Run on Less – Electric**
+> Type: Infographic
+> Axes: None
+> Series: None
+> Values: None
+> Notes:
+> - **ELECTRIC TERMINAL TRACTORS:** For more detailed information on these lessons learned, click [here](http://example.com).
+> - The terminal tractor market segment is the best way to learn about BEVs.
+> - Simple designs and avoiding emissions requirements is sparking development of electric terminal tractors.
+> - Electric terminal tractors are a good fit for firms already using electrified materials handling equipment.
+> - Track and verify the costs of battery electric terminal tractors to manage TCO.
+> - Battery electric terminal tractors can be used inside warehouses not just outside in yards.
+> - Electric terminal tractors provide more uptime and simplify operations.
+> - Battery electric terminal tractors can be a very visible sustainability first step.
+> - Banner text: RUN ON LESS ELECTRIC | LESSONS LEARNED: What NACFE learned while conducting Run on Less – Electric | NACFE NORTH AMERICAN COUNCIL FOR FREIGHT EFFICIENCY
 
 Download the Terminal Tractors Lessons Learned Graphic here.
 
-March 6, 2022
-NACFE
+March 6, 2022  
 53
 
 <!-- page: 54 -->

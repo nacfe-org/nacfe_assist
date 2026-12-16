@@ -1,5 +1,17 @@
 <!-- page: 1 -->
-Cover page: Title "CONFIDENCE REPORT: Two-Truck Platooning", abstract, publisher information, and logos.
+
+# CONFIDENCE REPORT: Two-Truck Platooning
+
+### ABSTRACT
+This report documents the confidence that North American Class 8 trucking should have in the emerging technology of two-truck platooning. The study team engaged with the entire industry in generating the findings that are presented here. Thanks to all of those who contributed to this important work.
+
+Trucking Efficiency is a joint effort between NACFE and Carbon War Room to double the freight efficiency of North American goods movement through the elimination of market barriers to information, demand and supply.
+
+***
+
+© 2016 North American Council for Freight Efficiency. All rights reserved.
+
+The contents of this document are provided for informational purposes only and do not constitute an endorsement of any product, service, industry practice, service provider, manufacturer, or manufacturing process. Nothing contained herein is intended to constitute legal, tax, or accounting advice, and NACFE assumes no liability for use of the report contents. No portion of this report or accompanying materials may be copied, reproduced, or distributed in any manner without express attribution to the North American Council for Freight Efficiency.
 
 <!-- page: 2 -->
 Acknowledgements and 2016 NACFE Fiscal Supporters.
@@ -11,7 +23,22 @@ Table of Contents (part 1).
 Table of Contents (part 2).
 
 <!-- page: 5 -->
-Executive Summary (page 5).
+
+# Executive Summary
+
+The fuel costs faced by the tractor-trailer industry have been swiftly and steadily rising over the past decade. In 2014, diesel fuel costs were $0.58 per mile, costing the industry as much per annum as the costs of drivers' wages and benefits combined. Despite recent fuel cost decreases, all indications are that fuel price volatility will continue, forcing the industry to find solutions that increase its fuel efficiency in order to stay profitable. Additionally, the U.S. EPA and NHTSA have finalized the details of the Greenhouse Gas Phase 2 regulations requiring tractor, trailer, and engine OEMs to offer and produce more fuel-efficient equipment.
+
+Fortunately, myriads of technologies that can cost-effectively improve the fuel efficiency of Class 8 trucks are currently available on the market today. Unfortunately, multiple barriers have prevented industry-wide adoption of these technologies, including a lack of data about the true performance gains these technologies offer, and a lack of confidence in the performance-testing data that does publicly exist today. To overcome those barriers and facilitate the industry's evaluation and adoption of the most promising fuel efficiency technologies, the North American Council for Freight Efficiency (NACFE) partnered with Carbon War Room (CWR) to form Trucking Efficiency. The work of Trucking Efficiency has begun by producing a series of Confidence Reports, of which this report on two-truck platooning is the fourteenth.
+
+However, this report represents the first in a subset of reports to be published on emerging technologies. Widespread innovation and technological advances are seeing the emergence of technologies and practices that could affect decisive opportunities across the transportation industry. As novel concepts, new applications, and innovative modes of behavior reach the market, fleets and manufacturers need information on their benefits, challenges, and risks so that everyone can profit in this evolving landscape. NACFE will lead this effort, with plans to publish Confidence Reports on technologies such as variable engine accessories, waste heat recovery, powertrain electrification, and others.
+
+### Methodology
+This report's findings were generated through desk research, conversations at a variety of trucking industry events around the country, and dozens of structured interviews with fleet managers, OEMs, and component technology vendors, primary research active in the North American market.
+
+This report represents the first Confidence Report offered in which the Trucking Efficiency team reviewed a product not yet widely available in the marketplace. As platooning is an emerging technology, key aspects of product deployment, the team used its full spectrum approach to understanding the performance topic: derived data in combination with direct testing inside the trucking industry becomes available. Thus, this publication does not represent explicit claims for performance of equipment, but rather what the industry perceived the benefits and challenges of the new technology will be.
+
+> "TWO-TRUCK PLATOONING IS SHOWING REAL PROMISE AS A FUEL-SAVING TECHNOLOGY, EVEN WHEN CONSIDERING THE ACTUAL PERFORMANCE IN REAL-WORLD USE."
+> Mike Roeth, Operation Lead, Trucking Efficiency and Executive Director, NACFE
 
 <!-- page: 6 -->
 Executive Summary (continued).
@@ -34,16 +61,112 @@ Executive Summary (continued).
 > Notes: Automated Technologies, Platooning, Assisted Driving, Fully Autonomous. IMAGES, LEFT TO RIGHT: RYDER, PELOTON, DAIMLER TRUCKS, UMEA INSTITUTE OF DESIGN
 
 <!-- page: 8 -->
-Executive Summary (continued).
+
+**Legislative efforts and public awareness**—Changes to traffic laws that reflect the impact this new technology will have on our highway transportation need to be considered on both the state and federal levels. OEMs and platooning technology developers are working with the American Trucking Association and state-level trucking associations to raise awareness about truck platooning and its potential fuel-saving benefits with lawmakers. On September 20, 2016, the U.S. Department of Transportation issued its Federal Automated Vehicle policy, which will facilitate technology research, testing, and implementation, including aspects of two-truck platooning.
+
+**Sharing fuel savings**—A concern is how competing fleets will compensate each other to maximize the benefits of fuel economy credits. Solutions range from a cloud-based "banking" system that would record overall platooning participation and allocate credits, to relying on the law of averages to even out penalties and benefits for fleets that regularly engage in platooning operations.
+
+**Reliability**—Reliability of platooning technology systems remains unknown, as there is little field history on these systems. This is critical because as platooning separation distances decrease, reaction times required for safe operation become too short for the human driver to be a viable back-up system. However, on-highway platooning research demonstrations will evolve into production systems and reliability will improve based on feedback from actual use.
+
+**Litigation**—Imbedded in operating costs is a need to address the potential impact of litigation. While a detailed discussion is beyond the scope of the Confidence Report, NACFE has identified key operating cost questions needing clarification for platooning to progress.
+
+### TECHNOLOGIES
+
+NACFE's focus with this report is on the potential for fuel economy improvement with near-term two-truck platooning that makes use of current production driver-assistance systems and emerging vehicle-to-vehicle (V2V) and vehicle-to-infrastructure (V2I) communication systems. These are real-world systems that fleets will be encountering in the next five years rather than futuristic visions.
+
+Required technology to enable platooning includes:
+
+* **Collision avoidance system:** The ability to safely brake the vehicle faster than human reaction times, and to sense surrounding traffic conditions.
+* **Adaptive cruise control:** A system for maintaining a set distance (or time) to a lead vehicle using a variety of methods such as laser and radar systems.
+* **MPG optimization systems:** Software, sensors, and hardware that can optimize individual vehicle fuel economy performance based on surrounding traffic and environmental conditions.
+* **Vehicle transmission of sensor data:** Ability to transmit collision avoidance and adaptive cruise information to other vehicles.
+* **Vehicle reception of sensor data from other vehicles:** Ability to receive and process the sensor data from other vehicles.
+* **Platooning software:** Software that makes use of the other vehicle's sensor data to adjust performance of your vehicle.
+* **Platoon MPG optimization software:** Software that allows two vehicles to perform even better by concurrently optimizing their individual performance knowing they are in a group.
+* **Enhanced platoon MPG optimization software:** Software that allows a group of vehicles to optimize performance as a group.
+
+Many of these systems are already being spec'd on North American tractor-trailers in large numbers, and purchasing trends indicate the "take rate" for these systems is growing. Equally important is NACFE's strong suspicion that many—if not all—of these safety systems will be mandated as standard equipment on all new Class 8 vehicles in the near future, as will V2V communication systems. Moreover, it is extremely likely that similar safety systems and V2V communication systems will be mandated for all new passenger cars and vehicles in the same general timeframe as well. Therefore, it is extremely likely that in the near future, Class 8 tractors will be sold as platooning capable "right out of the box," making it extremely easy for fleets to take advantage of platooning as a fuel-saving technique.
+
+> "SAFETY SYSTEMS ON THE TRUCK REACT MUCH, MUCH FASTER THAN A HUMAN DRIVER CAN."
+> Jack Roberts, NACFE Study Manager
 
 <!-- page: 9 -->
-Executive Summary (continued).
+
+### CONCLUSIONS AND RECOMMENDATIONS
+
+Given the current availability of information on two-truck platooning, the study team found:
+
+* The real-world fuel savings of two-truck platooning is likely to be a 4% average across the two trucks.
+* The bulk of the required technology is currently available and being purchased by many fleets.
+* Intervals of 40 to 50 ft. will likely have sufficient payback for early adopting fleets, and then shorter distances, with their higher fuel savings, can be implemented with product improvements.
+* Two-truck platooning is not fully autonomous/driverless trucking and it is actually being improperly grouped with that concept.
+* Driver stress will likely be less than perceived to date.
+* Platooning will accelerate the adoption of other technologies such as collision avoidance and adaptive cruise control.
+
+The recommendations for the industry to focus on and expedite the speed with which platooning is introduced and adopted include:
+
+* Evaluate the real-world fuel economy possible with platooning in a set of tests with real trucks on real routes with varying levels of truck and passenger car congestion.
+* Expedite standard communication protocols and security measures within the groups already working on them.
+* Expand OEM and fleet testing to ensure appropriate functionality and reliability of all system components.
+* Develop driver education to increase the understanding and performance of driving trucks in platoons.
+* Ensure all costs and benefits are monetized and improved in total cost of ownership and payback analyses.
+
+Over time, as both industry and general-public comfort levels concerning platooning rise, it is likely the scope and scale of platooning as an industry practice will grow and fleets will see the percentage of time trucks spend in platooning mode rise accordingly. Therefore, NACFE predicts that initial platooning operations in North America will be limited to intra-fleet activity until the industry has a better feel for how platooning works in the real world and concerns regarding data transmission between vehicles have been alleviated.
+
+### CONFIDENCE RATING
+
+For each of the Confidence Reports completed by Trucking Efficiency, the various technologies assessed therein are plotted on a matrix in terms of their expected payback in years compared to the confidence that the study team has in the available data on the performance of that technology—that is, not only how quickly fleets should enjoy a payback on their investment, but how certain Trucking Efficiency is in the assessment of that payback time. Technologies in the top right of the matrix have a short payback, usually thanks to their low upfront cost and, moreover, are found to have enough performance data that fleets can be highly confident in those short payback times, usually because the technology is more mature or otherwise has a more substantial track record of results.
+
+Trucking Efficiency is confident that the potential for fuel savings with platooning is strong, but it is likely that platooning opportunities in real-world fleet operations will initially be extremely limited. Early platooning adopters will be large, dedicated fleets with numerous trucks operating on a given stretch of highway. The potential for some fuel savings for regional and super-regional fleets pulling similarly enclosed trailers exists, but will likely not materialize until platooning becomes a widely accepted industry practice and opportunities for extra-fleet platooning become commonplace.
+
+Trucking Efficiency is always seeking to expand the data or case studies that we can provide to the industry. We invite you to share your own experiences with tractor aerodynamic technologies.
+
+IMAGE: MERITOR WABCO
 
 <!-- page: 10 -->
-Executive Summary (continued) - Confidence Matrix: Two-Truck Platooning.
+
+> **Figure ES3 — CONFIDENCE MATRIX: TWO-TRUCK PLATOONING**
+> Type: 3x3 matrix / confidence grid
+> Axes: Amount of Information Currently Available (Low, Medium, High) vs Payback in Years (1, 2, 3, 4)
+> Series: Two-Truck Platooning
+> Values:
+> - Payback 1 year / Low Info: Consider Testing
+> - Payback 1 year / Medium Info: Quickly Invest in Testing
+> - Payback 1 year / High Info: Adopt Technology
+> - Payback 2 years / Low Info: Consider Testing
+> - Payback 2 years / Medium Info: Invest in Testing
+> - Payback 2 years / High Info: Invest in Technology
+> - Payback 3-4 years / Low Info: Work with Manufacturer
+> - Payback 3-4 years / Medium Info: Consider Testing
+> - Payback 3-4 years / High Info: Wait for Next Generation Products
+> - Two-Truck Platooning position: Plotted at Payback ~1.8-2.3 years, Medium information available (overlapping boundary between Low-Medium Info and Payback 1.7-2.3 years).
+> Notes: Matrix categorizes technology deployment confidence versus expected financial payback.
 
 <!-- page: 11 -->
-Executive Summary (continued) - Trucking Efficiency and Carbon War Room descriptions.
+
+### TRUCKING EFFICIENCY
+
+Trucking Efficiency is a joint effort between NACFE and Carbon War Room to double the freight efficiency of North American goods movement by eliminating barriers associated with information, demand, and supply.
+
+Worldwide, heavy-duty freight trucks emit 1.6 gigatons of CO2 emissions annually—5.5% of society's total greenhouse gas emissions—due to the trucking sector's dependence on petroleum-based fuels. With fuel prices still commanding nearly 40% of the cost of trucking, the adoption of efficiency technologies by all classes of trucks and fleets offers significant cost savings to the sector while reducing emissions. These technologies are relatively cheap to implement and widely available on the market today.
+
+Trucking Efficiency provides detailed information on cost-effective efficiency technologies, including data from across a variety of fleets and best practices for adoption. This Confidence Report series from Trucking Efficiency aims to serve as a credible and independent source of information on fuel efficiency technologies and their applications.
+
+www.truckingefficiency.org
+
+Trucking Efficiency welcomes outside views and new partners in our efforts to help accelerate the uptake of profitable, emission-reducing trucking technologies.
+
+### CARBON WAR ROOM
+
+Carbon War Room (CWR) was founded in 2009 as a global nonprofit by Sir Richard Branson and a group of like-minded entrepreneurs to accelerate the adoption of business solutions that reduce carbon emissions at gigaton scale and advance the low-carbon economy. CWR merged with Rocky Mountain Institute (RMI) in 2014 and now operates as an RMI business unit. The combined organization engages businesses, communities, institutions, and entrepreneurs to transform global energy use to create a clean, prosperous, and secure low-carbon future. The combined organization has offices in Basalt and Boulder, Colorado; New York City; Washington, D.C.; and Beijing.
+
+www.carbonwarroom.com
+
+### NACFE
+
+The North American Council for Freight Efficiency works to drive the development and adoption of efficiency-enhancing, environmentally beneficial, and cost-effective technologies, services, and methodologies in the North American freight industry by establishing and communicating credible and performance-based benefits. The Council is an effort of fleets, manufacturers, vehicle builders, and other government and non-governmental organizations coming together to improve North American goods movement.
+
+www.nacfe.org
 
 <!-- page: 12 -->
 # 1. Introduction
@@ -56,20 +179,94 @@ Executive Summary (continued) - Trucking Efficiency and Carbon War Room descript
 > Notes: Graph compiled from U.S. Energy Information Administration. 50% Change Since 2008.
 
 <!-- page: 13 -->
-Figure 2: Trucking Operational Costs per Mile and Figure 3: Fleet Study Participants.
+
+> **Figure 2 — Trucking Operational Costs per Mile**
+> Type: stacked bar chart
+> Axes: Year (2012, 2013, 2014) vs Cost per Mile ($)
+> Series: Fuel, Truck/Trailer, Repair & Maint, Other Operational, Driver Wages & Benefits
+> Values:
+> - 2012: Driver Wages & Benefits: $0.54, Other Operational: $0.15, Repair & Maint: $0.14, Truck/Trailer: $0.17, Fuel: $0.64 (Total: $1.64)
+> - 2013: Driver Wages & Benefits: $0.57, Other Operational: $0.15, Repair & Maint: $0.15, Truck/Trailer: $0.16, Fuel: $0.65 (Total: $1.68)
+> - 2014: Driver Wages & Benefits: $0.59, Other Operational: $0.15, Repair & Maint: $0.16, Truck/Trailer: $0.22, Fuel: $0.58 (Total: $1.70)
+> Notes: Source: ATRI Sept 2015
+
+Investment in proven technologies and practices that allow a truck or fleet to increase its fuel efficiency – meaning that it can do the same amount of business while spending less on fuel – is a hugely promising option for the industry in light of this trend of fuel-price volatility.
+
+To understand, and thereby better facilitate, the uptake of such technologies, NACFE conducts an annual review, the "Fleet Fuel Study," of the industry-wide adoption rates of nearly 70 fuel efficiency technologies currently available for Class 8 tractors and trailers. This work, available on the www.nacfe.org website, has been called "the most comprehensive study of Class 8 fuel efficiency adoption ever conducted." (Truck News, 2012)
+
+> **Figure 3 — Fleet Study Participants**
+> Type: logo collage
+> Notes: Participating fleets include NFI, UPS, C.R. England, Frito Lay, Challenger Motor Freight, Bison Transport, XPO Logistics, Crete Carrier, NACFE, Real Fleets Real Experience, Nussbaum, Paper Transport Inc., Ryder, Schneider, Prime Inc., Cardinal, Maverick.
 
 <!-- page: 14 -->
-Figure 4: MPG per Truck – Blue line represents fleets surveyed by the Fleet Fuel Study.
+
+The overriding take-away from the most recent Fleet Fuel Study, completed in 2016, is that fleets are enjoying dramatic improvements in their fuel efficiency by adopting combinations of the various technologies surveyed — in 2015, the 17 fleets improved their fleet-wide fuel economy by 3%. The study found that the trucks put into service in 2015 were 16% better than the ones being replaced. The fleet-wide fuel economy improved to 7.06 mpg, while the U.S. average, for the approximately 1.7 million tractors in over-the-road goods movement, is 5.83 mpg. This finding was drawn from research into the use of fuel efficiency products and practices by 17 of the largest, most data-driven fleets (Figure 3). Those fleets represent both regional and long-haul tractors and trailers, in both dry goods and refrigerated cargo movement, and boast a combined inventory of 62,000 tractors and 217,000 trailers. The 2016 study reviewed 13 years of adoption decisions by these fleets, and describes their specific experience with the nearly 70 technologies. The fleets shared the percentage of their new purchases of tractors and trailers that included any of the technologies. They also shared 13 years' worth of annual fuel economy data for the trucks in their fleet. With these two pieces of information, which will be updated every year, NACFE is able to generate insights into the following aspects of the industry:
+
+* Adoption curves for each of the technologies indicate which technologies have the steepest adoption rates, which are being adopted steadily but slowly, and which are not being purchased at all. These curves also show how uniformly (or not) fleets are acting in their adoption patterns.
+* Identification among the various fleets of the innovators, early-majority, late-majority, and even laggards, in new technology adoption.
+* Comparison of technology adoption rates to overall fuel efficiency.
+
+> **Figure 4 — MPG per Truck – Blue line represents fleets surveyed by the Fleet Fuel Study**
+> Type: line chart
+> Axes: Time (Years 2003 to 2015) vs Average Fleetwide MPG (left: 5.50 to 7.30) / Average NACFE Fleets Adoption (right: 0% to 50%)
+> Series: Average MPG, Business as Usual, All US Trucks (FHWA), Adoption
+> Values:
+> - Average MPG (NACFE Fleets): 2003: ~6.37, 2004: ~6.21, 2005: ~6.20, 2006: ~6.20, 2007: ~6.18, 2008: ~6.33, 2009: ~6.34, 2010: ~6.65, 2011: ~6.87, 2012: ~6.91, 2013: ~7.06 (2015)
+> - All US Trucks (FHWA): ~5.83 to 5.90 range
+> - Adoption percentage (green dashed line): ~15% in 2003 rising to ~46% in 2015.
+> Notes: Chart plots average fleetwide MPG trends alongside technology adoption rates over time.
 
 <!-- page: 15 -->
-## 1.1. Trucking Efficiency’s Confidence Reports
-## 1.2. About this Report
+
+### 1.1. Trucking Efficiency’s Confidence Reports
+
+NACFE's Fleet Fuel Studies provide useful insights into adoption trends in the industry, as well as into the specific practices of different major fleets. NACFE hopes that this information alone could spur additional investment, particularly by fleets that may be lagging behind the overall industry when it comes to certain widely-adopted technologies. However, in the course of conducting the studies, it became clear that some technologies are still only adopted by the most progressive or innovative fleets in spite of their strong potential for achieving cost-effective gains in fuel efficiency. In order to facilitate the wider industry's trust in and adoption of such technologies, NACFE and CWR formed Trucking Efficiency and began this series of reports, called "Confidence Reports," which take an in-depth look at those most-promising but least-adopted technologies one-by-one.
+
+Confidence Reports provide a concise introduction to a promising category of fuel efficiency technologies, covering key details of their applications, benefits, and variables. The reports are produced via a data mining process that combs public information and collects otherwise-private information (which is shared with Trucking Efficiency for the purpose of the reports), in order to centralize an unparalleled range of testing data and case studies on a given technology set.
+
+Two-truck platooning represents one such technology set as it is emerging as a fuel-saving strategy for long- and regional-haul fleets.
+
+The goals of this Confidence Report are: (a) to give the industry a foundational understanding of two-truck platooning; (b) to put it in context with the longer-term autonomous trucking initiative; (c) to provide an unbiased overview of the benefits and challenges related to platooning; and (d) to help fleets rationalize their investment in two-truck platooning.
+
+This NACFE Confidence Report on two-truck platooning is one in a series of NACFE-focused reports on configuring vehicles and operations to improve their fuel efficiency. Visit www.truckingefficiency.org to view this and other completed reports on tire pressure systems, 6x2 axles, idle reduction, electronically controlled transmissions, electronic engine parameters, low rolling resistance tires, lightweighting, downspeeding, preventive maintenance, trailer and tractor aerodynamic devices, low-viscosity lubricants, and efficiency testing methods.
+
+### 1.2. About this Report
+
+The scope of this report is limited to the operation of two tractor-trailers following each other closely to form a small platoon. The short following distance is enabled by various currently available and emerging technologies. The report will put two-truck platooning into context of the continued automation of Class 8 tractors, however, higher levels of automation other than longitudinal control of the vehicles for two-truck platooning is not a focus of this effort. It also should be noted that all of the technologies previously studied by NACFE are available from truck builders or upfit centers today. This is the first technology studied by the group that is not readily available, but rather is in early stages of demonstration and deployment by industry suppliers and truck original equipment makers (OEMs). NACFE will continue its work by updating previous confidence reports on available technologies and studying the most interesting emerging ones. For example, in late 2016, the group plans to publish a Confidence Report on Variable Engine Accessories, where most of the technologies are still emerging.
+
+NACFE's focus with this report is on the potential for fuel economy improvement with near term two-truck platooning that makes use of current production driver assistance systems and emerging vehicle-
 
 <!-- page: 16 -->
+
+to-vehicle (V2V) and vehicle-to-infrastructure (V2I) communication systems. These are real world systems that fleets will be encountering in the next five years rather than futuristic visions.
+
+These initial platooning steps are technology building blocks toward an eventual fully autonomous vehicle, which could be decades away. This report includes background on where these technologies are headed to add perspective. However, NACFE's goal is to stay grounded in reality with near-term platooning opportunities where human drivers have their hands on the wheel and the technology is assisting the driver in getting better fuel economy by reducing aerodynamic drag through safely following another vehicle at shorter distances than an unassisted driver could safely maintain.
+
+NACFE's and other industry surveys indicate that the opportunity to save significant fuel while increasing the adoption of collision avoidance technologies is a clear opportunity for the industry. However, in many ways, two-truck platooning has proven to be the most controversial of all new vehicle control systems emerging in the commercial vehicle market today. Interestingly, confidence in the capability of two-truck platooning technology and the viability of the concept is high among both fleet managers and OEMs and technology providers that were interviewed by this study team.
+
+Many North American fleet managers, however, have concerns about the safety aspects of truck platooning in general and the psychological impact the system has on drivers in trailing vehicles, who will be driving or monitoring trucks that are essentially electronically tail-gating for hours on end with extremely limited fields of view and severely curtailed reaction times.
+
 # 2. Two-Truck Platooning Explained
 
+Truck platooning is an emerging transportation technology designed to boost fuel economy performance for tractor-trailers engaged in long- and regional-haul highway applications. Platooning combines existing commercial vehicle safety technology with emerging vehicle-to-vehicle communications and autonomous vehicle control technology to electronically "tether" tractor-trailers together in a convoy formation at highway speeds. Once a platoon of trucks is established, the vehicles' safety systems work in unison to draw the trucks together at significantly reduced following distances to overcome each vehicle's inherent aerodynamic drag.
+
+The concept — familiar to fans of NASCAR auto racing — is called "drafting." Once the trucks have moved into close following distances, all of the engaged vehicles receive a significant fuel economy boost thanks to increased aerodynamic efficiencies. The lead vehicle, which bears the brunt of the aerodynamic load, typically sees only a modest fuel economy boost. But trailing trucks in a platoon, which are now operating in a low air pressure aerodynamic "sweet spot" can see significant increases in fuel economy performance at highway speeds.
+
+When a group of trucks equipped with platooning technology is heading in the same direction, an electronic "invitation" to platoon is initiated and broadcast over the normal operating range of the vehicle's wireless control system. At this point, individual drivers can either opt to accept, or decline, the platooning invitation.
+
+Once all interested drivers have accepted the platooning invitation, the trucks begin a high-speed, electronic "dialogue." The vehicles compare a whole host of operating parameters, including engine horsepower and torque, available braking force, vehicle weight, and payload. Additionally, the system checks and confirms that all safety and control systems required for platooning are in place and functioning properly.
+
 <!-- page: 17 -->
-## 2.1. Platooning Technology Path
+
+In less than a minute, this vehicle dialogue is completed and the system assigns specific vehicles to specific locations in the platoon. Contrary to popular belief in the industry today, truck positions in a platoon are not optional or negotiable. Essentially, each truck platoon is a unique entity that exists only as long as those specific trucks operating in those specific conditions are in place. It is entirely possible that the platooning control system determine that a new truck, joining an established convoy an hour or two after it has formed, take the lead position.
+
+That's because safety is the overriding control parameter of the platooning system, which positions trucks in a platoon based on their specific performance strengths and weaknesses: Trucks with stronger, faster reacting brakes will typically be positioned in trailing positions, for example. Likewise, in mountainous terrain, trucks with higher torque and horsepower will be placed in trailing positions since they will be better able to maintain proper following intervals in constantly changing (up-and-down) highway grades. Should drivers attempt to ignore predetermined vehicle placement in a platoon, the system will not electronically "confirm" and "form" the convoy.
+
+### 2.1. Platooning Technology Path
+
+The sophistication of platooning is evolving in stages. Two vehicles following each other to achieve better fuel economy has been in use manually for decades. One could argue that two drivers communicating through CB to arrange a two-truck platoon constitutes an early iteration of V2V communication technology, with the control systems being the drivers' brains and sensors being the drivers' senses.
+
+The recommendation on a starting point for platooning requires reviewing braking capabilities and reaction times. The "2015 ATA TMC Automated Driving & Platooning: Issues and Opportunities" (TMC IR 2015-2) shows the differences between braking times for humans, automated individual vehicles, and coordinated pairs of vehicles. The collision avoidance and electronic brake systems when combined can reduce brake application times significantly versus an unassisted driver. The report suggests that typical separation distances for platooning may be in the 40 to 50-foot range depending on conditions.
 
 <!-- page: 18 -->
 > **Figure 5 — Brake Application Timing (ATA/TMC)**
@@ -106,11 +303,50 @@ Figure 4: MPG per Truck – Blue line represents fleets surveyed by the Fleet Fu
 > Notes: Estimated Introduction of Trucking-Related AV Systems (ATA/TMC).
 
 <!-- page: 22 -->
-Text describing Platooning Technology Elements 3 through 8.
+
+Confidence Report on Two-Truck Platooning
+
+Platooning Technology Element 3: MPG Optimization Systems — Software, sensors, and hardware that can optimize individual vehicle fuel economy performance based on surrounding traffic and environmental conditions. The engine and brakes need to know they are in traffic as a trailing vehicle and adjust their parameters so as not to defeat aerodynamic benefits of the platooning (i.e., minimize constant braking by coasting where possible, minimize fan on because the engine is not cooling properly possibly through modification of grille shutter systems to allow more ram air in when in following position so fans do not engage). This requires multiple systems by multiple manufacturers to work in concert.
+
+Platooning Technology Element 4: Vehicle Transmission of Sensor Data — Each vehicle needs to be transmitting its collision avoidance and adaptive cruise information for other vehicles to use. This is the first stage of V2V communication needs. This first step is a one-way sending of data that other vehicles can intercept and make use of. This has security ramifications, but if it is sending only, it means there are no issues with someone taking control of a vehicle remotely.
+
+Platooning Technology Element 5: Vehicle Reception of Sensor Data from Other Vehicles — A parallel step to Element 4 is that vehicles need to be able to receive and process the sensor data from other vehicles. This has security ramification as it opens up the possibility that someone could take control of a vehicle remotely. Prevention of misuse is very critical.
+
+Platooning Technology Element 6: Platooning Software — Software that makes use of the other vehicle's sensor data to adjust performance of your vehicle – making use of the data received in Element 5.
+
+Elements 1 through 6 create vehicles that are "smart-enough" to safely operate independently with driver supervision but improve their performance based on inputs from other vehicles and their own situational awareness. Vehicles are not controlling each other.
+
+Platooning Technology Element 7: Platoon MPG Optimization Software — Software that allows two vehicles to perform even better by concurrently optimizing their individual performance knowing they are in a group. This requires two-way V2V communication.
+
+Platooning Technology Element 8: Enhanced Platoon MPG Optimization Software — Software that allows a group of vehicles to optimize performance as a group – multi-vehicle (more than two) V2V communication.
+
+Elements 6, 7 and 8 are natural progressions of complexity for more benefit.
+
+On-board aerodynamic sensing is needed to facilitate mpg optimization. The engine needs to respond to all the environmental conditions, and should adjust performance to optimize mpg. The platooning improvement potential focuses on aerodynamics so some way of isolating aerodynamic performance as input to the engine control is needed. No sensors exist at present to reliably provide this data.
+
+NACFE asserts that the near-term opportunities for fleet use of platooning lies with Elements 3 and 4. Farther downstream are systems that will enable V2V communication and integration of multiple subsystems to optimize fuel economy through augmenting electronic braking systems in concert with adaptive cruise control following technology and collision avoidance systems to reduce vehicle following distances and safely achieve fuel economy improvements. These systems may include driver assistance technologies such as automated lane keeping and driver behavior monitoring to ensure safety.
+
+September 28, 2016
+NACFE
+22
 
 <!-- page: 23 -->
+
+Confidence Report on Two-Truck Platooning
+
 ## 2.3. Platooning and the Greenhouse Gas Phase 2 Rule
+
+The United States Environmental Protection Agency (EPA) and National Highway Transportation Safety Administration (NHTSA) released their final rule for Phase 2 of the Greenhouse Gas rule on August 16, 2016. Platooning is not mentioned in the Final Rule itself or the Regulatory Impact Analysis, as it uses enabling technologies in a freight efficiency practice. The rule will be driving increased adoption of many freight/fuel efficiency technologies such as aerodynamics, lower rolling resistance tires, powertrain, etc. to meet the stringency in the rule which will improve fuel efficiency of sleeper tractors by 25% in 2027.
+
+With respect to platooning, developers and integrators will be considering platoons with trucks varying substantially in their aerodynamic drag, tire rolling resistance, etc. This difference in fuel efficiency will need to be considered in the design of these platooning systems.
+
 ## 2.4. Current Adaptive Cruise Systems
+
+Figures 9 and 10 show a typical 300-foot separation distance implied or required in many states as a prudent following distance. The current production adaptive cruise control (ACC) systems each have default trailing times that range from 2.8 seconds to 3.6 seconds. A 2.8 second gap corresponds to approximately 270 feet at 65 mph. The ACC systems also have a cone of forward visibility that ranges by manufacturer between 22 degrees and 45 degrees. The final image shows a 50-foot separation distance corresponding to approximately 0.5 second. An example car has been included for scale.
+
+September 28, 2016
+NACFE
+23
 
 <!-- page: 24 -->
 > **Figure 9 — Vehicle Separation Distance Examples**
@@ -144,12 +380,58 @@ Text describing Platooning Technology Elements 3 through 8.
 > Notes: Source: National Highway Traffic Safety Administration.
 
 <!-- page: 27 -->
+
+Confidence Report on Two-Truck Platooning
+
+The FMVSS 121 stopping distances highlight that two platooning trucks separated at, for example, 50 feet traveling at 60 mph, still require a considerable distance to physically stop once the brakes are applied. In the event the lead vehicle impacts an immovable object like a bridge abutment or pylon, the trailing vehicle will likely not have sufficient room to stop. One new technology being investigated by ZF that may address this issue is evasive maneuvering in the suite of future automated functionality (Transport Topics, ZF Unveils Evasive Maneuvering, Automated Highway Driving Systems, July 1, 2016).
+
 ## 2.5. Growing Use of Vehicle Safety Systems
 
+As platooning technology develops, it is important to remember that many of the vehicle safety systems that form the building blocks of coordinated truck movements on the road are growing in their adoption by fleets, and some are already mandated by the federal government, or likely will be in the near future.
+
+Experts cited in the July 2016 issue of Heavy Duty Trucking magazine, in a story titled, "Why you should consider advanced safety systems," say the next evolution of vehicle safety systems will be even more impressive than systems in use today, while noting that the "take rate" for safety systems on heavy-duty trucks today is already at the 30% rate on all new vehicles sold.
+
+In the very near future, rapidly evolving V2V communication systems will allow similarly equipped cars and trucks to all react in a coordinated fashion to highway emergencies and work together faster and more accurately than any group of humans ever could, to mitigate or avoid injury and property damage when accidents occur. There is no reason to think the results of this leap forward will be anything short of amazing once the technology finds its way into commercial vehicle production.
+
+And there is this: As safety systems become increasingly effective and commonplace in both passenger cars and commercial vehicles, government regulations mandating the use of these systems is only going to increase in the future, making a powerful argument that fleets should get ahead of the adoption curve today. "We anticipate that some of these safety systems will eventually be required by regulation," notes Wade Long, director of product marketing for Volvo Trucks. "Forward collision warning systems and automated emergency braking systems are likely to be among the first systems mandated, although it is difficult at the moment to say when, exactly, that will happen."
+
+Here, the statistics are clear, says Jon Morrison, WABCO President for the Americas. His company carefully tracks safety figures compiled by the NHTSA, which prove out the effectiveness of fleet investments in safety. "NHTSA is projecting that the new fully-on mandated electronic stability control systems will prevent as many as 1,759 crashes, 649 injuries, and 49 fatalities each year," Morrison says. "And WABCO's own research confirms this. In terms of collision mitigation systems, heavy-duty truck fleets using our OnGuard collision mitigation system have reported a 65 to 87% reduction in accidents, resulting in an up to 89% reduction in accident costs compared to vehicles without OnGuard, with a payback in just two years."
+
+According to Kelly Gedert, powertrain and components marketing manager for Daimler Trucks North America, Daimler is already moving toward total safety system integration. Gedert notes that the Detroit Assurance suite of safety systems is fully integrated with Detroit engines and transmission, as
+
+September 28, 2016
+NACFE
+27
+
 <!-- page: 28 -->
-# 3. Benefits and Challenges
-## 3.1. Benefit: Saves Fuel
-### 3.1.1. Platooning Fuel Efficiency Testing
+
+Confidence Report on Two-Truck Platooning
+
+well as the truck's braking system and dashboard, to enhance driver safety by mitigating collisions. The full integration results in smoother and more fuel-efficient speed and braking transitions.
+
+"Wider acceptance and adoption of safety systems is going to continue as a trend in the industry," Gedert says. "We will continue to see additional active safety system features rolled out each year; pedestrian recognition, cross-traffic recognition and blind spot recognition are a few examples that are in the future roadmap for safety technology. We are in an exciting time in the industry as today's safety technology sets the groundwork for tomorrow's autonomous vehicle."
+
+Jeff Walker, product director for Eaton, says V2V systems have the potential to improve safety technology by knitting together individual vehicle safety measures into a more connected universe. While this will increase the onboard technical complexity, and require additional data processing assets as well as definition and adoption of standards, he thinks that overall, V2V can help the industry maintain and even increase safety even as it implements measures to increase efficiency and reduce costs, such as platooning. It is important to understand that these advanced systems are designed to 'assist' the driver, not 'replace' the driver, Walker says. "As these integrated systems become more prevalent, their ability to support drivers with such things as automated transmissions, adaptive cruise control, automatic braking and, other integrated solutions will lead to safer vehicles in the future."
+
+These safety system trends are likely to continue and accelerate in the near future. Which means that in the next decade, it is likely that any new Class 8 tractor will be equipped with platooning technology and capability "right out of the box."
+
+## 3. Benefits and Challenges
+
+As with most technologies, there are both benefits and challenges entailed in adopting the practice of two-truck platooning. Benefits include fuel savings and accelerating the adoption of safety technologies, while the challenges are many and difficult to predict as there is virtually no experience with platooning at fleets.
+
+### 3.1. Benefit: Saves Fuel
+
+The combined performance of two or more vehicles driving efficiently as a group can exceed the sum performance of the individual vehicles driving alone. This has been analyzed, tested, and demonstrated since the 1950's, and experienced truck drivers are aware there are fuel economy benefits from following other vehicles. The key question is how much of a gain? A seemingly simple question that requires a more involved answer.
+
+A mid-size fleet shared, "I'm hearing 3 to 5% fuel economy boost from platooning. The fuel economy benefits are pretty strong. That's a lot at any fuel price per gallon!"
+
+#### 3.1.1. Platooning Fuel Efficiency Testing
+
+Platooning testing has measured potential improvement in a number of ways. One key experiment was reported in 2004 by Fred Browand, et al, of the University of Southern California (USC) as part of the California Partners for Advanced Transportation (PATH) program (UCB-ITS-PRR-2004-20 Fuel Saving Achieved in the Field Test of Two Tandem Trucks). He found that compared to trucks operating in isolation, that "In the spacing range of 3-10 m (10-33 ft.), fuel consumption savings lie in the range of 10-12% for the trail truck and 5-10% for the lead truck — with the larger values of saving occurring at
+
+September 28, 2016
+NACFE
+28
 
 <!-- page: 29 -->
 > **Figure 12 — PATH Platooning Test Fuel Savings (Browand, et al)**

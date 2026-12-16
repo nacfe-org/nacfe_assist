@@ -2,7 +2,28 @@
 Cover page: Electric Trucks Have Arrived: The Use Case for Heavy-Duty Regional Haul Tractors (NACFE Run on Less Electric Report)
 
 <!-- page: 2 -->
-Abstract, publication notices, and quotation from Anheuser-Busch regarding Run on Less – Electric.
+
+# RUN ON LESS ELECTRIC REPORT
+
+## ABSTRACT
+
+This report contains information and findings on the four battery electric regional haul Class 8 tractors that took part in NACFE’s Run on Less – Electric (RoL-E) commercial battery electric production vehicle demonstration. Collectively, the duty cycles for these regional haul tractors were highly representative of the overall market segment.
+
+The event included a total of 13 fleets and 13 vehicle models from 13 manufacturers located in eight states or provinces in the US and Canada. However, this report is focusing only on the battery electric Class 8 regional haul segment of the market — a market NACFE believes is 50% electrifiable today.
+
+If 50% of the Class 8 regional haul tractors in the US and Canada were electrified, it would require approximately 40,432 gWh of electricity annually for charging and result in the avoidance of 29,351,582 metric tonnes of CO2e annually (e equals carbon dioxide equivalent).
+
+The Run took place from September 2 through September 19, 2021, with continuous tracking of vehicle parameters on the four heavy-duty vehicles via Geotab devices.
+
+> **Photograph**
+> Type: photograph
+> Notes: Decorative background photograph of an electric truck and portrait of Christopher Cochran.
+
+> “New things are always scary when you try to change a culture, but the buy-in here with the employees is like ‘wow, this is something new’ and we actually care about the environment. It’s really part of Anheuser-Busch’s greener initiatives. The employees are seeing that. It’s a big change and well worth the investment knowing that we’re going to set up a better future for the next generation.”
+> 
+> — Christopher Cochran, senior director of operations, Anheuser-Busch
+
+© 2022 North American Council for Freight Efficiency. All rights reserved. The contents of this document are provided for informational purposes only and do not constitute an endorsement of any product, service, industry practice, service provider, manufacturer, or manufacturing process. Nothing contained herein is intended to constitute legal, tax, or accounting advice, and NACFE assumes no liability for use of the report contents. No portion of this report or accompanying materials may be copied, reproduced, or distributed in any manner without express attribution to the North American Council for Freight Efficiency.
 
 <!-- page: 3 -->
 Authors, acknowledgements, contacts, technical advisory committee, and 2022 fiscal support tiers.
@@ -32,10 +53,44 @@ Table of Figures (part 2).
 Table of Figures (part 3).
 
 <!-- page: 12 -->
-Executive summary introduction, report overview, and acknowledgements.
+
+> **Header Image**
+> Type: photograph
+> Notes: Decorative photograph showing electric heavy-duty regional haul tractors participating in the Run on Less – Electric demonstration.
+
+# ELECTRIC TRUCKS HAVE ARRIVED: The Use Case for Heavy-Duty Regional Haul Tractors
+
+This report documents the four heavy-duty regional haul tractors that participated in the Run on Less – Electric (RoL-E) demonstration by the North American Council for Freight Efficiency (NACFE), which was conducted in September of 2021. It uses data from the Run, research and interviews with fleets, vehicle manufacturers and other industry experts about this market segment. The report shares key findings for electrifying heavy-duty regional haul tractors — a market segment where electric vehicles would work today in 50% of the applications, especially short and medium hauls.
+
+It includes information about heavy-duty regional haul tractors and the size and scope of the market. It looks at duty cycle and charging considerations and presents the benefits and challenges of battery electric vehicles. It includes information on the manufacturers and fleets in the Run and provides details on what metrics were measured. There also is a discussion of total cost of operation and return on investment.
+
+We expect that this work will encourage fleets to explore the deployment of commercial battery electric vehicles (CBEVs) in their operations where they make sense; for manufacturers to improve their products for quicker return on investment; and for others to better support the efforts of the trucking industry to progress the use of CBEVs. Thanks to all of those who contributed to this important work.
+
+Run on Less by NACFE is an ongoing effort by NACFE and RMI. Run on Less – Electric is the third event in the series. The first, in 2017, focused primarily on long-haul, a second, in 2019, on regional haul and this one on CBEVs.
+
+NACFE’s mission is to double the freight efficiency of North American goods movement through the elimination of market barriers to information, demand, and supply. Run on Less is one way to do that, and the plan is to conduct a Run on Less every other year.
+
+### ACKNOWLEDGMENTS
+
+**NACFE Report Team:**
+* **Mike Roeth**, Executive Director, NACFE
+* **Rick Mihelic**, Lead Author; Director, Emerging Technologies, NACFE
+* **Kevin Otto**, Electrification Technical Lead, NACFE
+* **David Schaller**, Director, Industry Engagement, NACFE
+* **Yunsu Park**, Director, Engineering, NACFE
+* **Jennifer Wheeler**, Senior Program Manager, NACFE
+* **John Richardson**, Electrification Consultant, NACFE
+* **Rob Graff**, Senior Technical Advisor, NACFE & RMI
+* **Denise Rondini**, Director, Communications, NACFE
+* **Kim Ehrenhaft**, Design Director, NACFE
+
+---
+
+© 2022 North American Council for Freight Efficiency. All rights reserved. The contents of this document are provided for informational purposes only and do not constitute an endorsement of any product, service, industry practice, service provider, manufacturer, or manufacturing process. Nothing contained herein is intended to constitute legal, tax, or accounting advice, and NACFE assumes no liability for use of the report contents. No portion of this report or accompanying materials may be copied, reproduced, or distributed in any manner without express attribution to the North American Council for Freight Efficiency.
 
 <!-- page: 13 -->
-Executive summary sponsors page.
+
+Sponsors page listing Title Sponsors, Event Sponsors, and Supporter Sponsors.
 
 <!-- page: 14 -->
 > **Figure ES1 — THE REGIONAL HAUL MARKET CAN BE BROKEN DOWN INTO SHORT, MEDIUM, AND LONG ROUTES.**
@@ -118,9 +173,27 @@ Total Cost Of Ownership Discussion, Findings for Heavy-duty Regional Haul Tracto
 Findings for Heavy-duty Regional Haul Tractors (Points 3, 4, 5).
 
 <!-- page: 22 -->
+
+Electric Trucks Have Arrived: The Use Case for Heavy-Duty Regional Haul Tractors
+
 # 1 INTRODUCTION
 
-Introduction text regarding heavy-duty regional haul battery electric trucks, performance, and Run on Less events.
+Heavy-duty regional haul battery electric trucks are viable solutions today for improving fleet freight efficiency and helping achieve sustainability goals on short- and medium-length routes, where daily mileage is less than 200 miles with one-shift return-to-base operations where overnight vehicle dwell time allows for lower cost overnight charging. Other variations of duty cycles also may be very viable where higher rate en route charging can extend vehicle range. Freight maximum capacity for battery electric vehicles (BEVs) with these 200 or less mile ranges may only reduce ~3,000 lbs. from an estimated ~49,000 lbs. maximum freight weight for a typical diesel day cab and trailer, to an estimated ~46,000 lbs. maximum freight weight for a BEV day cab and trailer. Range and freight weight capabilities are in context of the environment in which the vehicles operate.
+
+The performance of the vehicle, expressed in kilowatt-hours/mile, is optimum in flat terrain and at moderate temperatures. Grade and temperature changes tend to decrease range, as they also do for diesels. The initial list price of battery electric tractors still is being determined by manufacturers, with estimates and early adopters seeing costs anywhere from 1x to 3x the price of comparable new model diesels. In many cases, total cost of ownership for these vehicles is equivalent or better when factoring in available BEV incentives, grants, tax benefits, credits, lower maintenance, higher uptime, and a variety of other economic factors. If 50% of the Class 8 regional haul tractors in the US and Canada were electrified, it would require approximately 40,432 GWh of electricity annually for charging and result in the avoidance of 29,351,582 metric tonnes of CO2e annually (e equals carbon dioxide equivalent).
+
+One of the ways the North American Council for Freight Efficiency (NACFE) encourages the deployment of technologies that improve freight efficiency is through Run on Less, a series of freight efficiency demonstrations. The first Run was held in 2017 and focused on long-haul trucking. Run on Less Regional took place in 2019 and centered on trucks in regional haul applications. In September 2021, NACFE undertook Run on Less – Electric (RoL-E) which looked at electric vehicles in four market segments:
+
+* Vans and Step Vans
+* Medium-duty Box Trucks
+* Terminal Tractors
+* Heavy-duty Regional Haul Tractors
+
+Following RoL-E, NACFE published an initial report, *Electric Trucks Have Arrived: Documenting A Real-World Trucking Demonstration*. In addition, NACFE determined that, as we go forward with information and findings relative to the electrified vehicle markets, we will issue information when appropriate by market segment.
+
+The focus of this report is the North American market for short and medium regional haul heavy-duty battery electric tractors. It will review the four fleets that operated Class 8 BEVs during RoL-E and other recent early market adopters, and share specific findings for this market segment from RoL-E.
+
+May 5, 2022 | 22
 
 <!-- page: 23 -->
 # 2 WHAT IS A REGIONAL HAUL TRACTOR?
@@ -172,9 +245,47 @@ Granularity of regional haul, duty cycles table, and segmentation by daily range
 Range definitions, vehicle configurations, and introduction to duty cycle considerations.
 
 <!-- page: 27 -->
-# DUTY CYCLE CONSIDERATIONS
 
-Discussion of predictable routes, return-to-base operations, range split topics, freight weight split types, and factors affecting range.
+Electric Trucks Have Arrived: The Use Case for Heavy-Duty Regional Haul Tractors
+
+A starting point for fleets in considering replacing tractors is accurately quantifying their own duty cycles with respect to daily range and freight weight.
+
+> **Figure — Run On Less Lesson Learned**
+> Type: schematic
+> Axes: none vs none
+> Series: none
+> Values: none
+> Notes: RUN ON LESS ELECTRIC. Lesson Learned: Focus on setting BEV parameters to optimize performance of each truck and route.
+
+The discussion on range splits into four distinct quantifiable topics:
+* Individual trip range,
+* Driver's one shift day range,
+* Truck's one day range, and
+* Truck's one week range.
+
+The discussion on freight weight splits into three operational types:
+* Cubing out — where cargo is filled by volume but weighs less than maximum rated capacity.
+* Weighing out — where cargo is filled by weight and reaches maximum rated capacity.
+* Mix of both cubing out and weighing out.
+
+Vehicles may be able to easily handle some number of round trips before recharging, but they may not be able to do all the multiple round trips over one driver's entire shift. In the case of slip-seat operations, the vehicle may need to do two or three driver shifts per day with little dwell time at the depot available for charging. However, where the trip distance is short, and/or operations have lengthy delivery dwell times with opportunities for en route charging, BEVs can adequately handle the entirety of one-shift operations.
+
+Payload weight factors into capability to accomplish a day's work for the truck. Lighter payloads place lower demands on power, but even heavy beverage loads may be fine if the net daily mileage is not very demanding of the batteries.
+
+Ambient temperatures, wind conditions, rain, snow, ice, and road grades also impact range just as those factors also impact diesel trucks.
+
+## 3.1 BATTERIES AND DUTY CYCLE FACTORS FOR BEVS
+
+The heart of a diesel is the internal combustion engine (ICE). The heart of a BEV is the battery pack. A great deal of discussion revolves around capacity and weight of this system. Some background is relevant to evaluating whether a fleet's duty cycles are compatible with those of BEVs. This section provides a basis for determining the suitability of BEVs to a specific fleet's operations.
+
+### 3.1.1 Battery Size and Duty Cycles
+
+Battery specifications can be confusing. The battery pack is typically listed in kilowatt hours (kWh), but NACFE is seeing more transparency coming into the market by also listing how much of that battery pack is actually useable. There is somewhat of a parallel to this in diesel and gasoline tanks. A fill-up of a
+
+May 5, 2022
+NACFE
+NORTH AMERICAN COUNCIL FOR FREIGHT EFFICIENCY
+27
 
 <!-- page: 28 -->
 > **Figure 6. Nominal vs. useable battery size**
@@ -234,9 +345,29 @@ Vehicle specifications regarding batteries intro.
 Analysis of marketing spec limitations and recommendations for fleets obtaining detailed specs.
 
 <!-- page: 33 -->
-# 3.2 WEIGHT
 
-Weight considerations, estimating vehicle tare weight, diesel vs BEV tare weight differences, and trailer weights.
+Electric Trucks Have Arrived: The Use Case for Heavy-Duty Regional Haul Tractors
+
+> **RUN ON LESS ELECTRIC**  
+> **Lesson Learned**  
+> Using the highest regenerative braking setting will extend range.
+
+## 3.2 WEIGHT
+
+Weight is a primary concern for fleets considering BEVs to replace their diesels. How much freight can be carried depends on the tare weight of the tractor and trailer, and the regulated allowed gross vehicle weight rating (GVWR). BEVs are heavier than their diesel counterparts. Each fleet needs to understand their own vehicles and loads to determine if BEVs are suitable for their operations.
+
+### 3.2.1 Estimating Vehicle Tare Weight
+
+Vehicle tare weight seems pretty simple; fleets run their unloaded tractors and trailers over a certified weigh scale, and they know the tare weight within a reasonable tolerance, usually ±200 lbs. Finding BEV tare weights is made more difficult by a lack of published information by OEMs and fleets. There also is a very small number of production vehicles in the hands of fleets. At this early stage of BEV production and sales, tare weights are considered very sensitive numbers with respect to competitive marketing. What some OEMs and the fleets don’t seem to realize is that the cloak of secrecy is pretty minimal since production trucks will be operating in 2022-2023 and will go across weigh scales loaded and unloaded, and fleets, drivers, media, competitors, and bloggers likely will likely post this information.
+
+Today however, fleets can generally only estimate weights of future BEVs unless they already are in possession of the few production units on the road. NACFE estimated the tare weight of BEVs in the report *Electric Trucks – Where They Make Sense*. [2] More recent values on Class 8 battery electric day cab tractor weights have been observed or discussed by fleets and media ranging from 22,000 lbs. up to 29,000 lbs. depending on the model, specifications and OEM.
+
+Estimates of production diesel day cab tare weights vary between 15,500 lbs. up to perhaps 18,000 lbs. depending on option content. NACFE estimated in the *Electric Trucks – Where They Make Sense* report that approximately 7,000 lbs. to 8,000 lbs. of diesel related equipment would be removed in converting a diesel truck into a battery electric truck. All of these numbers thrown together place the estimated tare impact of a BEV versus a comparable diesel at between approximately 6,500 lbs. to as much as 13,500 lbs. for published BEV vehicle ranges on the order of 200 to 250 miles. Other ranges are being planned or currently offered. Just as diesels can be specified with larger fuel tanks for longer ranges, BEVs can be specified with more battery packs for longer ranges. As with adding tanks to diesels, adding more battery packs to BEVs adds tare weight to the truck.
+
+One key part of the vehicle tare weight is the trailer. Trailers vary in weight based on age (or vintage), material, length and type. The ubiquitous 53’ dry van trailer can vary between 12,000 lbs. to more than 15,000 lbs. depending on option content and OEM. A typical value for a dry van trailer is estimated as 14,000 lbs. A tractor will be paired with many trailers over its operational life and those trailers vary considerably in age, construction, weight, etc. Some trailers may be more than 20 years old. The net tare weight of the tractor and trailer is estimated in Figure 12 based on assumptions on each.
+
+May 5, 2022  
+33
 
 <!-- page: 34 -->
 > **Figure 12. Net tractor trailer tare weight (NACFE)**

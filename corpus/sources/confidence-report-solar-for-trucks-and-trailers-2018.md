@@ -262,7 +262,7 @@ To understand, and thereby better facilitate, the uptake of such technologies, N
 > Axes: None
 > Series: None
 > Values: None
-> Notes: Logos of participating fleets including NFI, UPS, C.R. England, Frito Lay, Challenger, Ryder, Bison, CFI, Crete Carrier, NACFE Real Fleets. Real Experience., Nussbaum, Paper Transport Inc., Werner Enterprises, Schneider, Prime Inc., Cardinal, Esilla Valley Transportation, U.S. Express Inc., Maverick.
+> Notes: Logos of participating fleets including NFI, UPS, C.R. England, Frito Lay, Challenger, Ryder, Bison, CFI, Crete Carrier, NACFE Real Fleets. Real Experience., Nussbaum, Paper Transport Inc., Werner Enterprises, Schneider, Prime Inc., Cardinal, Mesilla Valley Transportation, U.S. Express Inc., Maverick.
 
 The primary finding of the most recent Fleet Fuel Study, completed in 2017, is that fleets are increasing their rate of adoption of these technologies and that they are enjoying improved fuel economy as a result. The overall adoption rate for the technologies studied in this report has grown from 17% in 2003 to 42% in 2016.
 

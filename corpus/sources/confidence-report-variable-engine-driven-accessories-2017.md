@@ -6,41 +6,198 @@ Acknowledgements page.
 
 <!-- page: 3 -->
 
-<!-- page: 3 (unnumbered) -->
-Supporters and publication date page (February 26, 2017).
+2016 NACFE Fiscal Supporters page listing Gold, Silver, and Bronze sponsor logos.
 
 <!-- page: 4 -->
 Table of contents page.
 
 <!-- page: 5 -->
 
-<!-- page: 5 (unnumbered) -->
-Executive Summary overview page.
+# Confidence Report on Variable Engine-Driven Accessories
+
+Executive Summary
+
+> **Figure — Executive Summary Header Graphic**
+> Type: Photograph
+> Axes: none vs none
+> Series: none
+> Values: none
+> Notes: Photograph showing a person in front of a heavy-duty truck engine with the title "TRUCKING EFFICIENCY CONFIDENCE REPORT VARIABLE ENGINE-DRIVEN ACCESSORIES"
+
+## OVERVIEW
+
+The fuel costs faced by the tractor-trailer industry have been swiftly and steadily rising over the past decade. In 2014 diesel fuel costs were $0.58 per mile, costing the industry as much per annum as the costs of drivers' wages and benefits combined. Despite recent fuel cost decreases, to $0.40 per mile in 2015, all indications are that fuel price volatility will continue, forcing the industry to find solutions that increase its fuel efficiency in order to stay profitable. Additionally, the U.S. EPA and NHTSA have finalized the details for the Greenhouse Gas Phase 2 (GHGp2) regulations requiring tractor, trailer, and engine OEMs to offer and produce more fuel-efficient equipment.
+
+Fortunately, myriad technologies that can cost-effectively improve the fuel efficiency of Class 8 trucks are readily available on the market today. Unfortunately, multiple barriers have stymied industry adoption of such technologies, including a lack of data about the true performance gains these technologies offer, and a lack of confidence in the payback for investment in these technologies. To overcome those barriers and facilitate the industry’s trust in and adoption of the most promising fuel efficiency technologies, the North American Council for Freight Efficiency (NACFE) partnered with Carbon War Room (CWR) to form Trucking Efficiency. The work of Trucking Efficiency has begun by producing a series of Confidence Reports, of which this report on variable engine-driven accessories is the fifteenth.
+
+This report represents the second in a subset of reports being published on emerging technologies. Widespread innovation and technological advances are seeing the emergence of technologies and practices that could affect decisive opportunities across the transportation industry. As novel concepts, new applications, and original modes of behavior reach the market, fleets and manufacturers need information on the benefits, challenges, and risks so that everyone can profit in this evolving landscape. The first emerging technology to be covered in a Confidence Report was two-truck platooning.
+
+The goals of this Confidence Report are: (a) to give the industry a foundational understanding of variable engine-driven accessories; (b) to understand how the Department of Energy SuperTruck teams approached variable engine-driven accessories; (c) to provide an unbiased overview of the benefits and challenges of each technology; and (d) to help fleets rationalize their future investment in variable engine-driven accessories when they become available.
+
+Variable engine-driven accessories are evolving as potential fuel-saving strategies for long- and regional-haul fleets. Some have been available for years while others are just recently emerging. All of these devices are items that put a load on the engine, but do NOT help propel the vehicle down the road. They are therefore commonly referred to as
+
+TRUCKING EFFICIENCY CONFIDENCE REPORT PAGE 1
+
+February 26, 2017
+5
 
 <!-- page: 6 -->
 
-<!-- page: 6 (unnumbered) -->
-Executive Summary page with methodologies, fuel economy gains, duty-cycle effects, and variable engine-driven accessories introduction.
+# Confidence Report on Variable Engine-Driven Accessories
+
+parasitic loads since they are robbing power without helping to move the vehicle. Since these accessories provide essential vehicle functions, the potential efficiency gains would be accomplished through the implementation of new designs and technology to minimize the energy necessary to provide these essential functions.
+
+## FUEL ECONOMY GAINS
+
+The fuel economy gains that can be achieved with variable engine-driven accessories for common on-highway vehicles are relatively modest. Current fuel prices make justifying the added cost for engine-driven accessories hardware that improves fuel economy difficult. However, the current and upcoming greenhouse gas regulations are likely to push at least some of these technology choices related to engine-driven accessories from optional to standard equipment on new truck orders.
+
+## UNDERSTANDING DUTY-CYCLE EFFECTS
+
+Duty cycle often has a large effect on the return on investment (ROI) of engine-driven accessories. Duty cycle is a broad term that describes how a device is used within an overall mission. Each specific vehicle has a duty cycle. For example, highway or line-haul operation, pickup and delivery, city driving, and rural driving all put different demands on the vehicle powertrain, resulting in different fuel economy, performance, and emissions.
+
+Duty cycle for accessory systems adds yet another layer of complexity to this. Many engine-driven accessories will cycle on and off depending on a variety of different factors. So the fuel economy benefits of a new technology can vary quite a bit depending on the accessory duty-cycle factors. A specific improvement may have a big benefit for line-haul trucks and not so much for city pickup and delivery, or vice versa.
+
+## VARIABLE ENGINE-DRIVEN ACCESSORIES
+
+The various engine-driven accessory technologies covered in the report that are either available today or in development for North American Class 8 tractors include the following:
+
+*   **Cooling system water pumps** circulate coolant through the engine and reject excess heat as the coolant passes through the radiator. New variable speed water pumps do not operate at full power all the time to reduce the load on the engine.
+
+## METHODOLOGIES
+
+This report’s conclusions were generated through desk research, conversations at a variety of trucking industry events around the country, and a series of structured interviews with fleets, technology developers, component suppliers, tractor OEMs (including the four SuperTruck team leaders), and others about the fuel savings available from variable engine-driven accessories, and the challenges and benefits of adoption. This study differs from past Confidence Report efforts in which the Trucking Efficiency team reviewed products available in the marketplace. As some engine-driven accessories are emerging technologies, only available in limited deployment, the team is using its common approach to understanding the confidence fleets should have in adopting the devices before they become available. Thus, this work does not report known benefits and consequences of adoption, but rather what the industry believes the benefits and challenges of the new technology will be.
+
+> **Figure — Freightliner Detroit DD13 engine with fan and accessories**
+> Type: photograph
+> Axes: none vs none
+> Series: none
+> Values: none
+> Notes: Photograph showing a Freightliner Detroit DD13 engine with fan and accessories.
+
+> **Figure — DD13 installed in a truck**
+> Type: photograph
+> Axes: none vs none
+> Series: none
+> Values: none
+> Notes: Photograph showing a DD13 installed in a truck.
+
+TRUCKING EFFICIENCY CONFIDENCE REPORT PAGE 2
+
+February 26, 2017
+6
 
 <!-- page: 7 -->
 
-<!-- page: 7 (unnumbered) -->
-Executive Summary page detailing variable engine-driven accessories and introduction to DOE SuperTruck 1 Program.
+# Confidence Report on Variable Engine-Driven Accessories
+
+> **Figure — Volvo D13 on show stand**
+> Type: photograph
+> Axes: none vs none
+> Series: none
+> Values: none
+> Notes: Photograph of a Volvo D13 on a show stand.
+
+> **Figure — Cummins engine**
+> Type: photograph
+> Axes: none vs none
+> Series: none
+> Values: none
+> Notes: Photograph of a Cummins engine.
+
+*   **Cooling fans**, located behind the radiator, draw cool air across the radiator and into the engine compartment. While many cooling fans are simple on or off devices, there are also fans that run at multiple speeds or even variable speeds to lower the engine load to only what is required at a given time.
+*   **Air compressors** are used to supply compressed air to the brake systems of large commercial tractor-trailers. Historically, the air compressor for the brakes turns all of the time and pumps air when necessary. New clutched air compressors eliminate the robbing of engine power when the air tanks are already at required pressure levels.
+*   **Power steering pumps** typically run all the time to handle worst-case needs of low-speed vehicle turning and maneuvering. New systems take into account the fact that line-haul tractors spend the vast majority of their operating hours going nearly straight down a highway when little steering effort is necessary.
+*   **Alternators** use the engine to create electrical power both to recharge batteries as well as to power electrical loads while the engine is running. Alternators are included in this report because some operate at higher efficiencies, placing less load on the engine.
+*   **Air conditioning compressors** facilitate the movement of the refrigerant for the cab air conditioning system. Although only operating as required, sleeper compartments require A/C when the truck is parked. Rather than using an engine to run the compressor when the truck is parked, future A/C compressors may be electrically driven.
+*   **Electrically driven accessories** are not gear or belt driven by the engine as with the above accessories, but may be removed from the engine entirely IF the electrical system can support their large energy requirements.
+
+> “With modest fuel economy gains, payback is challenging for these systems.”
+> — Kevin Otto, Study Manager
+
+## DOE SUPERTRUCK 1 PROGRAM
+
+From 2009 to 2015, the Department of Energy (DOE) sponsored a program with industry manufacturers to demonstrate at least a 50% improvement in freight efficiency. Each of the four teams—Cummins/Peterbilt, Daimler, Navistar, and Volvo Trucks USA—created demonstration vehicles with a variety of new technologies on them to highlight the feasibility of meeting this aggressive goal. Each SuperTruck team established its own baseline upon which to judge the improvement achieved, and all the teams were highly successful.
+
+The NACFE study team interviewed each of the SuperTruck teams to understand their analyses and choices relative to variable engine-driven accessories. Since all of the SuperTruck teams chose vehicle technologies that would allow them to meet or exceed the program goals, their choices relative to engine-driven accessories varies as well. However, the choices do give a glimpse into the kinds of solutions that may be offered in the future. All the teams chose to implement significant improvements in aerodynamics, vehicle rolling resistance, weight reduction, downspeeding, and waste heat recovery. All of these choices meant that the horsepower required to move the vehicle down the road was reduced and the engine was turning at a slower rpm.
+
+Therefore, due to the above vehicle system changes, each SuperTruck team made adjustments to most engine-driven accessories to take advantage of the new/revised operating modes. This led to changes in compressed air, power steering, coolant circulation, cooling fans, and alternator
+
+TRUCKING EFFICIENCY CONFIDENCE REPORT PAGE 3
+
+February 26, 2017
+7
 
 <!-- page: 8 -->
 
-<!-- page: 8 (unnumbered) -->
-Executive Summary page covering enabling technologies, trends, conclusions, and recommendations.
+# Confidence Report on Variable Engine-Driven Accessories
+
+systems. The report discusses the new technologies that were employed.
+
+## ENABLING TECHNOLOGIES AND TRENDS
+
+Two near-term industry trends also have an effect on the fuel economy of engine-driven accessories. Improvements being made to improve fuel economy reduce the average horsepower that it takes to propel the vehicle down the road, changing the amount of heat that needs to be rejected through the cooling system. Downspeeding slows the engine down to a lower speed during normal cruising on the highway. Both of these trends lower the fuel consumption of certain accessories and may lengthen the payback of many of the engine-driven accessory solutions.
+
+Waste heat recovery and higher voltage are two enabling technologies that if implemented might increase the adoption of many of these variable engine-driven accessories.
+
+> “Uptime is mandatory for fleets and they have reliability concerns with variable engine-driven accessories.”
+> — Mike Roeth, Operation Lead, Trucking Efficiency, and Executive Director, NACFE
+
+Waste heat recovery involves adding additional hardware to the vehicle to extract more mechanical energy from the heat generated by combustion than can be extracted from the power cylinder. Implementing a waste heat recovery system requires a redesign of the vehicle’s heat exchanger systems to be most effective. Therefore, the cooling fan, water pump, and perhaps the cab air conditioning system could be affected directly.
+
+Higher system voltage with additional electrical energy storage also offers the chance to implement improvements related to the accessories. In short, higher voltage allows the use of smaller electric motors and reduced size of
+
+TRUCKING EFFICIENCY CONFIDENCE REPORT PAGE 4
+
+wiring to get the same power output. Additional electrical storage on the vehicle (i.e., batteries) will allow the electrical system to deal with intermittent high current loads without depending on the alternator to always generate that current. It is possible that some accessories will be driven electrically when this can be done more efficiently than the current mechanical drive systems.
+
+## CONCLUSIONS AND RECOMMENDATIONS
+
+The fuel economy gains from currently available engine-driven accessories technologies are modest, and at today’s fuel prices the payback is long, leading to low levels of adoption. Many fleet owners have indicated they have significant concerns for subsystem reliability of any new technologies. However, future enabling technologies like higher vehicle system voltage, increased energy storage, and waste heat recovery will likely improve the ROI of new accessories technologies.
+
+Trucking Efficiency recommends the following:
+
+*   **Fleets should continue to review variable engine-driven accessory alternatives** as part of their vehicle specification process. Some small improvements are likely available today that would be cost-effective for a given operation. Note that measuring the small improvements is challenging.
+*   **Greenhouse gas regulations are likely to drive some changes** to accessories that over time will increase complexity but have fuel economy benefits. It is very important to keep an eye on those improvements to ensure that fleet personnel are adequately prepared for the changes.
+*   **Higher voltage systems will be an enabling technology** for more economical changes to variable engine accessory systems to improve fuel efficiency. However, the savings enabled by improved accessories are unlikely to be a big driving force behind increasing vehicle system voltages.
+
+February 26, 2017
+8
 
 <!-- page: 9 -->
 
-<!-- page: 9 (unnumbered) -->
-Confidence Rating matrix page.
+# Confidence Report on Variable Engine-Driven Accessories
+
+## CONFIDENCE RATING
+
+For each of the Confidence Reports completed by Trucking Efficiency, the various technologies assessed therein are plotted on a matrix in terms of their expected payback in years compared to the confidence that the study team has in the available data on the performance of that technology—that is, not only how quickly fleets should enjoy a payback on their investment, but how certain Trucking Efficiency is in the assessment of that payback time. Technologies in the top right of the matrix have a short payback, usually thanks to their low upfront cost, and moreover are found to have
+
+enough performance data that fleets can be highly confident in those short payback times, usually because the technology is more mature or otherwise has a more substantial track record of results.
+
+Many of the technologies mentioned in this report are in early design and prototyping, and not yet in deployment. Because less information is available, they are farther to the left in the confidence matrix.
+
+> **Figure — THE DECISION MAKER**
+> Type: scatter / matrix chart
+> Axes: Amount of Information Currently Available (LOW, MEDIUM, HIGH) vs Payback in Years (1, 2, 3, 4)
+> Series: Confidence Rating (Consider Testing, Quickly Invest in Testing, Adopt Technology, Work with Manufacturer, Invest in Testing, Wait for Next-Generation Products)
+> Values: 
+> - Smart Air Dryer: approx. 2 years, medium information
+> - 2 Speed / Modulating Cooling Fan: approx. 1.5 years, high information
+> - Electrically Driven AC Compressor: approx. 3 years, low information
+> - Dual Displacement Power Steering Pump: approx. 3 years, low information
+> - Electrically Driven Accessories: approx. 3.2 years, low information
+> - High-Efficiency Alternator: approx. 3 years, medium information
+> - Clutched Air Compressor: approx. 3 years, high information
+> - Variable Speed Water Pump: approx. 3 years, high information
+> Notes: Matrix shows four colored quadrants/zones labeled "Consider Testing", "Quickly Invest in Testing", "Adopt Technology", "Work with Manufacturer", "Invest in Testing", and "Wait for Next-Generation Products". Confidence rating legend shows 4 square boxes from low to high.
+
+Trucking Efficiency is always seeking to expand the data or case studies that we can provide to the industry. We invite you to share your own experiences with variable engine-driven accessories.
+
+TRUCKING EFFICIENCY CONFIDENCE REPORT PAGE 5
+
+February 26, 2017
+9
 
 <!-- page: 10 -->
-
-<!-- page: 10 (unnumbered) -->
-About Trucking Efficiency, Carbon War Room, and NACFE organizations.
 
 <!-- page: 11 -->
 
@@ -792,13 +949,18 @@ February 26, 2017 | NACFE | 50
 
 Confidence Report on Variable Engine-Driven Accessories
 
-![Figure 31: WHR System Flow Illustration](image)
+> **Figure 31 — WHR System Flow Illustration**
+> Type: schematic
+> Axes: none
+> Series: none
+> Values: none
+> Notes: Diagram showing the flow of Waste Heat Recovery (WHR) system components including Ram Airflow, WHR Condenser Cooler, CAC, Engine Radiator, Mechanical Fan, ISX Engine, Intake Manifold, Exh Manifold, Air In, Comp, Turb, Boiler, Superheater, EGR Valve, Gear Train, Power Out, FP, Recuperator, Turbine, Speed Reduction, Exhaust Control Valve, Exh. Boiler, After-treatment, Exhaust.
 
-Figure 31: WHR System Flow Illustration
+February 26, 2017
 
-February 26, 2017 | NACFE | 51
+NACFE
 
----
+51
 
 <!-- page: 52 -->
 

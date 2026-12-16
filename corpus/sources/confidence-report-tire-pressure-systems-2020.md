@@ -11,7 +11,48 @@ Table of Contents.
 Table of Figures.
 
 <!-- page: 5 -->
-List of Terms and Acronyms.
+
+# Confidence Report on Tire Pressure Systems
+
+## List of Terms and Acronyms
+
+* ACT: Americas Commercial Transportation Research Co. LLC
+* ATA: American Trucking Associations
+* ATIS: Automatic Tire Inflation System
+* ATRI: American Transportation Research Institute
+* BASIC: Behavior Analysis and Safety Improvement Category (part of CSA program)
+* CAN: controller area network
+* CFM: cubic feet per minute, measure of fluid flow rate
+* CIP: cold inflation pressure
+* CPM: cost per mile
+* CSA: FMCSA Compliance, Safety, Accountability program
+* CTIS: Central Tire Inflation System
+* ECU: electronic control unit
+* EPA: Environmental Protection Agency
+* FMCSA: Federal Motor Carrier Safety Administration
+* FMVSS: Federal Motor Vehicle Safety Standard
+* GPO: Government Printing Office
+* GVWR: gross vehicle weight rating
+* LTL: For-hire less-than-truckload carrier
+* NACFE: North American Council for Freight Efficiency
+* NHTSA: National Highway Traffic Safety Administration
+* NPTC: National Private Truck Council
+* NTSB: National Transportation Safety Board
+* OEM: original equipment manufacturer
+* PSI: pounds per square inch, measure of pressure
+* RF: radio frequency
+* ROI: return on investment, reported in months needed to recover initial cost of acquisition
+* SAE: SAE International, formerly Society of Automotive Engineers
+* SMS: Safety Measurement System for CSA program online reporting
+* TL: For-hire truckload carrier
+* TMC: Technology & Maintenance Council
+* TPMS: Tire Pressure Monitoring System
+
+May 15, 2020
+
+NACFE NORTH AMERICAN COUNCIL FOR FREIGHT EFFICIENCY
+
+Page 5
 
 <!-- page: 6 -->
 # TIRE PRESSURE SYSTEMS

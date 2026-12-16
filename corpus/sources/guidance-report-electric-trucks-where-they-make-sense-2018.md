@@ -20,97 +20,737 @@ Table of Figures (continued)
 Table of Figures (continued)
 
 <!-- page: 8 -->
-Executive Summary
+
+Guidance Report – Electric Trucks - Where They Make Sense
+
+# 3 EXECUTIVE SUMMARY
+
+> **Illustration — Electric truck charging vs. traditional diesel truck**
+> Type: illustration
+> Decorative illustration of a battery electric truck at a charging station alongside a conventional diesel truck.
+
+The North American Council for Freight Efficiency (NACFE) created this Guidance Report to provide perspective, insights, and resources on the complex topic of the viability of commercial battery electric vehicles (CBEVs), Classes 3 through 8. This report provides a foundation for understanding the key arguments for and against this rapidly evolving powertrain alternative. This report expands NACFE’s role to include emerging new technologies that may not yet be available in production.
+
+The fuel costs faced by the trucking industry are a significant part of the expense to operate a tractor-trailer in North America. Over the past decade fuel has been as high as $0.65 per mile driven and then dropped to $0.34 by 2016. At these two points, fuel costs accounted for 39% and 21% of the total cost of operating a commercial vehicle respectively. The price per gallon for diesel as of March 2018 has now risen to around $3.00 per gallon ($0.44 per mile) from the 2017 yearly average of $2.65.
+
+In addition, the United States Environmental Protection Agency (US EPA) and the National Highway Traffic Safety Administration (NHTSA) have enacted greenhouse gas emissions regulations on commercial vehicles extended to 2027 that require manufacturers to develop and sell technologies to improve efficiency. These factors have driven fleets, manufacturers, and others to improve the efficiency of over-the-road tractor-trailers.
+
+Fortunately, myriad technologies that can cost-effectively improve the fuel efficiency of Class 8 trucks are readily available on the market today. While the industry continues
 
 <!-- page: 9 -->
-Executive Summary (continued)
+
+Guidance Report – Electric Trucks - Where They Make Sense
+
+to increase the adoption levels of these technologies, industry stalwarts and new startups are aggressively developing revolutionary new products such as electric powertrains for trucks and technologies that continue to increase automated operation. To assist the industry in these efforts, the North American Council for Freight Efficiency (NACFE) is expanding its role with Guidance Reports—providing information on emerging new technologies that may not yet be available in production.
+
+Widespread innovation and technological advances are producing technologies and practices that could affect decisive, revolutionary, and potentially disruptive opportunities across the transportation industry. As novel concepts, new applications, and original modes of behavior reach the market, fleets and manufacturers need information on the benefits, challenges, and risks so that everyone can profit in this evolving landscape. NACFE hopes that by fleet managers using its Guidance Reports in the months and years leading to launch, the first generation of production technologies will perform much better and offer better return on investments. This Guidance Report on electric trucks represents the first in a subset of reports being published on emerging technologies. Subsequent reports will focus on specific product offerings for market segments, duty cycles, and relevant technologies.
+
+The goals of this Guidance Report are: (a) to present the viability of Class 3 through 8 commercial electric trucks, (b) to discuss the pros and cons of this evolving alternative to diesel powertrains, and (c) to provide industry with the quality information needed to make sound business decisions on this rapidly emerging technology.
+
+## ELECTRIC TRUCK ARGUMENTS
+
+Battery electric vehicles for commercial applications are here today and are a growing alternative to traditional gasoline, diesel, alternative fuel, and hybrid powertrains. Opinions vary on whether this technology is a viable alternative to traditional powertrains; they are considered a threat by some and a promise by others. While considerable capital is being invested as a result of CBEVs, information is rife with biases and vested interests.
+
+In research for this Guidance Report, NACFE identified some common arguments both for and against electric Class 3 through 8 commercial vehicles. The findings fall into several broad categories: weight, technology, cost, and charging/electric grid issues.
+
+### METHODOLOGIES
+
+This report’s conclusions were generated through interviews with fleets, manufacturers, and subject matter experts with first-hand experience with battery electric vehicles and grid infrastructure. Fourteen fleets responded to a survey that was used to better understand their needs and plans with respect to electric truck adoption. An extensive list of references was researched with the same diligence and thoughtful processes NACFE uses with its Technology Confidence Reports. The references and links are provided at the end of the full report for those interested in more detail.
+
+> **Photograph — Electric box/delivery truck at a charging station**
+> Type: photograph
+> Decorative rendering/photograph of an electric commercial truck parked at a depot charging station.
 
 <!-- page: 10 -->
-Executive Summary: 10 Arguments For and Against Electric Trucks (Infographic)
+
+Guidance Report – Electric Trucks - Where They Make Sense
+
+> **Figure — 10 Arguments For and Against Electric Trucks**
+> Type: infographic / diagram
+> Categories: WEIGHT, TECHNOLOGY, COST, CHARGING
+> Values:
+> - Category: WEIGHT
+>   - Argument FOR: 1. Commercial battery electric vehicle (CBEV) weight is not an issue
+>   - Argument AGAINST: 1. Vehicle tare weight is too high to support my freight needs
+> - Category: TECHNOLOGY
+>   - Argument FOR: 2. CBEV technology is proven and here now
+>   - Argument AGAINST: 2. Technology is not ready
+>   - Argument FOR: 3. Maintenance will be less costly
+>   - Argument AGAINST: 3. Maintenance may not be less costly
+>   - Argument FOR: 4. CBEVs will last beyond 10 years
+>   - Argument AGAINST: 4. Vehicle life is too short
+> - Category: COST
+>   - Argument FOR: 5. CBEVs will be competitively priced
+>   - Argument AGAINST: 5. Vehicle purchase price is too high for a positive ROI
+>   - Argument FOR: 6. CBEVs will be less expensive to operate
+>   - Argument AGAINST: 6. Vehicle operating costs are too great for positive ROI
+>   - Argument FOR: 7. CBEVs will command a premium at resale
+>   - Argument AGAINST: 7. Vehicle residual value is questionable
+> - Category: CHARGING
+>   - Argument FOR: 8. Trust the market to provide CBEV charging solutions
+>   - Argument AGAINST: 8. Charging infrastructure is not ready
+>   - Argument FOR: 9. Trust the market to provide CBEV charging solutions
+>   - Argument AGAINST: 9. Charging Infrastructure is not fast enough
+>   - Argument FOR: 10. The grid and market will evolve with CBEVs
+>   - Argument AGAINST: 10. The electric grid cannot support growth in electric vehicles
+> Notes: NACFE’s findings on these 10 arguments are discussed in detail in its Electric Truck Guidance Report.
 
 <!-- page: 11 -->
-Executive Summary (continued)
+
+Guidance Report – Electric Trucks - Where They Make Sense
+
+> **Photograph — Ryder electric delivery van**
+> Type: photograph
+> Decorative photograph of a Ryder electric delivery van.
+
+This Guidance Report evaluates these positions and assesses the viability for North American Class 3 to 8 commercial battery electric vehicles to help the industry understand the many claims and rebuttals.
+
+### FINDINGS
+
+NACFE’s findings on these major positions on the extreme end of each argument are summarized below.
+
+#### WEIGHT
+
+Weight affects fuel economy. And the tare weight—the unladen weight—of the truck is important in determining the amount of freight it can legally carry. Many people worry that adding batteries to gain range in an electric truck will unacceptably reduce allowable freight, increasing the net vehicle operating costs so much that the comparison to a diesel is not attractive. Yet competitive vehicle tare weights are possible in all classes for many duty cycles. Diesel powertrains include fluids, emissions systems, exhaust systems, cooling systems, and mountings—all things that aren’t included in CBEVs and that increase weight. Also, typical payloads in many applications are well below maximum GVWR. The combination of both of these factors allows for CBEV solutions with equivalent freight carrying capacity in many applications, but not all.
+
+#### TECHNOLOGY
+
+The rapid pace of improvements in battery technologies—increased capacity and decreased cost and weight—could spur increases in CBEV efficiency that likely cannot be matched by evolutionary changes to internal combustion engines. These competing technologies are at different points in maturing on their innovation S-curves, with the greater potential going to the newer CBEVs.
+
+Reliability of the new CBEV technologies will improve through OEM experience with increasing numbers of vehicles on the road. The large OEMs will enter the market with production CBEVs providing long-term stability for fleets considering electric trucks.
+
+Maintenance and service cost reduction is an open question at this time. The industry is still at the early stages of development where designs have not yet matured through significant field experience. Preliminary findings indicate that these costs are average or slightly better than typical internal combustion alternatives but could prove to be significantly better given the much simpler overall design of the CBEV. Feedback from medium-duty electric truck operators is that after separating out early failures, these vehicles over the long run do have lower maintenance costs versus diesel.
+
+In regards to vehicle life, fleets, OEMs, and suppliers expect a Class 3 through 8 vehicle life of seven to 10 years before major refurbishing or salvage. The most common concern is the battery packs as charging of CBEV battery packs tends to reduce their capacity. The manufacturers expect the battery packs to be replaced when they reach 80% of their initial capacity. NACFE projects that batteries will likely exceed the seven to 10-year vehicle life.
 
 <!-- page: 12 -->
-Executive Summary (continued)
+
+Guidance Report – Electric Trucks - Where They Make Sense
+
+#### COST
+
+Cost is of course a critical factor in fleet technology decisions. The determination of net costs/benefits of CBEVs requires more effort than traditionally limited ROI calculations. Multiple factors need to be included, from straightforward costs such as grants, incentives, and taxes, to hard-to-quantify costs such as emissions credits, brand image, liability costs, disposal costs, indirect costs, driver/technician retention or attraction, potential customers, and other opportunity costs/benefits buried in overhead or ignored in traditional ROI calculations. Residual value and salvage value are also significant questions as there is no history at present. New business model innovations related to costing the delivery of energy to the vehicle also need to be included. Charging these trucks is not currently as available as gasoline or diesel refueling.
+
+The industry is also developing alternatives to traditional purchasing or leasing which will factor into attaining positive ROI for CBEV investment. The battery system is the most expensive cost item. The trend over the last decade is expected to continue, with large reductions in cost and significant gains in performance. Diesel performance, in contrast, is unlikely to yield large gains in performance with reduced costs. Diesel powertrains, after a century of commercial vehicle development, are at a different point in maturation where gains are small and expensive, and complicated further by increased demand for emissions reduction.
+
+Operating costs can be less for CBEVs because electric drives are more energy efficient than diesels and the reduction in diesel-based friction-sensitive mechanical systems such as pumps, valves, transmissions, and belts should reduce maintenance and servicing. However, vehicle residual value is still undetermined. Electric vehicles (cars and trucks) are still mostly within their first owner’s use. The used electric vehicle is in its infancy. And Class 3 through 6 vehicles may not typically have a second life as the first owner may run them until they are scrapped. However, the value of electric motors and batteries in salvage may prove an advantage as they can be repurposed for non-vehicle uses and may have significant life left.
+
+#### CHARGING/ELECTRIC GRID
+
+CBEVs will increase demand on electricity and require improved demand management and storage and new electrical charging infrastructure. There are new business opportunities for charging infrastructure that may accelerate this, such as utilities or third parties providing the charging stations to factories and warehouses. Thus, the lack of current infrastructure is not a detriment to CBEV adoption, but rather an opportunity for market growth.
+
+The speed needed for charging depends on each fleet’s duty cycles and daily and weekly route scheduling. Many operations have defined cycles that permit off-cycle daily charging. While off-shift charging of vehicles is possible today with existing systems, the challenge is high-speed charging. CBEVs needing sub-30 minute charging speeds require high-capacity production charging systems that are currently only in the conceptual phase. Technically, these high-speed systems are thought to be feasible by a range of experts, but practicality is still a question for them. Fleets with well-defined one-driver shift A-B-A, or A-B-C-A type routes, for example, are well positioned to have base depot charging. Even fleets with routes between hubs, if range is sufficient, could have charging at both ends of the trip. Fleets with variable routes and no guaranteed return trips, will need growth in remote “public” charging capacity before considering replacing diesels with CBEVs. Hybrids may be needed where vehicles operate between and in zero-emissions zones.
+
+The U.S. has energy production capacity for significant volumes of electric cars and trucks. Adding vehicle charging stations to a warehouse or factory is like adding a new line, a process utility companies regularly perform for commercial sites. High-rate charging expected for any sub-30 minute charging of commercial vehicles, does create a significant demand on the grid. Alternatives to mitigate this through leveling and storage systems are being considered.
+
+> **Photograph — Delivery truck charging**
+> Type: photograph
+> Decorative photograph of a medium-duty delivery truck parked by a charging station.
 
 <!-- page: 13 -->
-Parity Between CBEVs and Diesels (Class 3 through 6 Table)
+
+Guidance Report – Electric Trucks - Where They Make Sense
+
+### PARITY BETWEEN CBEVS AND DIESELS
+
+CBEV comparison to diesel powertrains is not a simple yes/no choice. There are multiple factors, time frames, and cost/benefits to consider. NACFE summarizes these multiple factors using parity, the point at which a CBEV is roughly equivalent to a diesel powertrain. The two charts below summarize NACFE’s estimated time frame where parity is reached between these two powertrains. The first is for Class 3 through 6 segments, generally referred to as medium duty. The second is for Class 7 and 8 segments, heavy duty.
+
+#### CLASS 3 THROUGH 6 CBEV PARITY VS. DIESEL SYSTEM (NACFE)
+
+| Category | Factor | NOW | 2020 | 2025 | 2030 | BEYOND |
+| --- | --- | --- | --- | --- | --- | --- |
+| WEIGHT | Tare Weight | Worse | Worse | Parity | Better | Better |
+| WEIGHT | Typical Freight Weight | Parity | Better | Better | Better | Better |
+| WEIGHT | Max Freight Weight | Worse | Worse | Parity | Better | Better |
+| COST | Initial Cost | Worse | Worse | Worse | Parity | Better |
+| COST | Net After All Factors | Worse | Parity | Better | Better | Better |
+| COST | Operating Cost | Better | Better | Better | Better | Better |
+| COST | Residual Value Used Market | Worse | Worse | Worse | Parity | Better |
+| COST | Residual Value Salvage/Repurposing | Parity | Better | Better | Better | Better |
+| MAINTENANCE EFFORT | Service Center | Worse | Worse | Parity | Better | Better |
+| MAINTENANCE EFFORT | Remote Diagnostics | Parity | Better | Better | Better | Better |
+| MAINTENANCE EFFORT | Breakdown Recovery | Parity | Better | Better | Better | Better |
+| VEHICLE LIFE | 10-Year Service Life | Parity | Better | Better | Better | Better |
+| VEHICLE LIFE | Max Life Before Obsolete | Parity | Better | Better | Better | Better |
+| RANGE | Typical Daily Range | Parity | Better | Better | Better | Better |
+| RANGE | Max Daily Range | Worse | Worse | Worse | Parity | Better |
+| ELECTRICITY AVAILABILITY | Yard "Fueling" | Parity | Better | Better | Better | Better |
+| ELECTRICITY AVAILABILITY | Truck Stop "Fueling" | Worse | Worse | Worse | Worse | Parity |
+| ELECTRICITY AVAILABILITY | "Fuel" Pump | Parity | Better | Better | Better | Better |
+| ELECTRICITY AVAILABILITY | "Refill" Time | Worse | Worse | Worse | Worse | Worse |
+| GENERAL | Overall Technology Maturity | Worse | Worse | Worse | Worse | Parity |
+| GENERAL | Safety | Parity | Better | Better | Better | Better |
+| GENERAL | Environment | Better | Better | Better | Better | Better |
+
+Key: Comparison to 'Equivalent' Diesel Baseline: Red = Worse, Light Blue/Grey = Parity, Dark Blue = Better
 
 <!-- page: 14 -->
-Parity Between CBEVs and Diesels (Class 7 and 8 Table)
+
+Guidance Report – Electric Trucks - Where They Make Sense
+
+#### CLASS 7 AND 8 CBEV PARITY VS. DIESEL SYSTEM (NACFE)
+
+| Category | Factor | NOW | 2020 | 2025 | 2030 | BEYOND |
+| --- | --- | --- | --- | --- | --- | --- |
+| WEIGHT | Tare Weight | Worse | Worse | Worse | Parity | Better |
+| WEIGHT | Typical Freight Weight | Worse | Parity | Better | Better | Better |
+| WEIGHT | Max Freight Weight | Worse | Worse | Worse | Parity | Better |
+| COST | Initial Cost | Worse | Worse | Worse | Worse | Parity |
+| COST | Net After All Factors | Worse | Worse | Parity | Better | Better |
+| COST | Operating Cost | Worse | Worse | Parity | Better | Better |
+| COST | Residual Value Used Market | Worse | Worse | Worse | Parity | Better |
+| COST | Residual Value Salvage/Repurposing | Worse | Worse | Worse | Parity | Better |
+| MAINTENANCE EFFORT | Service Center | Worse | Worse | Worse | Parity | Better |
+| MAINTENANCE EFFORT | Remote Diagnostics | Worse | Parity | Better | Better | Better |
+| MAINTENANCE EFFORT | Breakdown Recovery | Worse | Worse | Worse | Parity | Better |
+| VEHICLE LIFE | 10-Year Service Life | Worse | Worse | Parity | Better | Better |
+| VEHICLE LIFE | Max Life Before Obsolete | Worse | Worse | Worse | Worse | Parity |
+| RANGE | Typical Daily Range | Worse | Worse | Parity | Better | Better |
+| RANGE | Max Daily Range | Worse | Worse | Worse | Parity | Better |
+| ELECTRICITY AVAILABILITY | Yard "Fueling" | Worse | Worse | Parity | Better | Better |
+| ELECTRICITY AVAILABILITY | Truck Stop "Fueling" | Worse | Worse | Worse | Worse | Parity |
+| ELECTRICITY AVAILABILITY | "Fuel" Pump | Worse | Worse | Parity | Better | Better |
+| ELECTRICITY AVAILABILITY | "Refill" Time | Worse | Worse | Worse | Worse | Worse |
+| GENERAL | Overall Technology Maturity | Worse | Worse | Worse | Worse | Parity |
+| GENERAL | Safety | Worse | Parity | Better | Better | Better |
+| GENERAL | Environment | Worse | Parity | Better | Better | Better |
+
+Key: Comparison to 'Equivalent' Diesel Baseline: Red = Worse, Light Blue/Grey = Parity, Dark Blue = Better
+
+> “Overall this is a very detailed report that will be valuable for the industry. It effectively discusses electric trucks in a way that is relevant to fleet managers and others who are interested in exploring the viability of this technology in the commercial vehicle market.”
+> 
+> —Mike O’Connell, VP Supply Chain, Fleet & Sustainability, PepsiCo.
 
 <!-- page: 15 -->
-Executive Summary (continued)
+
+Guidance Report – Electric Trucks - Where They Make Sense
+
+An example in how to interpret these charts is to look at the Class 3 through 6 weight. As stated in the report, battery capabilities and weight have evolved to the point that production CBEVs are available and capable of many medium-duty urban delivery services. These are where daily routes are in the 25 to 100 mile range, where load density cubes out, and where traffic stop-and-go conditions accentuate use of regenerative braking systems to recover energy. Parity exists today for typical daily range achievement. However, a diesel-fueled truck may have 30, 60, or more gallons in its fuel tank, meaning a potential daily range of hundreds of miles. While that truck only drives 25–100 miles per day, it could go much farther. Parity here requires advances in battery technology (e.g., energy density improvement and weight reduction). The report outlines that this improvement is occurring and significant change is expected in the next decade. So parity when max daily range is equivalent between similar capacity medium-duty urban delivery trucks is predicted in 2030.
+
+This example highlights that electric truck viability is a series of trade-off discussions, not one single thumbs up or thumbs down.
+
+### CONCLUSIONS AND RECOMMENDATIONS
+
+While CBEVs will not be a solution for every application or market, NACFE’s research finds that commercial CBEVs will have an increasing role in freight transportation in Classes 3 through 8. The transition in specific market segments will be drawn out over decades, sharing space with traditional gasoline, diesel, and other alternative-fuel powertrains and also competing with other emerging technologies like fuel cells and hybrids. Thus, mixed fleets (including diesel, natural gas, hybrid, and CBEV products) optimized for specific routes and duty cycles will likely be the norm through 2050.
+
+Early adopters will be in the urban delivery Class 3 through 6 segments where operations are characterized by fairly stable route definitions between 50 and 100 miles per day, loads tend to cube out, and vehicles run one shift per day and return to the same base location. Longer ranges and heavier weights in Classes 7 and 8 are possible in specific operations, but will not be viable in all roles. Particularly challenging will be long haul segments which need distributed infrastructure and payload capacity.
+
+Electric trucks will succeed or fail under the intense spotlight of the marketplace. The evaluations we read daily in media and technical reports span the spectrum from overly optimistic proponents to overly pessimistic opponents. NACFE hopes this report provides a middle ground, where judgments include fact-based decisionmaking, active testing, and fleet experience.
+
+> “There are many predictions about electrification. The reality is for the foreseeable future we will need a range of power solutions to provide fleets with the best opportunity for meeting their needs. NACFE sheds light on many of the complexities that will impact the rate of electrified power adoption in commercial trucks.”
+> 
+> —Julie Furber, Executive Director, Electrified Power, Cummins Inc.
+
+> “The explanation of arguments for and against CBEVs is a great way to explain where the opportunities and issues exist. The question of weight and freight carrying capacity was really compelling and presented in a balanced, logical manner.”
+> 
+> —Mel Kirk, Chief Technology Officer, Ryder System, Inc.
 
 <!-- page: 16 -->
-Executive Summary (continued)
+
+Table of contents and about us page.
 
 <!-- page: 17 -->
-4 Guidance Report Objective and 5 The Electric Truck Dialogue
+
+Guidance Report – Electric Trucks - Where They Make Sense
+
+# 4 GUIDANCE REPORT OBJECTIVE
+
+This report assesses the viability for North American Class 3 to 8 commercial battery electric vehicles (CBEVs) to help the industry understand the many claims or rebuttals. These are very exciting times as the industry now sees daily news of electric truck developments. This report provides a foundation for understanding the key pro and con discussions
+
+The goal of this NACFE Guidance Report is to concisely present the viability of Class 3 through 8 commercial electric trucks; to discuss, in NACFE’s unbiased way, the pros and cons of this evolving alternative to diesel powertrains; and to provide industry with the quality information needed to make sound business decisions on this rapidly emerging technology.
+
+# 5 THE ELECTRIC TRUCK DIALOGUE
+
+In research for this Guidance Report, NACFE identified some common themes/arguments both for and against electric Class 3 through 8 commercial vehicles.
+
+The findings fall into several broad categories: weight issues, cost issues and charging/electric grid issues.
+
+More specifically they are:
+
+1. *Vehicle tare weight is too high to support my freight needs vs. CBEV weight is not an issue*
+2. *Technology is not ready vs. CBEV technology is proven and here now*
+3. *Charging infrastructure is not ready vs. trust the market to provide CBEV charging solutions*
+4. *Charging Infrastructure is not fast enough vs. trust the market to provide CBEV charging solutions*
+5. *The electric grid cannot support growth in electric vehicles vs. the grid and market will evolve with CBEVs*
+6. *Maintenance will be more costly vs. maintenance may be less costly*
+7. *Vehicle purchase price is too high for a positive ROI vs. CBEVs will be competitively priced*
+8. *Vehicle operating costs are too great for positive ROI vs. CBEVs will be less expensive to operate*
+9. *Vehicle residual value is questionable vs. CBEVs will command a premium at resale*
+10. *Vehicle life is too short vs. CBEVs will last beyond 10 years*
+
+NACFE’s findings on these 10 major separate pairs of positions on the extreme end of each argument are summarized in Section 27, assessing each in an unbiased manner to ensure fleets are not hasty in accepting or rejecting the technology. Details of the research are in the body of the report along with an extensive reference list to aid the industry in better understanding the issues.
+
+The Transportation Research Board of the National Academy of Sciences concluded in 2017 from interviews with fleets that “greater opportunities for benchmarking and collaborating with others in the industry were identified as ways to help carriers obtain better information about which technologies work and which do not. It was acknowledged that some limitations to obtaining and disseminating this type of information likely exist [43].”
 
 <!-- page: 18 -->
-5 The Electric Truck Dialogue (continued) and 6 NACFE’s Mission
+
+Guidance Report – Electric Trucks - Where They Make Sense
+
+It is in this vein that industry leaders, like Mike O’Connell at PepsiCo, stated, there is “no one right solution that fits all fleets [21].” Tim Proctor, of Cummins Inc., similarly reinforces Cummins wants to provide the “right product for every customer. There is no predetermined answer for them [21].”
+
+Electric trucks will succeed or fail under the intense spotlight of the marketplace. The evaluations we read daily in media and technical reports span the spectrum from overly optimistic proponents to overly pessimistic opponents. Authors of these reports have a range of vested interests that can cloud objectivity. Readers also have their own biases that can color the interpretation of these reports. NACFE is committed to helping establish a middle ground on electric vehicle technology evaluation where judgments include fact-based decision-making, active testing and fleet experience.
+
+> **Figure 1. The Electric Truck Opinion Spectrum (NACFE)**
+> Type: diagram / continuum axis
+> Axes: Left end ("I don't believe in electric trucks") to Right end ("It's the end of diesel")
+> Values:
+> - Left extreme: "I don't believe in electric trucks"
+> - Middle ground: "Right product for every customer / No predetermined answer for them" — Tim Proctor - Cummins; "No one solution that fits all fleets / We consider all technologies" — Mike O'Connell - PepsiCo
+> - Right extreme: "It's the end of diesel"
+
+# 6 NACFE’S MISSION
+
+NACFE’s overriding principle in reporting on technologies is to provide an unbiased perspective. NACFE recognizes that it also has vested interests and an agenda. The mission of the North American Council for Freight Efficiency is simply to improve the efficiency of North American goods movement. NACFE pursues this goal in two ways: By improving the quality of the information flow and by highlighting successful adoption of technologies.
+
+NACFE interviewed fleets, manufacturers, and subject matter experts with first-hand experience with CBEVs and grid infrastructure in preparing this report. An extensive list of references was researched with the same diligence and thoughtful processes NACFE uses with its Technology Confidence Reports. The references and links are provided at the end of this report for those pursuing more detail. This report is the first of several NACFE will issue on CBEVs and their associated technologies such as charging infrastructure. Subsequent reports will focus on specific product offerings for market segments, duty cycles and relevant technologies, including:
 
 <!-- page: 19 -->
-7 Introduction To An Electric World
+
+Guidance Report – Electric Trucks - Where They Make Sense
+
+- Light Duty Delivery Truck (Class 3)
+- Medium Duty Box Truck (Class 4-6)
+- Heavy Duty City Tractor (Class 7/8)
+- Heavy Duty Regional Tractor (Class 7/8)
+- Heavy Duty Long Haul Tractor (Class 7/8)
+
+# 7 INTRODUCTION TO AN ELECTRIC WORLD
+
+Technology has its roots in change. NACFE’s Mike Roeth stated, “Engineers are always working on improvements.” Advances are demanded by the commercial freight industry [21]. Electric Trucks are considered disruptive due to the potential to significantly change the status quo for commercial trucking operations. This discussion has been ongoing for over a century. An overview of electric truck history is available from the Institute of Electric and Electronic Engineers (IEEE) and a collection of images of early vehicles is available from CNET [1][2].
+
+Much of the emotion clouding discussion of electric trucks stems from the multitude of possible visions of these vehicles. The Transportation Research Board of the National Academies noted from fleet interviews that “although several carriers expressed an interest in various powertrain technologies such as those used for hybrid and electric trucks, very few had operational experience with these technologies [43].“ In the absence of direct experience, unknowns can be disproportionately weighted.
+
+A key example is the common position that the lack of electric vehicle charging infrastructure on a scale necessary to support significant market adoption of electric trucks makes them unviable. It is relevant to note that Thomas Edison’s first patent for the light bulb was filed in 1879 well before there was a North American power grid (US Patent 223,898). Light bulb and electric motor technology ignited national development of new infrastructure to adapt society to the new technology rather than forcing the technology to fit poorly into the existing infrastructure. Figure 2 diagrams that the power grid infrastructure was demand driven based on success of the electric devices that needed it. This lag between product introduction and infrastructure investment has been repeated many times.
+
+> **Figure 2. Infrastructure Follows Market Adoption of Revolutionary Technologies (NACFE)**
+> Type: timeline / diagram
+> Series: Historical progression of electrical devices and power infrastructure capacity
+> Values:
+> - 1879: Lightbulb
+> - 1888: Electric Motor
+> - 1893: Redlands Power Plant: 250 kW
+> - 1896: Niagara Falls Powers Buffalo: 11,185 kW
+> - 1926: Wilson Dam: 83,500 kW
+> - 1939: Hoover Dam: 343 MW
+> - 1961: Hoover Dam: 1,458 MW
+> - 2017: Hoover Dam: 2,236 MW
 
 <!-- page: 20 -->
-7 Introduction To An Electric World (continued) and 8 Rationalizing Charging Trucks
+
+Guidance Report – Electric Trucks - Where They Make Sense
+
+A 2012 MIT Technology Review article predicted that “Tesla Motors’ first DC fast-charging station, halfway between San Francisco and Los Angeles, will allow drivers to add 150 miles of range to their electric cars in half an hour…But the impact of such charging stations will be limited by their high cost, and by the fact that fast-charging still takes far longer than it does to fill up a tank of gas.” The article speculated that “The cost of the (charging) technology could prove a major obstacle.” The report quotes a project manager at the Electric Power Research Institute that “Another challenge is the fact that utilities will often charge a hefty “demand charge” per month because of the high load these chargers can put on the grid… At least one DC fast-charging system charges $7 per charge.” The report continues “There are also reasons to doubt that electric vehicle owners will use fast chargers regularly.” A charging station manufacturer CEO stated in the report that he ”…doesn’t see such fast chargers becoming common.” “It’s not going to be a world where there’s DC everywhere and you’ve replaced gas stations [45].”
+
+Fast forward to 2017, and Tesla has installed a national network of SuperCharger stations in North America and Europe, as shown in Figure 3 [50]. Tesla provides travellers charging power essentially free (within limits) for the life of their customers’ vehicles. They have produced and sold over 250,000 battery electric vehicles. While the capital investment and business mathmatics seems to confound accountants and investors, the engineering of creating this SuperCharger network and supporting a growing volume of user demand seems to have been proven technically feasible.
+
+> **Figure 3. Tesla SuperCharger Stations (Tesla)[50]**
+> Type: map / photograph inset
+> Description: Map of North America showing density of Tesla Supercharger locations, Service Centers, Stores & Galleries, and Destination Charging.
+
+# 8 RATIONALIZING CHARGING TRUCKS
+
+The case for charging trucks is one of rationalizing scaling automotive experience and tailoring charging appropriately to duty cycles. Just as with cars, not all freight duty cycles require fast charging. Fleets currently already run vehicles under a variety of operational scenarios. For example, some make deliveries during daylight hours, others do so overnight, while others operate vehicles 24/7. Some have dedicated consistent routes, others are more random. The choice of charging scheme will vary for each of these scenarios. Furthermore, there may be future optimization of operations to adapt to the strengths and weaknesses of electric vehicle use. An example of shift charging is shown in Figure 4.
 
 <!-- page: 21 -->
-8 Rationalizing Charging Trucks (continued)
+
+Guidance Report – Electric Trucks - Where They Make Sense
+
+> **Figure 4. Example Shift Charging for Medium Duty Box Truck Cycle (HDT) [46]**
+> Type: photograph
+> Decorative photograph showing a worker connecting a charging cable to a medium-duty box truck.
+
+The joint NACFE/ACT fleet survey conducted for this paper highlights in Figure 5 that over 75% of vehicles are operated on shift schedules where they are parked for more than six hours per day in the range of Class 3 to 8 segments.
+
+> **Figure 5. Vehicle Time Parked Per Day by Segment (NACFE/ACT Survey)**
+
+| Parked for _______ (in 24 hour day) | Light Duty Delivery Truck (Class 3) | Medium Duty Box Truck (Class 4-6) | Heavy Duty City Tractor (Class 7/8) | Heavy Duty Regional Tractor (Class 7/8) | Heavy Duty Long Haul (Class 7/ 8) |
+| --- | --- | --- | --- | --- | --- |
+| less than 1 hour | 0% | 0% | 0% | 1% | 0% |
+| from 1 to 2 hours | 0% | 0% | 2% | 4% | 13% |
+| from 3 to 4 hours | 0% | 0% | 18% | 15% | 9% |
+| from 5 to 6 hours | 8% | 0% | 12% | 10% | 10% |
+| from 7 to 8 hours | 25% | 50% | 3% | 14% | 15% |
+| Greater than 9 hours | 67% | 50% | 65% | 56% | 54% |
+
+Drayage is an example. CALSTART estimated that a drayage Class 7 battery electric tractor would need a 100 mile range with safety margins. They scoped that the CBEV efficiency would average 2.5 kWh/mi. They estimated this would require up to 350 kWh of power. They projected a 2 hour charge per truck using a 150 kW charger. The charger would service six vehicles per day in their business case so would be operational 12 hours per day [4].
+
+Urban delivery is another example. Cummins representatives, discussing their AEOS prototype CBEV, quoted by Forbes stated for “…a 100-mile range, the Cummins electric power train is being targeted at urban delivery vehicles (like a beer truck or food delivery truck) as well as for short haul trips in and around ports and other terminals. It can be recharged in about an hour at a 140 kWh charging station, and Cummins' goal is to get that down to 20 minutes by 2020, reducing down time for its business customers [33].”
+
+Both these examples would employ chargers approximately the size of the latest Tesla SuperCharger for automotive use, shown in Figure 6. It is reasonable to simplistically project how ganging multiple Tesla SuperChargers might scale the technology for use for long haul Class 8 CBEVs.
 
 <!-- page: 22 -->
-8 Rationalizing Charging Trucks (continued)
+
+Guidance Report – Electric Trucks - Where They Make Sense
+
+> **Figure 6. Tesla Model S and SuperCharger Station (Tesla) [50]**
+> Type: photograph
+> Decorative photograph of a white Tesla Model S parked at a Tesla Supercharger station.
+
+The prototype Tesla Class 8 tractor unveiled in 2017 was projected as having a 500 mile range and could be charged in 30 minutes for 400 miles of range, with efficiency rated by Tesla at less than 2 kWh/mile [34]. A simplified estimate for the Tesla Class 8 tractor prototype present battery size might be 1,000 kWh.
+
+The Tesla Model S, over the years since its introduction in 2012, has been equipped with a range of battery capacities, from 60 kWh to 100 kWh. Tesla’s website states that “Superchargers in urban areas deliver a nearly consistent 72 kilowatts (kW) of power, even if another Tesla begins charging in an adjacent stall. This creates a predictable charging experience with an average Supercharging session lasting around 45-50 minutes in city centers [50].” Other sites are capable of 120 kW or more of power.
 
 <!-- page: 23 -->
-8 Rationalizing Charging Trucks (continued)
+
+Guidance Report – Electric Trucks - Where They Make Sense
+
+Charging math is Energy = Power x Time, as shown in Figure 7. Your home utility power bill charges you for kWh energy used, that is the power over time. That power originates from a variety of sources such as the Hoover Dam and is delivered to you typically through the national power grid.
+
+> **Figure 7. Power & Energy References (NACFE) [47][48][49]**
+> Type: diagram / infographic
+> Formula: Energy = Power x Time (With Typical Units: Energy (kWh) = Power (kW) x Time (h))
+> Notes:
+> - Hoover Dam Power:
+>   - Typical Turbine: 132,000 kW
+>   - Total Dam: 2,236,608 kW
+> - Annual Energy:
+>   - Hoover Dam: 4.4 Billion kWh
+>   - Ave Single Family Detached Home: 13,159 kWh
+>   - Ave Residential Consumer: 10,816 kWh
+
+For example, there are 17 main turbines producing power at Hoover Dam. The most common unit’s rated power is 132,735 kW. The total power output for the dam is rated at 2,235,608 kW [49]. The total energy ouptut is estimated at 4,400,000,000 kWh (or 4.4 TW). An average single family detached home in 2009 used about 13,159 kWh of energy in a year [47]. The average for all residential consumers in 2015 is about 10,816 kWh in a year [48].
+
+Technical feasibility and practicality of fast charging a CBEV Semi Truck requires some background and perspective. Media sources and bloggers have equated charging the Tesla Semi Truck to powering so many homes versus what a diesel truck uses in fuel. This may not be particularly meaningful as a comparison because it rarely includes the same comparable evaluation of getting the diesel to the truck’s fuel tank. There are also a variety of numbers used. For this report, data on home power use and Hoover Dam originates from the Energy Information Administration and the Bureau of Reclamation.
+
+Evaluating, for the example, the Tesla Model S at an urban SuperCharger station, 72 kW x 50 minutes equates to 60 kWh of energy. This is approximately 166% of an average daily single family detached home energy use in 2009 from EIA data [47]. Charging at a rated 120 kW power level would get to the same battery charge level in 30 minutes but use the same total energy of 60kWh. A 350 kW charger would do 60kWh in 10 minutes. The total energy used would be the same in each of these three charging cases, only the speed of charging changes.
 
 <!-- page: 24 -->
-8 Rationalizing Charging Trucks (continued)
+
+Guidance Report – Electric Trucks - Where They Make Sense
+
+The example Tesla Class 8 prototype semi-truck equipped with 1,000 kWh of battery pack could require 1,600 kW power to charge for 400 miles of range in 30 minutes. This equates to ganging 23 72kW Superchargers in parallel in an urban situation. It would need 14 120kW rated Superchargers in non-urban scenario (Figure 8), and only five 350kW level Superchargers. Charging 800 kWh (for 400 miles range in 30 minutes charging) equates to 22 times the average daily single family detached home energy use in 2009. So charging a Class 8 CBEV is technically feasible today with adaptation of existing Supercharger technology.
+
+> **Figure 8. Fourteen SuperChargers in Parallel could Charge 400 Miles Range in 30 minutes (NACFE adapted from Tesla graphics)**
+> Type: schematic / diagram
+> Description: Diagram showing a Tesla Semi truck connected to 14 120kW-rated non-urban Superchargers in parallel to deliver 1,600 kW power to charge for 400 miles of range in 30 minutes.
+
+Evaluating these numbers for concurrently charging 10, 100 and 1,000 Tesla prototype Semi Trucks is shown in Figure 9. These scenarios would be for an individual truck stop (10) or various regional networks of truck stops (100 or 1,000 vehicles charging at the same time). Charging 1,000 CBEV Tesla Prototype example Semi trucks in this instance is then equivalent to the energy use of 22,190 average daily single family detached homes (from 2009 EIA data).
+
+> **Figure 9. CBEV Charging Comparisons to Hoover Dam Output and Equivalent Number of Homes (NACFE)**
+
+| Subject | Factor | Annual kWh | Daily kWh | % of Hoover Daily Average Output | Equivalent Number of Detached Homes Energy Use |
+| --- | --- | --- | --- | --- | --- |
+| Hoover Dam Output | Output | 4,400,000,000 | 12,054,795 | 100% | |
+| Residential Use | Ave Single Family Detached Home 2009 | 13,159 | 36 | 0.0003% | 1 |
+| Residential Use | Ave Residential Consumer 2015 | 10,816 | 30 | 0.0002% | |
+| Tesla S Car Charging | One Tesla S Fast Charge Urban 72kW x 50 min | | 60 | 0.0005% | 1.7 |
+| Tesla S Car Charging | One Tesla S Fast Charge 120kW x 30 min | | 60 | 0.0005% | 1.7 |
+| Tesla S Car Charging | One Tesla S Fast Charge 350kW x 10 min | | 60 | 0.0005% | 1.7 |
+| Tesla Semi Truck Charging | One Tesla Semi 400 mile Fast Charge | | 800 | 0.0066% | 22 |
+| Tesla Semi Truck Charging | 10 Tesla Semi 400 mile Fast Charges | | 8,000 | 0.1% | 222 |
+| Tesla Semi Truck Charging | 100 Tesla Semi 400 mile Fast Charges | | 80,000 | 0.7% | 2,219 |
+| Tesla Semi Truck Charging | 1000 Tesla Semi 400 mile Fast Charges | | 800,000 | 6.6% | 22,190 |
+
+The scale of the electric charging is only half of a comparison for the diesel truck replacement. The other half is what fueling a comparable diesel truck would mean expressed similarly in detached home equivalents.
 
 <!-- page: 25 -->
-9 Energy Content and Efficiency
+
+Guidance Report – Electric Trucks - Where They Make Sense
+
+# 9 ENERGY CONTENT AND EFFICIENCY
+
+The energy in different fuels, to begin this comparison, can be expressed in terms of Diesel Gallon Equivalent (DGE). There are various values published for how the energy in a gallon of diesel translates into electrical energy content. A value derived from the Department of Energy “Fuel Conversion Factors to Gasoline Equivelents” is that one gallon of diesel contains the same energy as 37.258 kWh of electricity [51]. Another DOE site lists the DGE as 37.64 kWh per gallon diesel [52]. A third site can derive 38.08 kWh per gallon diesel [53]. The National Fleet Management Association (NAFA) which uses data from Chevron can be used to derive a fourth value, 38.10 kWh per gallon diesel [54]. For the purposes of this paper, we’ll use an energy content of 37.358 kWh per gallon diesel.
+
+Energy equivalence is not the only story in comparing diesel to electricity. There are significant additional qualifiers. While the energy content of the fuel compares the available energy in the source, it does not reflect the efficiency of extracting that energy and putting it to use to move the vehicle down the road [52]. For that, a comparison of efficiency is needed.
+
+The energy in diesel fuel is used by the truck in several ways. The energy efficiency of a modern heavy-duty diesel can range between 36% and 45% [154][57][58]. Figure 10 illustrates that the fuel energy is lost in heat transfer, exhaust, pumping, friction and auxiliaries. Additionally, “not all of the energy that is converted into work done on the piston makes it to the final engine shaft output. Some of the energy is used in overcoming engine friction at the bearings and piston-cylinder interface, some is used to pump air into the engine and exhaust gases out of the engine (pumping losses), and some is used to power engine auxiliaries and accessories (e.g., water pump, oil pump, fuel pump, cooling fan, alternator, power steering fluid pump, compressor for cabin air conditioning) [57].”
+
+> **Figure 10. Where Energy Goes In A Gallon of Diesel (adapted from WVU) [57]**
+> Type: stacked bar chart / diagram
+> Axes: Percent of Energy vs Losses/Work
+> Series: Gallon Diesel Input Energy (100%) broken down into Losses and Work
+> Values:
+> - Useful Work: approx. 40%
+> - Heat Transfer: approx. 20%
+> - Exhaust: approx. 25%
+> - Pumping: approx. 5%
+> - Friction: approx. 5%
+> - Auxiliaries: approx. 5%
+> Notes: Losses account for ~60% of energy; Useful Work accounts for ~40% of energy.
 
 <!-- page: 26 -->
-9 Energy Content and Efficiency (continued)
+
+Guidance Report – Electric Trucks - Where They Make Sense
+
+Cummins summarized analysis of 27 drive cycles over all seasons for Class 8 vehicles in their 2015 SuperTruck program merit review. Figure 11 shows ranges of losses for both Urban and Interstate cycles for Engine, Auxiliary Loads and Drivetrain [58].
+
+> **Figure 11. Where the Energy Goes for Typical Class 8 Cycles (Cummins) [58]**
+> Type: schematic diagram / vehicle energy balance
+> Components and Energy Losses:
+> 1. Engine Losses: Urban: 58-60%, Interstate: 58-59%
+> 2. Aerodynamic Losses: Urban: 4-10%, Interstate: 15-22%
+> 3. Rolling Resistance: Urban: 8-12%, Interstate: 13-16%
+> 4. Drivetrain: Urban: 5-6%, Interstate: 2-4%
+> 5. Auxiliary Loads: Urban: 7-8%, Interstate: 1-4%
+> Inertia / Braking: Urban: 15-20%, Interstate: 0-2%
+> Notes: Analysis of 27 Drive Cycles for Class 8 Vehicles with a Variety of Seasons (Summer, Winter, etc.). Contributors: Cummins, Peterbilt, Bridgestone & Goodyear, Eaton & Dana, Delphi & Bergstrom.
+
+Volvo with West Virginia University in an ICCT study showed trends of diesel efficiency over time. Figure 12 illustrates the range of efficiency between the upper Peak Brake Thermal Efficiency line published by Greszler at the 2011 DEER Conference, and the lower West Virginia Univiersity FTP cycle lab results [57]. The graphs have inflection points related to major emissions rule implementations. In general, they show recent diesel efficiency ranges between 40% and 46%, depending on duty cycle.
+
+> **Figure 12. Historical Changes in Heavy Duty Engine Efficiency (WVU, Volvo, ICCT) [57]**
+> Type: line chart
+> Axes: Year (1985 to 2020) vs BTE (%) (31% to 51%)
+> Series:
+> - Peak BTE (Greszler, T. 2011)
+> - FTP BTE (WVU)
+> Values:
+> - Peak BTE (Greszler, T. 2011): 1990: approx. 44%, 2000: approx. 46%, 2006: approx. 41%, 2011: approx. 46%
+> - FTP BTE (WVU): 1990: approx. 37%, 2000: approx. 38%, 2004: approx. 32%, 2011: approx. 38%
 
 <!-- page: 27 -->
-9 Energy Content and Efficiency (continued)
+
+Guidance Report – Electric Trucks - Where They Make Sense
+
+Diesel fuel is then used to overcome the losses in the systems in the truck, and then to accelerate and maintain highway speeds against the aerodynamic and road friction forces, as illustrated in the Cummins evaluation in Figure 11. How the truck is configured and operated dictates its efficiency (for details, see NACFE’s Determining Efficiency Confidence Report [61]). Modern diesel Class 8 trucks vary in average fuel economy from approximagely 5.9 mpg to over 7.1 mpg, as shown in Figure 13 from NACFE’s 2017 Annual Fleet Fuel Study [40]. NACFE demonstrated in 2017’s Run-On-Less event that currently available production trucks and trailers, outfitted with production fuel savings technologies and driven by well trained drivers, could exceed 10 mpg [179].
+
+> **Figure 13. Average Fleet-Wide Fuel Economy over Time (NACFE) [40]**
+> Type: line chart
+> Axes: Time (Year 2003 to 2016) vs Average Fleetwide MPG (5.50 to 7.30) / Average NACFE Fleets Adoption (0% to 45%)
+> Series:
+> - Average MPG
+> - Business as Usual
+> - All U.S. Trucks (FHWA)
+> - Adoption (Average NACFE Fleets Adoption)
+> Values:
+> - Average MPG: 2003: approx. 6.23, 2007: approx. 6.24, 2010: approx. 6.40, 2013: approx. 6.88, 2016: approx. 7.28
+> - Business as Usual: 2003: approx. 6.28, 2009: approx. 5.95, 2016: approx. 6.40
+> - All U.S. Trucks (FHWA): 2003: approx. 5.85, 2007: approx. 6.00, 2011: approx. 5.80, 2015: approx. 5.90
+> - Adoption (%): 2003: approx. 18%, 2008: approx. 21%, 2012: approx. 30%, 2016: approx. 42%
+
+If a current truck averages 7 mpg on diesel over a 400 mile range, then that truck is using 57 gallons of fuel. The raw energy content of that 57 gallons of fuel equates to 2,129 kWh. This is equivalent to the energy to power 59 average daily single family detached homes in 2009. Multiplying by 10, 100 and 1,000 creates this direct comparison as tabulated in Figure 14. This is an apples-to-apples comparison using the home energy use as the metric. It shows electric is more efficient than diesel.
+
+> **Figure 14. Apples-to-Apples Comparison of Energy Use in Equivalent Housing Units (NACFE)**
+
+| Number of Trucks | Class 8 at 400 Miles Range - BEV kWh | Class 8 at 400 Miles Range - Diesel kWh | Equivalent Number of Average Daily Single Family Detached Home Energy Use in 2009 - BEV kWh | Equivalent Number of Average Daily Single Family Detached Home Energy Use in 2009 - Diesel kWh |
+| --- | --- | --- | --- | --- |
+| 1 | 800 | 2,129 | 22 | 59 |
+| 10 | 8,000 | 21,290 | 222 | 591 |
+| 100 | 80,000 | 212,900 | 2,219 | 5,905 |
+| 1,000 | 800,000 | 2,129,000 | 22,190 | 59,054 |
 
 <!-- page: 28 -->
-10 Define Scope of Comparison
+
+Guidance Report – Electric Trucks - Where They Make Sense
+
+# 10 DEFINE SCOPE OF COMPARISON
+
+Comparable evalution of diesel trucks to electric trucks requires drawing the lines on where to make the comparisons. A truck driver pulls up to a truck stop and pumps fuel into his vehicle. This “fuel” can be diesel or electricity. The driver pays for the “fuel” and leaves. The diesel pump, or electric charger, at a truck stop is an effective, common point of comparison for vehicles. These comparisons are termed “tank-to-wheel” comparisons conveying the energy efficiency comparison is just of the vehicle itself, as shown in Figure 15 [59][92].
+
+Another perspective on energy use efficiency encompasses the entire production system. A gallon of diesel starts from a well site, is transported to a refinery (via trucks, pipelines, ships, trains, etc.) is refined, then transported to the truck stop (again, via trucks, pipelines, ships, trains, etc.) where the pump can dispense it into the truck’s fuel tank. Electricity starts from a power source that is making use of some potential energy to create power (coal fired plant, natural gas fired plant, nuclear plant, hydroelectric dam, solar farm, wind turbine farm, geothermal facility, etc.). All these conversion sites generally transmit the energy to the truck stop via the shared electricity grid.
+
+There are many variables and factors to consider in comparing total system efficiency between diesel and electricity. These comparisons have been labeled as “well-to-wheel” type comparisons, conveying they are all-inclusive of the processes that extract the potential energy and deliver it to moving the truck, outlined in Figure 15 [56][92].
+
+> **Figure 15. Graphic representation of Well-to-Wheels Analysis (modified from EU) [92]**
+> Type: diagram / flowchart
+> Components:
+> - Well to Tank (WTT): Produce primary fuel -> Transport primary fuel -> Produce road fuel -> Distribute road fuel
+> - Tank to Wheels (TTW): Fuel vehicle -> Burn fuel in vehicle
+> - Well to Wheels (WTW): Combination of Well to Tank (WTT) and Tank to Wheels (TTW)
 
 <!-- page: 29 -->
-10 Define Scope of Comparison (continued)
+
+Guidance Report – Electric Trucks - Where They Make Sense
+
+The “well-to-wheel” comparisons tend to over-complicate the comparison of diesel and electric trucks with complex questions on the capital costs and capital recovery of installing the infrastructure to get the energy to the point of use. The reality is that few fleet owners need to consider the past capital costs invested to get diesel fuel to the truck stop fuel pump. They do not consider the cost of maintaining the SuperTanker, or the cost of the fracking well site operation, or the cost of the freight train hauling tankers to the refinery, or the cost of the refinery itself, or the pipelines, storage and distribution systems, or even the cost of the truck stop itself. They pay a per gallon fee for the diesel at the pump. That gallon of diesel incorporates the cost of producing and delivering the fuel to the pump. The U.S. Department of Energy constantly monitors these costs, shown in Figure 16, and estimates the component costs of diesel fuel production, delivery and marketing (included is what the market forces permit for profit making) [60].
+
+> **Figure 16 What We Pay for Diesel (EIA) [60]**
+> Type: stacked bar chart / diagram
+> Values: Diesel (October 2017) Retail Price: $2.79/gallon
+> - Taxes: 19%
+> - Distribution & Marketing: 16%
+> - Refining: 20%
+> - Crude Oil: 45%
+
+Similarly, the cost of electricity you pay for at your home or business amortizes the cost of the production, maintenance, capital recovery, delivery, marketing, etc. in a single statement. The cost at an electric truck stop encompasses all these factors along with what the market will permit for profit. The Department of Energy tracks the electricity retail pricing. The graph in Figure 17, shows the retail prices since 2002 vary between 7 cents per kWh for industrial use and as high as 13 cents per kWh for residential [61]. As with your home utility bill and also with purchasing diesel, there are likely additional tax charges and fees tied to this number, so the values shown in the EIA graph are not directly comparable to the diesel fuel, but are indicative of market trends and a sense of energy pricing scale.
 
 <!-- page: 30 -->
-10 Define Scope of Comparison (continued)
+
+Guidance Report – Electric Trucks - Where They Make Sense
+
+> **Figure 17. Average Monthly Retail Price of Electricity By User Type (EIA) [61]**
+> Type: line chart
+> Axes: Year (2002 to 2016) vs cents per kilowatthour (0 to 15)
+> Series:
+> - United States : residential
+> - United States : commercial
+> - United States : industrial
+> Values:
+> - Residential: 2002: approx. 8.5, 2008: approx. 11.5, 2016: approx. 12.5
+> - Commercial: 2002: approx. 7.8, 2008: approx. 10.2, 2016: approx. 10.5
+> - Industrial: 2002: approx. 4.8, 2008: approx. 6.8, 2016: approx. 6.8
+
+EIA tracks average retail cost of diesel fuel on regional and national bases. EIA estimates that the average price of diesel fuel in October 2017 was $2.79/gal [60]. The raw energy content cost comparison at today’s market prices slightly favors diesel over electricity.
+
+Factoring in truck efficiencies (for a diesel, for example, at 7 mpg and electric truck, and for a CBEV, for example, described as 2 kWh/mi), and put them in consistent units (recall that the raw energy content of 1 gallon of diesel fuel is 37.358 kWh) shows that a diesel truck is less efficient at converting on-board energy into movement than a battery electric truck. The electric truck is 62% more efficient than the 7 mpg diesel. Parity, where diesel truck energy use equals 2 kWh/mi electric truck energy use would be if a diesel truck could average 18.5 mpg.
+
+Diesel Costs $0.075/kWh  
+Electricity Costs $0.07 –$ 0.13/kWh  
+
+Diesel Truck 0.19 mi/kWh  
+Battery Electric Truck 0.50 mi/kWh
 
 <!-- page: 31 -->
-10 Define Scope of Comparison (continued)
+
+Guidance Report – Electric Trucks - Where They Make Sense
+
+The equivalent kWh energy for diesel values are tabulated in Figure 18 for a range of diesel mpg efficiencies.
+
+> **Figure 18. Diesel Truck Efficiencies Expressed in kWh (NACFE)**
+
+| Diesel MPG | Diesel mi/kWh |
+| --- | --- |
+| 5 | 0.13 |
+| 6 | 0.16 |
+| 7 | 0.19 |
+| 8 | 0.21 |
+| 9 | 0.24 |
+| 10 | 0.27 |
+| 11 | 0.29 |
+| 12 | 0.32 |
+| 18.5 | 0.50 |
+
+Well-to-wheel comparisons are important for strategic planning. Comparing the net cost of diesel vehicles to battery electric vehicles is important for companies making capital investment decisions on production and delivery systems. However, they are not relevant to the individual or fleet vehicle for vehicle performance comparisons because the market usually prices all those factors into the “at-pump” price for both diesel and electric vehicles. This is a pump-to-wheel comparison, and perhaps the primary point of comparison for fleets.
+
+Demand and supply will continue to dictate “at pump” pricing whether gallons of diesel or kWh of electricity. The “at pump” pricing will be the primary visible metric of vehicle use cost, as it is today. The more complex energy delivery infrastructure costs are expected to be reflected in the “at pump” pricing. Sufficient demand creates investment in capacity and efficiency improvement. Those investment costs are to a degree offset by market pricing competition and innovations.
+
+CBEVs will increase demand on electricity. Grid capacity will need to be improved. Demand management, storage and production will need to evolve. What impact all these forces have on market pricing of electricity and diesel is challenging to predict.
+
+Similarly, factoring in emissions and GHG ramifications is important to strategic planning. However, those are not all that relevant to individual or fleet vehicle-to-vehicle comparisons, because, the cost and ramifications of emissions should be factored into the net cost experienced at the pump and in the purchasing price of vehicles for vehicle operators. The fact that they are not equitably accounted for in cost of fuel or vehicles is an on-going industry challenge, and at the heart of market and legislative efforts to develop carbon and other emission credit trading systems, incentives and grants. Those strategic issues are largely outside the scope of this report. This report focuses on the factors controllable by fleets and vehicle manufacturers. The fleets see (a) the net cost of purchasing a vehicle, (b) the net operating cost over the period of ownership, and (c) the net redisual value recovered in resale or disposal of the used vehicle.
 
 <!-- page: 32 -->
-10 Define Scope of Comparison (continued) and 11 Weight / 11.1 Typical Freight Weight
+
+Guidance Report – Electric Trucks - Where They Make Sense
+
+Infrastructure costs are relevant to fleets where they choose to outfit their own facilities with fueling or servicing capabilities. Whether installing a diesel fuel pump system or an electric charging station, the fleet must make appropriate return-on-investment calculations.
+
+For diesel, factors to consider would include total gallons in storage, through-put rate (how many trucks can fuel at a time), safety and environmental costs over the life of the tanks, etc. A factor not usually discussed in evaluations is the speed of pumping the diesel fuel, as speed of delivery is not usually a significant cost factor in considering fuel station pumps.
+
+For electric charging, however, the speed of charging takes on added significance. A fleet that operates a day time operation might have one or two shifts available over night to charge at a slower, potentially less costy rate. A 24 hour delivery operation wanting to keep assets moving most of the time would require fast charging capability that may carry premium costs. There are other alternatives between these overnight charging and fast charging. A fleet could, for example, choose to have some extra tractor capacity, so that some tractors might charge at a slower full shift rate – in the same way that fleets operate an excess of trailers with three or four trailers for every tractor to deal with demand shifts.
+
+# 11 WEIGHT
+
+Miles per kWh and miles per gallon are not the only story for truck efficiency comparison. The purpose of a truck is to move paying freight. U.S. highway laws restrict the maximum weight of vehicles and restrict possible configurations. The tare weight, the unladen weight, of the truck is important in determining the amount of freight it can legally carry. However, not all trucks operate at maximum weight. The nature of freight is that most freight carried by 53 ft. dry van trailers tends to “cube out” before reaching maxium weight. Trucks operate at a variety of freight weights over the course of their use. They can operate empty (known as “dead heading”). They can start a multi-stop trip at one weight and change weights at every stop. They can carry high density packages or low density ones. Some always carry less than a truck load. Its natural to want to simplify weight discussion to a single maximum allowable weight of 80,000 lb. GVWR. The truth is that trucks see an entire spectrum of weights. Some vocations value weight reduction differently than others. For example, a beverage hauler likely aims to operate at 80,000 lbs. because the load is very dense. Someone shipping bulky lightweight furniture likely sees typical operating weights below 60,000 lbs. Others that provide expedited delivery and charge a premium for rapid delivery, may operate below 50,000 lbs. GVWR.
+
+## 11.1 TYPICAL FREIGHT WEIGHT
+
+Three curves, Figure 19, Figure 20 and Figure 21, showing typical distributions of gross vehicle weights are summarized average vehicle weights in SAE 2016-01-8020, Fuel and Freight Efficiency - Past, Present and Future Perspectives [63]. All three show GVWs across a wide spectrum with a typical bi-modal distribution.
 
 <!-- page: 33 -->
-11 Weight (continued)
+
+Guidance Report – Electric Trucks - Where They Make Sense
+
+> **Figure 19. Bimodal distribution of truck gross vehicle weight for five axle vehicles from Weigh-in-Motion data (Quinley)[64]**
+> Type: line chart
+> Axes: GVW (Gross Vehicle Weight) vs COUNT
+> Series: Jul 2007, Aug 2007, Sep 2007, Oct 2007
+> Notes: Shows bimodal distribution with peaks at "Cube Out" (around 30,000-40,000 lbs) and "Weigh Out" (around 70,000-80,000 lbs).
+> - Less Weight -> Same Freight, Less Fuel, Better Load Specific Fuel Consumption
+> - Less Weight -> More Freight, Same Fuel, Better Load Specific Fuel Consumption
+
+> **Figure 20. Truck weight distribution from 2008 weigh-in-motion (New West Technologies) [64]**
+> Type: bar chart
+> Axes: GVW bins (lbs, from 11,000 to 103,600) vs Count (0 to 1400)
+> Values: Peak count at ~33,100 lbs (approx. 1100 count) and peak count at ~72,800 lbs (approx. 1250 count).
 
 <!-- page: 34 -->
-11 Weight (continued)
+
+Guidance Report – Electric Trucks - Where They Make Sense
+
+> **Figure 21. Truck weight distribution from 2009 (M.J. Bradley & Associates) [63]**
+> Type: bar chart
+> Axes: GVW (thousands of lbs, 10 to 130) vs % of Total Estimated VMT (0.0% to 25.0%)
+> Categories:
+> - EMPTY: 9%
+> - Cubed-Out: 61% (between 30,000 lbs and 70,000 lbs)
+> - Weighed-Out: 30% (between 70,000 lbs and 80,000+ lbs)
+
+An average estimated from the U.S. Census 2002 Vehicle Inventory & Use Survey (last year available) is approximately 63,500 lb. GVW [64]. Average values in the U.S. have increased more recently as shippers and fleets strive to get greater freight density in trailers as shown in a National Resource Canada review in Figure 22 and the American Trucking Associations recent Truck Tonnage Index in Figure 23 [65][66].
+
+> **Figure 22. U.S. & Canada Average Payload (NRCan) (note: 1 Tonne = 1.1023 Ton) [65]**
+> Type: line chart
+> Axes: Year (2009 to 2013) vs Average Payload (tonnes) (0 to 25)
+> Series:
+> - US: 2009: approx. 16 tonnes, 2011: approx. 17.5 tonnes, 2013: approx. 17 tonnes
+> - CAN: 2009: approx. 18.5 tonnes, 2011: approx. 19.5 tonnes, 2013: approx. 17 tonnes
 
 <!-- page: 35 -->
-11 Weight (continued) / 11.2 Weight Reduction
+
+Guidance Report – Electric Trucks - Where They Make Sense
+
+> **Figure 23. ATA Truck Tonnage Index (ATA HDT) [66]**
+> Type: line chart
+> Axes: Time (2013 to Oct 2017) vs ATA's Truck Tonnage Index (Seasonally Adjusted; 2000 = 100) (115 to 155)
+> Values: Increases overall from approx. 120 in 2013 to approx. 148 in Oct 2017.
+
+## 11.2 WEIGHT REDUCTION
+
+The unladen weight of both the tractor and trailer is important to fleet operations because the fuel used to move the vehicle is paid for by the freight that is carried. OEMs constantly are seeking weight reductions for their vehicles. An overview of opportunities can be found in the NACFE Confidence Report on Lightweighting [149].
+
+Weight does effect fuel economy. Mihelic summarized in SAE 2016-01-8020 that the ”NAS reported that tests by NESCCA/ICCT in 2009 showed a 65,000 lb. GVW tractor/trailer had 5.96 mpg in an on-highway duty cycle with some grade change. When run at 80,000 lb. GVW, the unit had 5.4 mpg. The NAS listed several reported results for weight sensitivity for fuel economy varying from 0.1% per 1,000 lb. to 2.4% depending on grades, speeds, traffic, etc. In the same time period, TMC in RP 1112 used 0.0375 mpg per 1,000 lb. [63].” Reducing a tractor’s weight by 1,000 lbs. is approximately 1/20th reduction (~5%) of the weight of a sleeper equipped diesel tractor. A 1,000 lb. reduction is approximately 1/14 (~7%) of the weight of a current steel trailer.
+
+Current tractors and trailers have seen decades of weight refinement. OEMs and fleets negotiate over tens of pounds or less weight reduction. Large savings like 1,000 lbs. typically require substantial changes to lighter weight, more expensive materials. A ~14,000 lb. mostly steel 53 ft. van trailer with steel dual wheels might save 2,000 lbs. by using aluminum in place of the steel and including other weight savings like moving to wide base aluminum singles and lighter weight suspensions. It might save 3,000 lbs. by replacing the body steel with carbon fiber composite. Costs for the trailer in each case carry significant premiums, so while the lightweighting technology is available, the market penetration has been gradual [93][94][95][96]. Savings on the scale of 1,000 lbs. on a current SmartWay designated
 
 <!-- page: 36 -->
-11 Weight (continued) / 11.3 Batteries and Weight
+
+Guidance Report – Electric Trucks - Where They Make Sense
+
+diesel tractor are unlikely without significant changes in vehicle performance needs. A study on European trucks estimated that the cost-effective weight reduction possible by 2020 for the entire range of vehicle types fell between 3% and 5% against 2015 baselines as tabulated in Figure 24 [87].
+
+> **Figure 24. Calculated cost-effective weight reduction potential (%) versus 2015 baseline vehicles (Ricardo) [87]**
+
+| Vehicle type | 2020 | 2025 | 2030 | 2040 | 2050 |
+| --- | --- | --- | --- | --- | --- |
+| Average Truck | 4.1% | 7.4% | 8.6% | 9.8% | 10.2% |
+| Urban | 4.4% | 8.4% | 10.3% | 11.5% | 11.8% |
+| Utility | 3.7% | 4.0% | 4.6% | 4.6% | 4.6% |
+| Regional | 4.9% | 8.6% | 9.9% | 10.1% | 10.2% |
+| Construction | 3.8% | 8.2% | 9.9% | 12.0% | 13.5% |
+| Long Haul | 4.1% | 7.6% | 8.0% | 10.1% | 10.6% |
+| Average Bus | 2.8% | 4.2% | 5.4% | 5.1% | 10.5% |
+| Bus | 3.5% | 7.1% | 8.0% | 8.0% | 20.5% |
+| Coach | 2.3% | 2.4% | 3.8% | 3.3% | 4.2% |
+
+If fleets are reluctant to value weight reductions on the scale of 1,000 lbs. through more costly body material choices, how sensitive are they to vehicle overall weight? Clearly there is always a trade-off between capital investment in equipment and the payback period and return on that investment. For some fleets that consistently operate at the 80,000 lb. limit, any weight savings translates into more paying freight, but the fuel economy is always the same because the total vehicle weight is a constant 80,000 lb.
+
+Fleets that see a range of gross vehicle weights can get better fuel economy through weight savings, but they may not be willing to pay a premium to get them because the return is considered too small or too long to be desireable. It is this market segment that battery electric trucks may fit, because of the signficant differences in energy costs between electricity and diesel and efficiency differences.
+
+## 11.3 BATTERIES AND WEIGHT
+
+A key point in the electric truck discussions is that batteries are heavy. The concern is that adding batteries to gain range might unacceptably reduce allowable freight or that adding the weight will make the net vehicle operating costs increase such that the comparison to a diesel is not attractive. Evaluating these two concerns requires understanding the net weight effects of an electric vehicle drive train versus a comparable diesel.
 
 <!-- page: 37 -->
-11 Weight (continued) / 11.3.1 Comparing Anatomy of Electric and Diesel Trucks
+
+Guidance Report – Electric Trucks - Where They Make Sense
+
+### 11.3.1 Comparing Anatomy of Electric and Diesel Trucks
+
+Daimler’s Jim Bevan simplistically compared the basic anatomy between a typical diesel commercial vehicle and a battery electric one at the 2017 American Trucking Associations (ATA) Technology & Maintenance Council (TMC) Fall Meeting as shown in Figure 25 [15]. The ATA TMC has issued a paper titled Electric Truck and Bus Charging Infrastructure and Electric Vehicle Terminology containing a view of an electric truck in Figure 26 [17].
+
+> **Figure 25. Powertrain Comparison Diesel vs. Plug-In Electric (Modified from Daimler’s Jim Bevan ATA TMC 2017 Fall Presentation) [15]**
+> Type: schematic diagram
+> Description: Comparison diagram showing components of Conventional Diesel Internal Combustion (AdBlue-Tank, Diesel Tank, DPF+SCR) vs. Plug-In Battery Electric Vehicle (PBEV) (HV-Battery, E-Motor/Generator, Electric Plug).
+
+> **Figure 26. Class 3 Plug-In Electric Powertrain (adapted from TMC and MODEC) [17][147]**
+> Type: schematic / isometric diagram & photograph
+> Description: Diagram showing components of Class 3 Plug-In Electric Powertrain including Battery Pack, Motor/Inverter, and chassis placement, accompanied by photos of Modec chassis and box van.
+
+Daimler introduced an electric truck prototype at the 2016 Hanover truck show illustrated in Figure 27 [74]. The vehicle places the batteries between the chassis rails. Motors are located in the wheel end, a
 
 <!-- page: 38 -->
-11 Weight (continued)
+
+Guidance Report – Electric Trucks - Where They Make Sense
+
+configuration not shown in Bevan’s simple electric truck example, but proposed also in the Tesla Semi prototype.
+
+> **Figure 27. Example Prototype Electric Truck Chassis with Liquid Cooled Traction Wheel End Motors Equipped with Disc Brakes (Mercedes-Benz) [74]**
+> Type: 3D CAD rendering / schematic
+> Components labeled: Low Voltage distribution unit, Steering pump rear, Chiller: Cooling of the High Voltage batteries, LT cooling circuit, High Voltage Inverter, High Voltage brake resistors, High Voltage air compressor, High Voltage Batteries, Steering pump front, High Voltage Charging Control Unit, High Voltage Junction Box, High Voltage PDU, High temperature cooling circuit.
+
+A comparable diesel truck would have an engine, transmission, drive shaft, transaxle and cooling module, as shown in the example Figure 28 shows [75].
+
+> **Figure 28. Example Diesel Powertrain (adapted from Volvo) [75]**
+> Type: 3D CAD rendering / schematic
+> Components shown: Engine, transmission, drive shaft, transaxles, cooling module assembly.
 
 <!-- page: 39 -->
 

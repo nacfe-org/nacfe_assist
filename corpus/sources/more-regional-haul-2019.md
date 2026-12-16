@@ -17,7 +17,31 @@ Table of figures page.
 Table of figures page.
 
 <!-- page: 7 -->
-Executive summary page.
+
+NACFE
+NORTH AMERICAN COUNCIL FOR FREIGHT EFFICIENCY
+
+> **Photograph**
+> Type: photograph
+> Notes: A white tractor-trailer is shown on a roadway with a city skyline in the background.
+
+# MORE REGIONAL HAUL: AN OPPORTUNITY FOR TRUCKING?
+
+Both outside influences and changes in the trucking industry itself are having an impact on length of haul and the way freight gets delivered. This study looked at the potential of a significant increase to a known but often under-recognized segment of the market—regional haul.
+
+The growth of regional haul, if it actually occurs, could be a big opportunity for trucking and overall goods movement. The North American Council for Freight Efficiency (NACFE) hopes that by fleet managers, manufacturers, and others using this report that the industry might better take advantage of this trend to more regional freight, quicker.
+
+This report focuses on assessing the current state and future of regional haul as a result of trends in driver retention, growth in e-commerce, the push toward immediate delivery, growth in GPS-based asset tracking systems, advances in technologies such as electric and hybrid vehicles, vehicle automation, and innovations in load matching systems.
+
+The goals of this report are to: a) define the current state of regional haul; b) explain the benefits of the trend of growing regional haul; and c) discuss the challenges in goods movement that might be mitigated with more organized and coordinated freight.
+
+## SCOPE OF THIS REPORT
+
+This report covers regional haul in Classes 7 and 8 tractor-trailer operations that use vehicles (day cabs or sleepers) with gross vehicle weight ratings (GVWR) greater than 26,000 lbs. Although NACFE recognizes that regional can include a wide range of trailer types such as containers, fuel tankers, grain haulers, milk tankers, chemical tankers, bulk haulers, car haulers, and more, we limit this report to dry vans and refrigerated van trailers in any of a number of configurations as the majority volume is in this segment.
+
+© 2019 North American Council for Freight Efficiency. All rights reserved. The contents of this document are provided for informational purposes only and do not constitute an endorsement of any product, service, industry practice, service provider, manufacturer, or manufacturing process. Nothing contained herein is intended to constitute legal, tax, or accounting advice, and NACFE assumes no liability for use of the report contents. No portion of this report or accompanying materials may be copied, reproduced, or distributed in any manner without express attribution to the North American Council for Freight Efficiency.
+
+EXECUTIVE SUMMARY MORE REGIONAL HAUL: AN OPPORTUNITY FOR TRUCKING?
 
 <!-- page: 8 -->
 Executive summary page.
@@ -40,16 +64,114 @@ Executive summary page.
 > Notes: Illustrative infographic connecting the 10 trends around a central tractor-trailer hauling cargo.
 
 <!-- page: 10 -->
-Executive summary page.
+
+> **Figure 1 — [Unnumbered photograph of a Sysco delivery truck parked on a brick-paved street]**
+> Type: photograph
+> Axes: none
+> Series: none
+> Values: none
+> Notes: Image courtesy of Schaller LLC
+
+# HOW AND WHY TO IMPROVE THE EFFICIENCY OF REGIONAL HAULING
+
+Currently, much of the freight movement in North America is similar to a pickup basketball game, with the different players interacting chaotically in the present moment with little coordinated effort. However, with new and upcoming technologies described in this paper, this pickup game can turn into a choreographed stage performance with many benefits to fleets, drivers, and society as a whole.
+
+## TRUCK DRIVERS
+
+The driver is likely the fundamental element underlying the ability of fleets to improve their regional freight efficiency. There are many factors that link truck drivers to improving efficiency in freight movement:
+
+**Driver shortage:** There has been a shortage of drivers for decades, causing many fleets to revise pay structures and benefits, relax speed limiter settings, invest in driver assistance technologies, and invest in new equipment.
+
+**The increased use of automation:** Increasing the use of vehicle automation can safely simplify the task of driving allowing more applicants to be accepted as drivers. Automation can also help maximize the driver's hours of service on-road paid time, move more product per day with available vehicles and drivers, and help reduce the impact of the driver shortage. These solutions will require both rethinking the loading docks and delivery areas at facilities and implementing new approaches to pairing drivers with tractors, but the technology exists today.
+
+**Increased freight capacity per driver:** The freight equation includes the driver, truck, trailer, and load. Increasing the capacity of individual trucks, or more precisely, the freight pounds carried per trip per driver, is one approach to improving efficiency with the existing pool of drivers, trucks, and trailers.
+
+**Increased build out of warehouses:** Freight infrastructure will continue to evolve, with greater use of local warehousing and last mile delivery. More warehouse means that last mile delivery can be accomplished with smaller trucks and even cars more readily safely driven by a larger population of individuals.
+
+**Reduction in driver detention time:** Optimizing driver's uptime is critical. Load matching services combined with independent GPS tracking of drivers, tractors, and trailers is certainly feasible with today's technology, bundled under the heading of telematics.
+
+**Reduction in traffic congestion impacts to trucking:** It is important to improve drivers' range potential per shift by reducing the impact of traffic congestion on driver mileage. NACFE concludes that increasing average speeds might be possible by predictive routing based on historical data and real time data.
+
+and implementing new approaches to pairing drivers with tractors, but the technology exists today.
+
+**Increased freight capacity per driver:** The freight equation includes the driver, truck, trailer, and load. Increasing the capacity of individual trucks, or more precisely, the freight pounds carried per trip per driver, is one approach to improving efficiency with the existing pool of drivers, trucks, and trailers.
+
+**Increased build out of warehouses:** Freight infrastructure will continue to evolve, with greater use of local warehousing and last mile delivery. More warehouse means that last mile delivery can be accomplished with smaller trucks and even cars more readily safely driven by a larger population of individuals.
+
+**Reduction in driver detention time:** Optimizing driver's uptime is critical. Load matching services combined with independent GPS tracking of drivers, tractors, and trailers is certainly feasible with today's technology, bundled under the heading of telematics.
+
+**Reduction in traffic congestion impacts to trucking:** It is important to improve drivers' range potential per shift by reducing the impact of traffic congestion on driver mileage. NACFE concludes that increasing average speeds might be possible by predictive routing based on historical data and real time data.
+
+EXECUTIVE SUMMARY MORE REGIONAL HAUL: AN OPPORTUNITY FOR TRUCKING?
 
 <!-- page: 11 -->
-Executive summary page.
+
+Improvements in locating parking: Rapidly locating parking has become a significant challenge to drivers. There are many opportunities to improve this including giving drivers real-time information integrated into their route and hours of service; improved asset management through capitalizing on analysis of GPS tracking data to show where equipment is sitting, under-utilized; or even automating the tractors.
+
+Driver pay and benefits: The traditional business model for trucking freight is that drivers are paid by the mile. In addition to increases in pay and benefits, the future may see more frequent changes to the driver compensation schemes such as straight salary pay, base salary pay plus mileage, or, tiered pay based on miles driven in combination with days away from home, or other options.
+
+Uptime: Uptime, and its converse, downtime, are factors that restrict driver on-road time moving freight. There are many ways to increase uptime including improved ability for real-time monitoring of pending problems, continuous asset tracking and geo-fencing for in-route scheduling of preventive maintenance, and over-the-air programming to roll out digital repairs to entire fleets without technicians needing to physically touch each vehicle or taking vehicles out of service for updates.
+
+Improved backhauls: The focus on improving freight per driver per day for regional operations inherently involves the backhaul, when drivers have to travel back to their home base or the next pick-up destination often without freight onboard. In today’s data-rich logistics environment, matching loads to trucks and drivers is the core function of a number of web-based logistic service providers, reducing empty backhauls.
+
+## INTENTIONAL PAIRING
+
+Regional operations use both "drop and hook" and "dedicated" trailers. A drop and hook trailer is dropped at a facility for loading or unloading while the tractor hooks another trailer on the next leg of a route. A driver may be randomly assigned to that tractor for that specific trip. A dedicated trailer is one that is consistently paired to a specific tractor during its daily operations. Drivers may be dedicated to the tractors, or they may be assigned each shift. Fleets prefer drop and hook operations where the tractor and trailer are not matched until the load is ready for transport. A smaller number of fleets pair their tractors and trailers.
+
+The tractor, trailer, and driver operate as a system when moving freight. Optimizing performance of that system starts by optimizing each of the three components—investing fleet resources in the best performing tractors, the best performing trailers, and the best performing drivers. However, the freight system today has a mix of tractor types and technology vintages, a mix of trailer types at various levels of configuration, and a mix of driver skill sets.
+
+Fortunately, today’s data-rich freight world could begin to prioritize pairing the best tractors with the best trailers and the best drivers to give fleets performance advantages on each route. NACFE has termed this "intentional pairing."
+
+## E-COMMERCE
+
+The ease and convenience of online shopping is growing the e-commerce industry. The increasing trend to greater online purchasing may continue, may accelerate, or may plateau, as the result of the complex competitive, demographic, and political forces combined with innovative technological advances. The future for regional trucks to facilitate e-commerce growth in the next decade is promising.
+
+## ZERO-EMISSION MANDATES
+
+There are a growing number of zero-emission mandates around the world. These mandates, along with market forces and sustainability goals, are making more regional freight fleets interested in low- and zero-emission vehicles. NACFE asserts that the available production level choices for Classes 7 and 8 zero- and near-zero-emission vehicles is small in 2019, but interest at several OEMs shows a future with greater volumes and capabilities.
+
+> **Figure — Photograph of a truck**
+> Type: photograph
+> Axes: none
+> Series: none
+> Values: none
+> Notes: Image courtesy of Schaller LLC
 
 <!-- page: 12 -->
-Executive summary page.
+
+## BATTERY ELECTRIC, HYBRID VEHICLES, AND ALTERNATIVE FUELS
+
+Battery electric, hybrid electric, and alternative fuel vehicles are well suited to the regional market because the duty cycle limits the daily range to less than 300 miles, and the operations tend to be focused around a central base of operations where infrastructure can be located to support the vehicles. The infrastructure may also be shared with urban delivery medium-duty vehicles such as described in NACFE’s Guidance Report *Medium Duty Electric Trucks: Cost of Ownership*.
+
+## CONCLUSION AND RECOMMENDATIONS
+
+NACFE confirms that there is a growth in regional haul operations versus over the road (OTR) operations driven by a combination of several factors:
+
+* Driver hiring and retention
+* Growth in e-commerce
+* The push toward immediate delivery
+* Growth in GPS-based asset tracking systems (tractor, trailer, load, and driver)
+* Advances in technologies such as electric and hybrid vehicles
+* Vehicle automation
+* Innovations in load matching systems
+* Increased use of long combination vehicles
+* Data collection and mining
+* Vehicle specialization
+
+The growth of regional haul has a great opportunity to help overcome some of the challenges of trucking. The focus on providing quality-of-life improvements for drivers should help with attracting new and experienced drivers and help lead to better retention. The shorter and more predictable routes mean greater opportunity for electric and alternatively fueled vehicles. If we can improve the coordination of regional haul and make it more of a choreographed stage performance rather than a pickup basketball game, we can capture even more benefits. This can happen using many of the technologies we describe in the report. The question is, how can we as an industry hasten this movement to better take advantage of its opportunities for drivers and electrification? We’re interested in hearing from others in the industry. Please join us for a dialogue at upcoming workshops.
+
+For more information visit: nacfe.org/events
+
+> **Figure 1 — FedEx Freight truck driving through a desert landscape**
+> Type: photograph
+> Axes: none
+> Series: none
+> Values: none
+> Notes: Image courtesy of Schaller LLC
 
 <!-- page: 13 -->
-Executive summary page.
+
+This page is an about us / sponsor information page (boilerplate).
 
 <!-- page: 14 -->
 More Regional Haul: An Opportunity for trucking?
