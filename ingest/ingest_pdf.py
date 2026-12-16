@@ -14,8 +14,10 @@ from the current working directory (see python-dotenv's find_dotenv).
 import argparse
 import json
 import os
+import hashlib
 import re
 import sys
+import tempfile
 import time
 from datetime import datetime, timezone
 from pathlib import Path
@@ -177,16 +179,30 @@ def ingest(pdf_path, source_id, model, published=None, force=False, window_size=
     windows = list(page_windows(total_pages, window_size=window_size))
     print(f"{pdf_path.name}: {total_pages} pages -> {len(windows)} call(s), model={model}")
 
+    # Finished windows are kept on disk (outside the repo) so a run that dies part-way -- Google's
+    # "503 high demand" can outlast every retry -- resumes with the windows it still needs instead of
+    # paying for the finished ones again. The key includes the PDF's hash, the model and the window
+    # bounds, so a changed PDF, model or window size never reuses a stale result. Deleted on success.
+    pdf_hash = hashlib.sha256(pdf_path.read_bytes()).hexdigest()[:12]
+    cache_dir = Path(tempfile.gettempdir()) / "nacfe_assist_ingest_cache" / f"{source_id}-{pdf_hash}"
+    cache_dir.mkdir(parents=True, exist_ok=True)
+
     all_window_blocks = []
     call_log = []
     for idx, (start, end) in enumerate(windows):
         print(f"  window {idx + 1}/{len(windows)}: pages {start}-{end}")
+        cache_file = cache_dir / f"{model}_{start}-{end}_of{total_pages}.txt"
+        if cache_file.exists():
+            print("    (reused from an earlier attempt)")
+            all_window_blocks.append(split_into_page_blocks(cache_file.read_text()))
+            continue
         pdf_bytes = extract_window_bytes(reader, start, end)
         prompt = build_prompt(base_prompt, start, end, total_pages, windowed)
         response = call_gemini(client, model, prompt, pdf_bytes)
         entry = log_call(source_id, start, end, model, response.usage_metadata, idx)
         call_log.append(entry)
         print(f"    tokens: prompt={entry['prompt_tokens']} output={entry['output_tokens']} total={entry['total_tokens']}")
+        cache_file.write_text(response.text)
         all_window_blocks.append(split_into_page_blocks(response.text))
 
     merged = {}
@@ -205,6 +221,9 @@ def ingest(pdf_path, source_id, model, published=None, force=False, window_size=
 
     SOURCES_DIR.mkdir(parents=True, exist_ok=True)
     out_path.write_text(final_md)
+    for f in cache_dir.glob("*.txt"):  # finished: the saved windows are no longer needed
+        f.unlink()
+    cache_dir.rmdir()
 
     total_tokens = sum(e["total_tokens"] or 0 for e in call_log)
     print(f"  wrote {out_path} ({len(order)} pages, {overwritten} overlap pages resolved, {total_tokens} total tokens)")
