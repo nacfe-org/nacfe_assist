@@ -2,7 +2,25 @@
 Cover page of the report: North American Council for Freight Efficiency Confidence Report, "An In-depth Look at TRACTOR & TRAILER AERODYNAMICS".
 
 <!-- page: 2 -->
-Abstract, quote from Rick Mihelic, legal notice, and cover photo attribution.
+
+> Decorative photograph of Rick Mihelic.
+
+“The physics of drag has not changed since 2020. What has changed is how much aerodynamic improvement now comes built into the truck and trailer from the factory. The question for fleets is no longer whether to add aero; it is how to verify what they are getting.”
+— Rick Mihelic, Director of Emerging Technologies, NACFE
+
+### ABSTRACT
+
+Aerodynamics is not a finished subject. This NACFE Confidence Report combines tractor and trailer aerodynamics into one report because the gap between the tractor and the trailer holds tremendous potential for savings. It covers sleeper and day cab tractor configurations, gap management, trailer side skirts, rear devices, underbody and wheel treatments, nose cones, and combination systems, plus fleet adoption, economics, and policy.
+
+At highway speed, about 65% of a Class 8 tractor-trailer’s tractive energy goes to overcoming aerodynamic drag. Wind-tunnel testing by the National Research Council of Canada shows a 2.7% drag reduction per foot of gap reduction. On a long-haul tractor-trailer, a bundle of side skirts, a rear device, and wheel covers can improve fuel economy by 5%, with a payback of 19 to 30 months. Realized savings run 55% to 90% of manufacturer ratings, so fleets should size purchases conservatively.
+
+For dry van and reefer fleets, the report recommends side skirts first, gap management second, and rear devices last. Weight-sensitive fleets should start with aerodynamic mud flaps. Regional day cabs remain underused and still meet the payback threshold. With no federal trailer mandate, the case rests on fuel savings, and aerodynamics also extends range for battery-electric and fuel-cell trucks.
+
+Cover photo provided by International
+
+> Decorative background photograph of an International tractor-trailer on a highway.
+
+© 2026 North American Council for Freight Efficiency. All rights reserved. The contents of this document are provided for informational purposes only and do not constitute an endorsement of any product, service, industry practice, service provider, manufacturer, or manufacturing process. Nothing contained herein is intended to constitute legal, tax, or accounting advice, and NACFE assumes no liability for use of the report contents. No portion of this report or accompanying materials may be copied, reproduced, or distributed in any manner without express attribution to the North American Council for Freight Efficiency.
 
 <!-- page: 3 -->
 Authors & Acknowledgements, Contacts, NACFE Technical Advisory Committee, and 2026 Fiscal Support logos.
