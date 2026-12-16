@@ -13,8 +13,13 @@ sponsors -- and anyone on a team list whose stated role is editor or designer.
 
 Usage:
     python ingest/build_study_team_roster.py --reports-dir /path/to/reports [--model gemini-3.6-flash]
+    python ingest/build_study_team_roster.py --only ENTRY_ID --pdf /path/to/report.pdf   # one new report
 
-Needs GEMINI_API (or GEMINI_API_FREE) in the environment or a .env file. Costs a few cents.
+The second form adds (or refreshes) a single report in the existing roster and leaves every other
+entry alone -- use it when a new report is ingested. Then run `python ingest/extract_people.py --write`.
+
+Needs GEMINI_INGEST_API, GEMINI_API or GEMINI_API_FREE in the environment or a .env file. Costs a
+few cents for the full run, a fraction of a cent for --only.
 """
 import argparse
 import json
@@ -139,19 +144,90 @@ def merge_variants(all_names):
     return people
 
 
+def people_from_credits(client, model, text, entry_id, hallucinated):
+    """The people a model finds on one credits page, each checked to appear verbatim in the page text
+    (names that do not are appended to `hallucinated` and dropped). Editors and designers are skipped."""
+    flat = norm_ws(text)
+    result = ask(client, model, text)
+    kept = []
+    for p in result.get("people", []):
+        name = re.sub(r"\s+", " ", str(p.get("name", ""))).strip()
+        if len(name.split()) < 2:
+            continue
+        if norm_ws(name) not in flat:
+            hallucinated.append((entry_id, name))
+            continue
+        role = str(p.get("role", "")).strip()
+        # An editor or designer listed among the team is not an author.
+        if re.search(r"(?i)\b(editors?|designers?|design director)\b", role):
+            continue
+        if any(k["name"] == name for k in kept):
+            continue
+        kept.append({"name": name, "role": role, "heading": str(p.get("heading", "")).strip(),
+                     "lead": bool(p.get("lead")) or bool(re.search(r"(?i)lead author", role))})
+    return kept
+
+
+def add_one_entry(client, args):
+    """Add (or refresh) ONE report in the existing roster, leaving every other entry untouched, so a
+    new report does not mean re-reading all of the others. Names are matched to people already in the
+    roster by surname plus an equivalent first name (Dave / David); anyone new is added."""
+    if not args.pdf:
+        sys.exit("--only needs --pdf <path to that report's PDF>")
+    roster = json.loads(ROSTER_PATH.read_text())
+    text = credits_text(args.pdf)
+    if text is None:
+        sys.exit("No study-team page found in that PDF. If it has a plain byline instead, add it by hand "
+                 "under 'authors' in ingest/people_overrides.json.")
+    hallucinated = []
+    kept = people_from_credits(client, args.model, text, args.only, hallucinated)
+    known = {}
+    for canonical, spellings in roster["people"].items():
+        for s in [canonical] + spellings:
+            last, first = surname_first(s)
+            known[(last, NICKNAMES.get(first, first))] = canonical
+    entry, seen, new_people = [], set(), []
+    for p in kept:
+        last, first = surname_first(p["name"])
+        canonical = known.get((last, NICKNAMES.get(first, first)))
+        if canonical is None:
+            canonical = p["name"]
+            roster["people"][canonical] = [p["name"]]
+            new_people.append(canonical)
+        elif p["name"] not in roster["people"][canonical]:
+            roster["people"][canonical].append(p["name"])
+        if canonical in seen:  # the same person listed twice on the page
+            continue
+        seen.add(canonical)
+        entry.append({**p, "name": canonical, "as_written": p["name"]})
+    roster["entries"][args.only] = entry
+    roster["people"] = dict(sorted(roster["people"].items()))
+    ROSTER_PATH.write_text(json.dumps(roster, indent=2, ensure_ascii=False))
+    print(f"{args.only}: {len(entry)} people on the study team: {[p['name'] + (' (lead author)' if p['lead'] else '') for p in entry]}")
+    print(f"new to the roster: {new_people or 'nobody'}")
+    print(f"names the model returned that are NOT in the page text (dropped): {hallucinated}")
+
+
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--reports-dir", required=True)
+    ap.add_argument("--reports-dir", help="folder of report PDFs (required unless --only is used)")
     ap.add_argument("--model", default=DEFAULT_MODEL)
+    ap.add_argument("--only", metavar="ENTRY_ID", help="add or refresh just this catalog entry, keeping the rest of the roster")
+    ap.add_argument("--pdf", help="with --only: the PDF of that report")
     args = ap.parse_args()
 
     from dotenv import find_dotenv, load_dotenv
     from google import genai
     load_dotenv(find_dotenv(usecwd=True))
-    key = os.getenv("GEMINI_API") or os.getenv("GEMINI_API_FREE")
+    key = os.getenv("GEMINI_INGEST_API") or os.getenv("GEMINI_API") or os.getenv("GEMINI_API_FREE")
     if not key:
-        sys.exit("Set GEMINI_API (or GEMINI_API_FREE) in the environment or a .env file.")
+        sys.exit("Set GEMINI_INGEST_API, GEMINI_API or GEMINI_API_FREE in the environment or a .env file.")
     client = genai.Client(api_key=key)
+
+    if args.only:
+        return add_one_entry(client, args)
+    if not args.reports_dir:
+        sys.exit("--reports-dir is required (or use --only ENTRY_ID --pdf PATH to add a single report)")
 
     catalog = json.loads(ep.CATALOG_PATH.read_text())
     docs = [e for e in catalog if e["media"]["kind"] == "pdf"]
@@ -169,24 +245,7 @@ def main():
         if text is None:
             no_page.append(e["id"])
             continue
-        flat = norm_ws(text)
-        result = ask(client, args.model, text)
-        kept = []
-        for p in result.get("people", []):
-            name = re.sub(r"\s+", " ", str(p.get("name", ""))).strip()
-            if len(name.split()) < 2:
-                continue
-            if norm_ws(name) not in flat:
-                hallucinated.append((e["id"], name))
-                continue
-            role = str(p.get("role", "")).strip()
-            # An editor or designer listed among the team is not an author.
-            if re.search(r"(?i)\b(editors?|designers?|design director)\b", role):
-                continue
-            if any(k["name"] == name for k in kept):
-                continue
-            kept.append({"name": name, "role": role, "heading": str(p.get("heading", "")).strip(),
-                         "lead": bool(p.get("lead")) or bool(re.search(r"(?i)lead author", role))})
+        kept = people_from_credits(client, args.model, text, e["id"], hallucinated)
         raw[e["id"]] = kept
         print(f"{e['id'][:58]:58s} {len(kept):2d} people", flush=True)
 
