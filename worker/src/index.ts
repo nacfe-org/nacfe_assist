@@ -1715,6 +1715,10 @@ async function githubApi(env: Env, path: string, init: RequestInit = {}): Promis
       authorization: `Bearer ${env.GITHUB_ACTIONS_TOKEN}`,
       accept: "application/vnd.github+json",
       "x-github-api-version": "2022-11-28",
+      // GitHub rejects any API request without a User-Agent ("403 Request forbidden by administrative
+      // rules"). A Worker's fetch sends none, and the console's Add source / Retire buttons failed
+      // with a 403 until this was added.
+      "user-agent": "nacfe-assist-worker (https://github.com/yunsupark/nacfe_assist)",
       ...(init.headers as Record<string, string> | undefined),
     },
   });
@@ -1733,7 +1737,31 @@ async function githubDispatchWorkflow(
   if (res.status === 204) return { ok: true };
   const detail = await res.text().catch(() => "");
   console.error(`githubDispatchWorkflow(${workflowFile}) failed: ${res.status} ${detail.slice(0, 300)}`);
-  return { ok: false, error: `GitHub dispatch failed (${res.status}) -- check GITHUB_ACTIONS_TOKEN hasn't expired` };
+  return { ok: false, error: describeGithubFailure(res.status, detail) };
+}
+
+/** What to tell the admin when GitHub refuses the dispatch. The old message blamed an expired token
+ * for every status, which sent a 403 (really a missing User-Agent header) down the wrong path. This one
+ * says what the status means and includes GitHub's own wording. The console is admin-only and GitHub's
+ * error text carries no secrets, so showing it is safe. */
+function describeGithubFailure(status: number, body: string): string {
+  let message = "";
+  try {
+    const parsed = JSON.parse(body) as { message?: unknown };
+    if (typeof parsed.message === "string") message = parsed.message;
+  } catch {
+    message = body;
+  }
+  message = message.replace(/\s+/g, " ").trim().slice(0, 200);
+  const said = message ? ` GitHub said: "${message}"` : "";
+  if (status === 401) {
+    return `GitHub rejected the token (401): it is invalid or has expired. Set a new GITHUB_ACTIONS_TOKEN.${said}`;
+  }
+  if (status === 403 || status === 404) {
+    return `GitHub refused the request (${status}). Check that GITHUB_ACTIONS_TOKEN has Actions: read and write access to ${GITHUB_REPO}.${said}`;
+  }
+  if (status === 422) return `GitHub rejected the request (422).${said}`;
+  return `GitHub dispatch failed (${status}).${said}`;
 }
 
 interface PendingItem {
