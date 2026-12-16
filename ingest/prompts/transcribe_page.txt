@@ -33,8 +33,15 @@ Rules:
 5. Transcribe footnotes, source citations, and figure source lines. They matter for
    provenance.
 
-6. For cover pages, tables of contents, acknowledgements, and blank pages, emit the page
-   anchor and a single line describing what the page is. Do not transcribe them further.
+6. Collapse ONLY pages that are purely boilerplate: the cover page, the table of contents
+   and table of figures, the authors / acknowledgements / fiscal-support / sponsors page,
+   the copyright page, an "about us" page, and blank pages. For those, emit the page
+   anchor and a single line describing what the page is.
+   Transcribe EVERYTHING ELSE in full, even if it is near the front of the document or
+   mostly graphics: an abstract, a foreword or introductory message, an executive summary
+   (every page of it -- apply rule 4 to its figures), a list of participating fleets or
+   organizations, and any page with findings, data, or recommendations. When unsure,
+   transcribe the page.
 
 7. Never add a fact that is not on the page. Never resolve a question the page leaves
    open. If text is illegible, write [illegible] rather than guessing.
