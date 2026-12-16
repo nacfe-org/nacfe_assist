@@ -1410,8 +1410,8 @@
     "duty_cycles": [],
     "fleets_studied": [],
     "supersedes": null,
-    "superseded_by": null,
-    "status": "current",
+    "superseded_by": "confidence-report-tractor-trailer-aerodynamics-2026",
+    "status": "superseded",
     "abstract": "This NACFE Confidence Report, published September 9, 2020, evaluates aerodynamic devices for Class 8 day cab and sleeper tractors pulling 53-foot van trailers. It covers OEM base-model aerodynamics, chassis fairings, wheel covers, vented mud flaps, cab and roof extenders, mirrors and camera systems, and deployable tractor-trailer gap reducers, drawing on wind-tunnel testing, CFD analysis, and NACFE fleet field data. The report rates NACFE confidence and expected payback for adopting aerodynamic tractor packages — full aero sleeper, aero day cab, partial aero sleeper, non-aero day cab, and classic sleeper — via its standard confidence-matrix methodology.",
     "key_findings": [
       "Chassis fairings/skirts deliver 2% to 4% fuel economy improvement for aerodynamic tractors pulling 53' van trailers",
@@ -16028,5 +16028,73 @@
     "token_count": 3135,
     "ingested": "2026-10-10",
     "ingest_model": "gemini-3.6-flash"
+  },
+  {
+    "id": "confidence-report-tractor-trailer-aerodynamics-2026",
+    "title": "An In-depth Look at Tractor & Trailer Aerodynamics",
+    "type": "confidence_report",
+    "published": "2026-10",
+    "authors": [
+      "Dean Bushey (lead author)",
+      "Rick Mihelic",
+      "Mike Roeth"
+    ],
+    "url": "https://nacfe.org/research/technology/tractor-trailer-aero/",
+    "media": {
+      "kind": "pdf",
+      "pages": 175
+    },
+    "topics": [
+      "tractor aerodynamics",
+      "trailer aerodynamics",
+      "active gap closure",
+      "side skirts",
+      "day cab aerodynamics",
+      "fuel economy",
+      "SuperTruck",
+      "total cost of ownership"
+    ],
+    "vehicle_classes": [
+      8
+    ],
+    "duty_cycles": [
+      "long haul",
+      "regional haul"
+    ],
+    "fleets_studied": [
+      "Schneider National",
+      "PepsiCo",
+      "PITT OHIO",
+      "Penske Truck Leasing",
+      "Frito-Lay",
+      "Covenant Logistics",
+      "Walmart",
+      "Mesilla Valley Transportation"
+    ],
+    "supersedes": [
+      "confidence-report-tractor-aerodynamic-devices-2020"
+    ],
+    "superseded_by": null,
+    "status": "current",
+    "abstract": "This combined confidence report evaluates Class 8 tractor and trailer aerodynamics from an integrated systems perspective, updating and replacing NACFE's separate Tractor and Trailer Aerodynamics Confidence Reports. It covers sleeper and day cab tractor configurations, static and active tractor-trailer gap management, trailer side skirts, rear devices, underbody and wheel treatments, and aerodynamic mud flaps. Drawing on two decades of fleet adoption data, OEM design updates, SuperTruck demonstrator results, testing standards, and payback under changing fuel prices, it assigns confidence ratings and prioritized best-next-step recommendations for fleets, OEMs, researchers, and policymakers.",
+    "key_findings": [
+      "Overcoming aerodynamic drag consumes roughly 65% of a Class 8 tractor-trailer's tractive energy at highway cruise speeds.",
+      "All five SuperTruck 2 teams beat the Department of Energy's 100% freight-efficiency goal, with results of 105% to 170% against the 2009 baseline, by treating the tractor, trailer, and gap as one system.",
+      "NRC Canada's figure of 2.6% to 2.7% drag reduction for every foot of tractor-trailer gap closed still stands, with diminishing returns for further closure beyond roughly 18 inches.",
+      "Realized fleet fuel savings typically run 55% to 90% of the manufacturer's rated figure, so purchases should be sized from the conservative end.",
+      "Trailer side skirts remain the most widely adopted trailer aerodynamic device at 67% adoption (down from a 79% peak in 2015), while rear devices such as boat tails, which peaked near 32%, are in decline because of driver compliance and maintenance problems."
+    ],
+    "data_available": [
+      "Tractor configuration confidence matrix",
+      "Trailer device confidence matrix",
+      "Class 8 drag force and aerodynamic power demand by speed table",
+      "Fleet fuel savings payback by operating archetype and fuel price scenario",
+      "Historical technology adoption rates from NACFE Fleet Fuel Studies (2003-2023)",
+      "SuperTruck 1 vs SuperTruck 2 performance ceiling comparison table",
+      "CARB and EPA regulatory timelines for trailer aerodynamics"
+    ],
+    "token_count": 124059,
+    "ingested": "2026-12-16",
+    "ingest_model": "gemini-3.5-flash-lite"
   }
 ]
