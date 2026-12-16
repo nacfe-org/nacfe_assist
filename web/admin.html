@@ -230,15 +230,19 @@
             <label>Catalog type</label>
             <select id="ingest-catalog-type"></select>
           </div>
+        </div>
+        <div class="row">
           <div>
             <label>URL</label>
             <input type="url" id="ingest-url" placeholder="https://" />
+            <p class="muted" id="ingest-url-hint" style="margin:4px 0 0"></p>
           </div>
         </div>
         <div class="row" id="ingest-title-row">
           <div>
             <label id="ingest-title-label">Title (required)</label>
             <input type="text" id="ingest-title" />
+            <p class="muted" id="ingest-title-hint" style="margin:4px 0 0"></p>
           </div>
         </div>
         <div class="row" id="ingest-podcast-row" style="display:none">
@@ -646,7 +650,7 @@
     thought_leadership: "Thought leadership",
     run_on_less: "Run on Less report",
     article: "Article",
-    fleet_fuel_study: "Fleet fuel study"
+    fleet_fuel_study: "Fleet Efficiency Study"
   };
 
   function updateIngestForm() {
@@ -661,6 +665,28 @@
     document.getElementById("ingest-title-row").style.display = isPodcast ? "none" : "";
     document.getElementById("ingest-title-label").textContent =
       kind === "video" ? "Title (required)" : "Title (optional, used for the file name)";
+
+    // Hints that change with the kind. The title becomes the source's file name / id: lowercased, every
+    // run of spaces, underscores and punctuation turned into one hyphen, cut at 60 characters, with the
+    // year added (see "Derive a source id" in .github/workflows/ingest-source.yml).
+    var urlInput = document.getElementById("ingest-url");
+    var urlHint = document.getElementById("ingest-url-hint");
+    var titleInput = document.getElementById("ingest-title");
+    var titleHint = document.getElementById("ingest-title-hint");
+    if (kind === "pdf") {
+      urlInput.placeholder = "https://nacfe.org/...";
+      urlHint.textContent = "For a report, use the download link for the report's PDF from the nacfe.org website. The link is recorded on GitHub, which is public.";
+      titleInput.placeholder = "e.g. Confidence Report Tractor Trailer Aerodynamics";
+      titleHint.textContent = "Type the report title as it appears. It becomes the file name: lowercase with hyphens between the words, and the year added (for example confidence-report-tractor-trailer-aerodynamics-2026). Titles over about 55 characters get cut off, so shorten long ones. Leave it blank for a random name.";
+    } else if (kind === "podcast") {
+      urlInput.placeholder = "https://www.youtube.com/watch?v=...";
+      urlHint.textContent = "The YouTube link for the episode. Its captions are used.";
+    } else {
+      urlInput.placeholder = "https://www.youtube.com/watch?v=...";
+      urlHint.textContent = "The YouTube link for the video.";
+      titleInput.placeholder = "e.g. Charging as a Service webinar";
+      titleHint.textContent = "Used as the video's title and as its file name (lowercase, with hyphens, and the year added).";
+    }
   }
   document.getElementById("ingest-kind").addEventListener("change", updateIngestForm);
   updateIngestForm();
