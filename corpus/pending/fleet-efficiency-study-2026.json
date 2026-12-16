@@ -1,0 +1,51 @@
+{
+  "id": "fleet-efficiency-study-2026",
+  "title": "2026 Fleet Efficiency Study",
+  "type": "confidence_report",
+  "published": "2026-11",
+  "topics": [
+    "fuel economy",
+    "technology adoption",
+    "freight efficiency",
+    "linehaul",
+    "regional haul",
+    "diesel fuel prices",
+    "trade cycle"
+  ],
+  "vehicle_classes": [
+    8
+  ],
+  "duty_cycles": [
+    "linehaul",
+    "regional haul",
+    "long haul"
+  ],
+  "fleets_studied": [
+    "Schneider",
+    "C&S Wholesale Grocers",
+    "Nussbaum"
+  ],
+  "abstract": "This 2026 Fleet Efficiency Study tracks the real-world adoption of over 80 fuel-saving technologies and operational practices across 29 Class 8 freight fleets over a 23-year period (2003–2025). The report breaks down technology adoption rates and fuel economy metrics separately for linehaul and regional-haul duty cycles. Utilizing fleet IFTA data and Geotab telematics, it evaluates how OEM advancements, powertrain downspeeding, vehicle trade cycles, and structural shifts toward regional haul impact fleet MPG, finding that study fleets reached an average of 7.48 MPG in 2025.",
+  "key_findings": [
+    "Participating fleets reached a record fleet-wide average fuel economy of 7.48 MPG in 2025 (an 18% improvement since 2010), with linehaul fleets achieving 7.96 MPG and regional-haul fleets averaging 7.29 MPG.",
+    "Higher adoption rates of fuel-saving technologies consistently correlate with higher fleet MPG throughout the study history.",
+    "Model-matched telematics analysis shows linehaul truck fuel economy improves by an average of 1.3% per model year, compared to 0.7% for regional-haul trucks.",
+    "Extending a linehaul fleet's trade cycle from 3 years to 6 years increases fuel cost by only 1.6 cents per mile at $4.15/gal diesel.",
+    "Regional-haul fleets grew from 35% of study participants in 2010 to 57% in 2025, reflecting broader supply chain shifts to shorter routes."
+  ],
+  "data_available": [
+    "average marginal costs per mile 2016-2025",
+    "annual U.S. diesel fuel prices",
+    "technology adoption S-curves",
+    "technology adoption by category and duty cycle",
+    "5-year average MPG by fleet adoption rate group",
+    "model-matched fuel economy index by truck model year",
+    "fuel cost breakdown by trade cycle length",
+    "vehicle miles traveled (VMT) and MPG trends"
+  ],
+  "status": "current",
+  "supersedes": null,
+  "superseded_by": null,
+  "_draft": true,
+  "_draft_model": "gemini-3.6-flash"
+}
