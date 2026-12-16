@@ -2,10 +2,46 @@
 Cover page: 2026 Fleet Efficiency Study
 
 <!-- page: 2 -->
-Abstract and introductory message from NACFE.
+
+# ABSTRACT
+
+This is the 11th update of the North American Council for Freight Efficiency’s (NACFE) 2012 inaugural study that has been described as an important read for anyone working in this area. This report incorporates technology adoption and efficiency that now includes data from 2024 and 2025.
+
+The findings of this report should prove invaluable to efforts both to improve the fuel economy of a fleet and to develop and deliver fuel efficiency products to the marketplace.
+
+The scope of this work encompassed Class 8 tractors (day cabs and sleepers) and trailers in regional and long-haul applications.
+
+> “For more than 20 years, the fleets in this study have shown that steady, deliberate investment in proven technologies pays off. In 2025, our linehaul fleets reached an all-time high of 7.96 MPG, and regional fleets reached 7.29 MPG. Those gains are the result of fleets choosing efficiency truck after truck, year after year, and our analysis shows that this is also happening across the industry. We should be proud of that.”
+>
+> — **Mike Roeth**, Executive Director, NACFE
+
+> Decorative photograph of Mike Roeth and NACFE Fleet Efficiency Study logo graphic.
+
+© 2026 North American Council for Freight Efficiency. All rights reserved. The contents of this document are provided for informational purposes only and do not constitute an endorsement of any product, service, industry practice, service provider, manufacturer, or manufacturing process. Nothing contained herein is intended to constitute legal, tax, or accounting advice, and NACFE assumes no liability for use of the report contents. No portion of this report or accompanying materials may be copied, reproduced, or distributed in any manner without express attribution to the North American Council for Freight Efficiency.
 
 <!-- page: 3 -->
-Participating fleets list.
+
+# PARTICIPATING FLEETS
+
+> Decorative NACFE Fleet Efficiency Study logo graphic and background photograph.
+
+## REAL FLEETS. REAL EXPERIENCE.
+
+* CR ENGLAND
+* FRITO-LAY
+* JB HUNT
+* KEHE DISTRIBUTORS
+* MELTON TRUCK LINES
+* MESILLA VALLEY TRANSPORTATION
+* MAVERICK
+* NFI
+* NUSSBAUM TRANSPORTATION
+* PEPSI BEVERAGE
+* PILOT FLYING J
+* PITT OHIO
+* RYDER
+* SCHNEIDER
+* US FOODS
 
 <!-- page: 4 -->
 Authors, acknowledgements, and fiscal support.
@@ -20,31 +56,257 @@ Table of Contents (numbered page 6).
 Table of Figures (numbered page 7).
 
 <!-- page: 8 -->
-Executive Summary: 2024 Fleet Fuel Study (numbered page 8).
+
+> **Photograph**
+> Type: photograph
+> Notes: Class 8 tractor-trailer driving on a coastal highway.
+
+# 2026 FLEET EFFICIENCY STUDY
+
+The Fleet Efficiency Study (FES) contains the results of a deep-dive investigation into the adoption of various products and practices for improving freight efficiency among 29 major North American fleets. Fleets shared with North American Council for Freight Efficiency (NACFE) their purchase and use of 80+ technologies going back to 2003.
+
+By this report, completed in 2026, NACFE has accumulated data on the purchasing habits of 29 fleets. To be included in this dataset, fleets provided data on the tractors and trailers for which they specified the features (technologies) and purchased the fuel for the tractors. This makes for a clean dataset for comparing the fuel efficiency to the adoption decisions.
+
+The fleets have been very consistent in providing data for this report, but over the years, some fleets continue to participate, others elect not to and are replaced by others. NACFE keeps each fleet's data in the dataset and notes where any particulate fleet's participation, or lack thereof affected the results in a meaningful way. For 2026, 15 fleets provided data for their 2024 and 2025 operations. In total, 29 fleets have provided data over the 14 years of the study.
+
+NACFE thanks the participating fleets for offering such important information to the rest of the industry. This study provides a benchmarking opportunity for participating fleets to continue to improve their operations and increase freight efficiency.
+
+If you are interested in joining this study, please contact NACFE at mike.roeth@nacfe.org. For other fleets, the details in this study will provide a roadmap for your consideration of technologies and practices to help reduce fuel costs.
+
+### ACKNOWLEDGMENTS
+
+**NACFE Report Team:**
+* **Yunsu Park**, Lead Author, Director of Engineering, NACFE
+* **Mike Roeth**, Executive Director, NACFE
+* **Mike McHorse**, Director of Industry Engagement, NACFE
+* **Bruce Stockton**, Senior Fleet Consultant, NACFE
+* **Denise Rondini**, Director of Communications, NACFE
+* **Kim Ehrenhaft**, Design Director, NACFE
+
+© 2026 North American Council for Freight Efficiency. All rights reserved. The contents of this document are provided for informational purposes only and do not constitute an endorsement of any product, service, industry practice, service provider, manufacturer, or manufacturing process. Nothing contained herein is intended to constitute legal, tax, or accounting advice, and NACFE assumes no liability for use of the report contents. No portion of this report or accompanying materials may be copied, reproduced, or distributed in any manner without express attribution to the North American Council for Freight Efficiency.
+
+EXECUTIVE SUMMARY: 2024 FLEET FUEL STUDY
 
 <!-- page: 9 -->
-Executive Summary: 2024 Fleet Fuel Study (numbered page 02).
+
+02  
+EXECUTIVE SUMMARY: 2024 FLEET FUEL STUDY
+
+## About NACFE’s Fleet Efficiency Study
+
+This is the 11th update of the North American Council for Freight Efficiency’s (NACFE) 2012 inaugural study that has been described as an important read for anyone working in this area. This report incorporates technology adoption and efficiency that now includes data from 2024 and 2025.
+
+The findings of this report should prove invaluable to efforts both to improve the fuel economy of a fleet and to develop and deliver fuel efficiency products to the marketplace.
+
+The scope of this work encompassed Class 8 tractors (day cabs and sleepers) and trailers in regional- and long-haul applications. Fleets providing data for this 2026 study include:
+
+> **Figure — Participating Fleets**
+> Type: logo composite
+> Series: Fleet logos
+> Values: C.R. England, Frito Lay, J.B. Hunt, KeHE, Maverick Transportation LLC, Melton Truck Lines, Inc., Mesilla Valley Transportation, NFI, Nussbaum, Pepsi, Pilot Flying J, Pitt Ohio, Ryder, Schneider, US Foods.
+> Notes: Logos representing the fleets participating in the 2026 study.
+
+The primary goal of the report is to study the fleets’ levels of adoption of 86 technologies and practices, and the savings those drove in each organization. All 86 technologies are currently available and not prototypes, validation test units, or pre-production units. This study focuses on technologies purchased and implemented onto a fleet’s trucks and trailers. In certain cases, fleets were asked if they had retrofitted any of the devices on their equipment, but this was done for context and is not included in the adoption data.
 
 <!-- page: 10 -->
-Executive Summary: 2026 Fleet Efficiency Study (numbered page 03).
+
+03  
+EXECUTIVE SUMMARY: 2026 FLEET EFFICIENCY STUDY
+
+This report covers the findings of NACFE’s Fleet Efficiency Study (FES – formerly known as the Fleet Fuel Study). For 14 years, NACFE has studied the adoption rate of 80+ technologies and practices that improve freight efficiency. The FES provides real-world insight on what fleets are doing to get more miles from a gallon of diesel fuel and is based on the premise that regardless of the cost, fuel represents a significant portion of a fleet’s total operating costs.
+
+Over the years, the report has evolved and been modernized. This iteration brings some significant improvements. To start, it has been renamed the Fleet Efficiency Study (FES). The new name more directly captures the study’s core purpose — tracking which technologies and practices fleets are adopting — without a bias toward any particular technology.
+
+For this year’s report NACFE updated the technologies covered in the survey. If there are no production systems available of a particular technology or if the technology has become standard at all of the truck OEMs, it was removed from the survey. In total, six technologies or practices were removed while two new ones were added bringing the total of technologies studied to 82. See ES1.
+
+For the first time in the history of this report, MPG data has been split by linehaul and regional-haul duty cycles. Our data has consistently shown that fleets operating in different duty cycles adopt technologies at different rates, and this update will allow us to reflect that more clearly. In addition, participating fleets had an easier method for providing data to NACFE through an online portal. The portal not only made data entry easier but also allowed fleets to benchmark other participating fleets by duty cycle.
+
+The study draws on the fleets’ annual truck purchases going back as far as 2003 through 2025, recording the share that included each of more than 80 currently
+
+> **Figure ES1 — TECHNOLOGY DELETIONS AND ADDITIONS IN THE 2026 FLEET EFFICIENCY STUDY**
+> Type: diagram / summary chart
+> Series: Technologies Removed, Technologies Added
+> Values:
+> - Technologies Removed: Thermal Storage System; Truckstop electrification (snorkel type); Aero hoods and fenders; Aerodynamic bumpers; Aerodynamic mirrors; Platooning capable
+> - Technologies Added: Company-paid reserved parking; Renewable fuel
+> Notes: Six technologies or practices were removed while two new ones were added to the 2026 Fleet Efficiency Study survey.
 
 <!-- page: 11 -->
-Executive Summary: 2026 Fleet Efficiency Study (numbered page 04).
+
+04  
+EXECUTIVE SUMMARY: 2026 FLEET EFFICIENCY STUDY
+
+available fuel-saving technologies. From these data, the report builds adoption curves for every technology, shows how adoption varies across fleets, and tracks the fleets’ average fuel economy over all 23 years. See Figure ES2.
+
+The percent adoption of a technology is a measure of the rate at which fleets purchased a given technology or implemented a given practice in any year. Over the years, NACFE has developed two measures of adoption — fleet decision adoption and technology unit adoption.
+
+## Technology Adoption by the Fleets
+
+As is true for nearly all products, trucking end users tend to fall into different categories when new product offerings become available. Some adopt early while some wait to learn from the experience of others. The 29 fleets in this study are no different. Over the course of the study, 12 fleets have had adoption rates of more than 50%. Some fleets have increased their adoption steadily over the years, most likely adding technologies at a greater proportion in subsequent years. Other fleets may test a new technology on a small number of trucks and then adopt the ones they believe are successful at 100% in the following years.
+
+It is important to note that no fleet could adopt all technologies on a single tractor-trailer combination, as some are “competing” solutions for a single function. For instance, a truck would not have both a diesel auxiliary power unit and an electric auxiliary power unit. The maximum adoption by a fleet would be around 65%, depending on the set of technology combinations. The fleets in this year’s study range from having 17% to just over 60% of the available technologies in use on their tractors and trailers.
+
+Technologies in the practices and powertrain categories are the most widely adopted across both duty cycles. As expected, linehaul fleets adopt tractor aerodynamic technologies at higher rates than regional-haul fleets. Also expected is that linehaul fleets are more likely to invest in idle reduction technologies since idling is likely to represent a larger portion of the fuel spend in a linehaul duty cycle.
+
+Notable in the data is a sharp decline in the tractor
+
+> **Figure ES2 — ALL ADOPTION CURVES**
+> Type: line chart
+> Axes: Year (2003 to 2025) vs % Adoption (0% to 100%)
+> Series: All tech series · Combined Duty Cycles
+> Values: Multiple lines showing individual technology adoption trajectories from 2003 through 2025 across 0% to 100% adoption.
+> Notes: Illustrates adoption curves over time for all technologies tracked.
 
 <!-- page: 12 -->
-Executive Summary: 2026 Fleet Efficiency Study (numbered page 05).
+
+05  
+EXECUTIVE SUMMARY: 2026 FLEET EFFICIENCY STUDY
+
+aerodynamics category in both duty cycles over the most recent two years of the study. While adoption of these technologies had been plateauing over the longer term, the recent drop reflects a methodological change rather than a true behavioral shift: three technologies that had reached 100% or near-100% adoption in prior reports were removed from this year’s survey on the grounds that they have become standard equipment — no longer a discretionary choice fleets are actively making.
+
+Also notable is a decline in the adoption of trailer aerodynamics. This is unfortunately an artifact of fleet mix. Several fleets that had reported adoption of trailer aerodynamic technologies in prior years chose not to participate in this year’s study while new fleets that did participate had a lower adoption rate in that category. Had we maintained the same fleet population, this category would likely be flat or even a slight increase.
+
+Every year fleets in this study make decisions on their new truck and trailer purchases that affect freight efficiency. In some cases, they started buying new technologies, stopped buying some, continued to buy others, or increased or decreased the percentage of trucks and trailers with fuel economy devices.
+
+Technologies with the largest gains in adoption by these fleets, when comparing their purchases in the latest most recent year to those from the prior study (2023), are shown in ES3.
+
+> **Figure ES3 — TECHNOLOGIES WITH THE GREATEST ADOPTION INCREASE**
+> Type: summary table
+> Notes: YOY Adoption Increases (Balanced Panel), Combined · 2023 -> 2025
+
+| Technology | 2025 | YOY |
+| :--- | :--- | :--- |
+| Engine parameters set for fuel economy | 100.0% | +32% |
+| In cab Cameras | 100.0% | +25% |
+| Routing optimization | 92.8% | +50% |
+| Vehicle Data Analysis for Fuel Efficiency | 92.8% | +26% |
+| Downspeeding (Final drive ratio<2.7:1) | 84.8% | +37% |
+| Diesel Fired Heater | 77.8% | +35% |
+| Shift to Neutral | 72.8% | +39% |
+| Reduce empty miles | 71.7% | +39% |
+| Battery HVAC | 65.9% | +68% |
+| Direct drive transmission | 58.1% | +43% |
+| Engine Start/Stop for HVAC | 53.1% | +79% |
+| Tire pressure monitoring - tractor | 50.5% | +93% |
+| Vented mud flaps - tractors | 49.4% | +73% |
+| Aluminum wheels trailers | 46.7% | +95% |
+| Smart Air Dryer/Compressor | 33.9% | +149% |
 
 <!-- page: 13 -->
-Executive Summary: 2026 Fleet Efficiency Study (numbered page 06).
+
+06  
+EXECUTIVE SUMMARY: 2026 FLEET EFFICIENCY STUDY
+
+Higher adoption rates correlate to higher MPG throughout the 14 years for which NACFE has collected data. Fleets with the highest adoption rates consistently achieve the highest MPGs. Of note is that early in the study, very few fleets had adoption rates greater than 30% and none were above 50%. In fact, the first fleet did not achieve an average adoption rate above 50% until 2014. The mix has shifted very rapidly over the years. Since 2016, more than half of the FES participating fleets have had an average adoption rate above 40%.
+
+ES4 shows that adoption improved, in aggregate as it has in prior years, and helped to deliver fuel savings. Fleet-averaged fuel economy across all fleets has increased by 18% since 2010 which equates to a 1.1% year-over-year improvement for 15 years. This increase occurred despite the fact that the mix of fleets in the study has skewed more toward regional-haul fleets which typically have higher fuel consumption due to the nature of their routes and the types of trucks they purchase. For 2025, the linehaul FES MPG reached an all-time high of 7.96 MPG while regional haul MPG was 7.29 MPG. In 2010, fleets that we categorized as regional haul were 35% of the participants. In 2025, that number rose to 57%.
+
+In 2024, at an average 7.4 MPG versus 7.1 MPG (the latest comparable year for Federal Highway Administration (FHWA) data), the studied fleets were more profitable on every truck by $2,373 ($0.024/mile) because of reduced fuel cost versus the average combination truck in the US assuming 100,000 miles per year and the average cost of fuel in 2024. That gap has narrowed in recent years as the FHWA number has increased very dramatically since 2019. At the current 2026 fuel prices, which are at a relative historic high, the savings were $3,520 per truck. For the fleets that contributed data to the FES this year, across their respective fleets, this amounts to a savings of more than $200 million.
+
+> **Figure ES4 — IFTA FHWA AND FFS MPG BY DUTY CYCLE OVER THE STUDY PERIOD**
+> Type: dual-axis line chart
+> Axes: Year (2003 to 2025) vs MPG (5.5 to 8.0) and Adoption % (0% to 60%)
+> Series: All US Trucks (FHWA), LH Adoption, Line Haul MPG, RH Adoption, Regional Haul MPG
+> Values:
+> - Line Haul MPG (2025): 7.96 MPG
+> - Regional Haul MPG (2025): 7.29 MPG
+> - All US Trucks (FHWA) (2024): 7.1 MPG
+> - LH Adoption (2025): approx. 60%
+> - RH Adoption (2025): approx. 45%
+> Notes: LH and RH duty cycles — diesel/biodiesel. Compares FHWA average combination truck fuel economy to FES fleet performance by duty cycle.
 
 <!-- page: 14 -->
-Executive Summary: 2026 Fleet Efficiency Study (numbered page 07).
+
+07  
+EXECUTIVE SUMMARY: 2026 FLEET EFFICIENCY STUDY
+
+A share of the year-over-year fuel economy improvement can be attributed to actions taken by the truck OEMs. There have been improvements in engine efficiency and powertrains along with a standardization of fuel-saving options.
+
+## Trends Affecting Fuel Economy
+
+Heavy truck fuel economy is impacted by a range of operational and market factors beyond just the technology of the powertrain, the aerodynamics of the vehicle or the rolling resistance of the tires.
+
+Vehicle Miles Traveled (VMT) reported by various sources has been decreasing for more than a decade. Trips of less than 500 miles are on a small uptrend, totaling about 70% of all trips in 2025, according to the American Transportation Research Institute.
+
+The move to shorter hauls, more regional and urban duty cycles would suggest a potential growth in sales of day cabs versus sleeper cabs. However, in our research which was also confirmed with ACT Research, NACFE found that the ratio of day cab sales to sleeper cabs has remained fairly constant over the past two decades with 50% to 60% of sales remaining sleeper cabs.
+
+Day cabs tend to have somewhat worse aerodynamics than sleeper cabs because of the short aerodynamic transition length inducing more abrupt flow changes as the air progresses to the trailer. NACFE has found these day cab trucks often have longer tractor-trailer gaps as well, which increase aerodynamic drag. In their favor, day cabs tend to have lower tare weights than sleepers by as much as 5,000 lbs., however fuel economy is based on total vehicle weight with freight, so the tare weight benefit may not translate into operational weight differences if the day cabs haul heavier loads or reach maximum payload weights.
+
+## Interactive Online Tool For Fleets
+
+Accompanying this report is the NACFE FES Technology Adoption Explorer, an interactive online tool available here. The Explorer lets readers investigate the data on their own terms. Users can filter by technology category and switch between linehaul and regional-haul fleets to see how adoption patterns differ by duty cycle.
+
+A weighting toggle offers two perspectives: the Decision view counts each participating fleet equally, reflecting how broadly a technology has been adopted across operators; the Unit view weights adoption by fleet size, reflecting what share of trucks in the study have adopted a technology. Both the charts and the underlying data can be downloaded directly from the tool for use in other analyses.
+
+The online Explorer gives users a deeper understanding to how adoption changes over time. The Compare view lets users select up to eight individual technologies and chart their adoption trajectories side by side across the study period, with the same duty cycle and weighting adjustments available throughout the tool.
+
+The Trends view takes a different approach. Rather than plotting adoption as a line over time, it maps every technology simultaneously on two dimensions: current adoption level and the year-over-year change in adoption. This pairing reveals not just where a technology stands, but how fast it is moving — technologies in the early stages of uptake appear in a different part of the chart than those that are widely adopted but maturing. Animating through the years shows each technology’s full journey across that space, going back to 2016, and makes it easier to spot which technologies are still accelerating and which have plateaued.
+
+## Conclusions
+
+Following are the high-level conclusions reached by the study team this year.
+
+1. **FES fleets continued to push fleet-average fuel economy upward.** The fleet-wide average reached 7.48 MPG in 2025, an 18% improvement since 2010 — equivalent to a 1.1% year-over-year compounding gain over 15 years.
+
+> “Fuel economy gains aren’t just about which technologies fleets adopt. Truck age and replacement timing matter, too. For the first time, the Fleet Efficiency Study measures MPG changes across model years. That gives fleets a clearer basis for putting newer-truck efficiency gains in context as they plan replacements.”  
+> — **Charlotte Argue, Senior Manager, Sustainable Mobility, Geotab**
 
 <!-- page: 15 -->
-Executive Summary: 2026 Fleet Efficiency Study (numbered page 08).
+
+08  
+EXECUTIVE SUMMARY: 2026 FLEET EFFICIENCY STUDY
+
+Linehaul fleets achieved an all-time high of 7.96 MPG in 2025, continuing the long upward trend enabled by increasing technology adoption.
+
+Regional-haul fleets averaged 7.29 MPG in 2025 — a commendable result given the inherently lower fuel economy of local roads, more frequent stops, and day cab configurations typical of that segment.
+
+Industry context. The highest MPG linehaul and regional-haul fleets are approaching levels achieved by the top performing drivers showcased in 2017 and 2019 Run on Less. This is a remarkable achievement and further illustrates that the technologies demonstrated by leading fleets in Run on Less are effective in raising fleet average fuel-efficiency.
+
+2. **A shift to regional haul and shorter routes lowers average MPG.** Per truck vehicle miles traveled has been on a long-term downtrend as more goods are transported on shorter routes reflecting a changing logistics landscape with the growth of ecommerce as well as the desire by fleets to return drivers home more frequently and predictably. These shorter routes, by their nature, result in lower MPG as trucks spend a greater proportion of their day driving non-interstate routes and local roads. Eventually, this trend could result in a larger proportion of day cab tractors in the future, which also will negatively affect fleet fuel economy.
+
+3. **The cost of fuel continues to be an important issue for fleets.** The cost of fuel remains one of the most significant and least predictable operating expenses in trucking. While the price of diesel in any given year is impossible to forecast, its volatility over a truck’s ownership cycle is not — and FES fleets have long planned around that reality.
+
+4. **The truck OEMs have been an important driver of improving fuel economy.** Investment in new engine generations not only increase combustion efficiency but also enable deeper downspeeding. This, along with the standardization of fuel-efficient options, has contributed to increasing technology adoption, resulting in increasing MPG across the industry.
+
+5. **The impact of model year improvements can now be analyzed.** New data provided by Geotab sheds light on two questions: how much does each model year improve fuel economy, and how much does a fleet’s trade cycle actually matter?
+
+## Recommendations
+
+In the last FES, NACFE developed some recommendations for fleets that are evaluating fuel-efficiency technologies. Those recommendations are still valid today.
+
+1. **Collect and monitor fuel consumption by vehicle.** Fleet MPG improves vehicle by vehicle. Tracking fuel consumption by vehicle also allows a fleet to understand which duty cycles and applications are best for fuel efficiency, identify pieces of equipment that need to be maintained or replaced and reward or retrain drivers that may be over- or under-performing.
+
+2. **Commit to and budget for an ongoing plan of MPG improvement.** Set long-term MPG improvement goals. Many fuel-saving technologies have a high return on investment which will improve the profitability of a fleet. Use the FES benchmarking tool to identify technologies to test. Continuously track your progress.
+
+3. **If possible, develop a test route and test driver with which to test new technologies.** This can be a purpose-made route or an ongoing dedicated route where MPGs are fairly consistent.
+
+4. **If purchasing used equipment, purchase equipment from fleets known for having good fuel economy.** These fleets are continually testing technologies and are adopting ones that are successful.
+
+5. **Allow for failure.** Not all technologies will be right for your application and duty cycle. Do not let short-term failures derail your long-term goals.
+
+> “Fuel efficiency isn’t a one-time project. It’s a discipline. Stay technology-agnostic, stack what fits your routes, and keep adopting what works. The NACFE Fleet Efficiency Study proves it pays off, and in today’s operating environment, the economics are more compelling than ever.”  
+> — **Ryan Bankerd, Global Director of Fleet and Facilities, UPS**
 
 <!-- page: 16 -->
-Executive Summary: 2026 Fleet Efficiency Study (numbered page 09).
+
+09  
+EXECUTIVE SUMMARY: 2026 FLEET EFFICIENCY STUDY
+
+It is important for fleets to benchmark their MPG. There are a variety of benchmarks that can be used including average US Class 8 tractor-trailer MPG, FFS fleet-wide average, SuperTruck 1 and 2 trucks and trucks that participated in NACFE’s Run on Less demonstrations. See Figure ES5. Many of these numbers show just how far the MPG envelope can be pushed. While there has been great improvement in MPG and fleets, there is still room for more improvement as more fleets can adopt some of the technologies and practices covered in this report that boost MPG.
+
+> **Figure ES5 — MPG ACHIEVEMENTS TO DATE SHOW THERE IS ROOM FOR EVEN MORE IMPROVEMENT**
+> Type: horizontal range comparison infographic
+> Axes: Miles per Gallon_de (7 to 17)
+> Series: Benchmark fleet/vehicle categories
+> Values:
+> - FHWA: 5.95 - 7.11 MPG
+> - NACFE FES: 6.3 - 7.5 MPG
+> - Run on Less Regional 2019: 6.5 - 9.6 MPG
+> - Run on Less 2017: 8.5 - 11.5 MPG
+> - Run on Less - Messy Middle: 8.7 - 11.8 MPG
+> - SuperTruck 1: 10 - 12.5 MPG
+> - SuperTruck 2: 12.8 - 16 MPG
+> Notes: Class 8 MPG Achievements To Date (2000 to 2025). Highlights fuel economy ranges achieved by major industry benchmarks and NACFE demonstration projects.
 
 <!-- page: 17 -->
 2026 Fleet Efficiency Study
