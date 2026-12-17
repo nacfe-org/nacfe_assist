@@ -16181,5 +16181,191 @@
     "token_count": 32574,
     "ingested": "2026-12-16",
     "ingest_model": "gemini-3.5-flash-lite (pages 2-3 and 8-16 re-transcribed with gemini-3.6-flash)"
+  },
+  {
+    "id": "podcast-ep142-terry-stefankiewicz-2026",
+    "title": "Ep. 142: Terry Stefankiewicz – National Soccer Festival (Retired)",
+    "type": "podcast",
+    "published": "2026-10",
+    "speakers": [
+      "Mike Roeth"
+    ],
+    "url": "https://www.youtube.com/watch?v=CkSRvAi_3AM",
+    "media": {
+      "kind": "audio",
+      "minutes": 23
+    },
+    "topics": [
+      "Run on Less",
+      "event planning",
+      "leadership",
+      "community engagement",
+      "sponsorship"
+    ],
+    "vehicle_classes": [],
+    "duty_cycles": [],
+    "fleets_studied": [],
+    "supersedes": null,
+    "superseded_by": null,
+    "status": "current",
+    "abstract": "In episode 142 of the Freight Efficiency podcast, host Mike Roeth interviews Terry Stefankiewicz, retired executive director of the National Soccer Festival. Stefankiewicz discusses his coaching career under Jerry Yeagley, the origins and 20-year history of the National Soccer Festival in Fort Wayne, Indiana, and key lessons in event management, sponsorship securing, community involvement, and media relations. Roeth draws parallels between organizing the soccer festival and planning NACFE's flagship Run on Less fleet demonstration events, highlighting strategic leadership and tactical execution.",
+    "key_findings": [
+      "Launching a major event requires a compelling concept backed by established leaders to build credibility and attract participants.",
+      "Long-term event viability depends on strong local community support, long-term foundation grants, and personal sponsor relationships.",
+      "Successful event leadership requires transitioning from strategic planning to rigorous tactical execution prior to event launch.",
+      "Parallels exist between managing sports festivals and NACFE's Run on Less, including media engagement and creating memorable participant experiences."
+    ],
+    "data_available": [],
+    "token_count": 9171,
+    "ingested": "2026-12-17",
+    "ingest_model": "gemini-3.6-flash"
+  },
+  {
+    "id": "podcast-ep143-tucker-perkins-2026",
+    "title": "Ep. 143: Tucker Perkins – Propane Education & Research Council (PERC)",
+    "type": "podcast",
+    "published": "2026-10",
+    "speakers": [
+      "Mike Roeth"
+    ],
+    "url": "https://www.youtube.com/watch?v=Fv_NpSaH_W4",
+    "media": {
+      "kind": "audio",
+      "minutes": 24
+    },
+    "topics": [
+      "propane",
+      "alternative fuels",
+      "messy middle",
+      "emissions regulations",
+      "fuel cost savings",
+      "terminal tractors",
+      "decarbonization"
+    ],
+    "vehicle_classes": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "duty_cycles": [
+      "yard-terminal"
+    ],
+    "fleets_studied": [
+      "Broward County"
+    ],
+    "supersedes": null,
+    "superseded_by": null,
+    "status": "current",
+    "abstract": "In this podcast episode, NACFE's Mike Roeth interviews Tucker Perkins, President and CEO of the Propane Education & Research Council (PERC). Perkins outlines the role of PERC, the practical benefits of propane for medium- and heavy-duty vehicles, and how propane engines easily comply with upcoming 2027 EPA NOx standards using simplified aftertreatment systems. The conversation highlights real-world fleet fuel savings, year-over-year fuel price stability, and why the commercial transport industry faces a prolonged 'messy middle' where multiple alternative fuels will coexist.",
+    "key_findings": [
+      "Broward County, Florida saved over $17 million to $20 million in fuel costs alone by switching fleet vehicles to propane.",
+      "Approximately 65,000 to 70,000 vehicles currently operate on propane in the United States.",
+      "Propane engines utilize simple aftertreatment systems capable of meeting 2027 EPA NOx regulations comfortably down to 0.002 g/bhp-hr.",
+      "Propane fuel prices remained flat year-over-year while diesel prices experienced significant volatility and increases.",
+      "The transition to clean commercial transport will remain in a prolonged 'messy middle' utilizing multiple diverse energy sources rather than a single diesel replacement."
+    ],
+    "data_available": [
+      "fleet fuel cost savings estimates",
+      "US propane vehicle population figures",
+      "propane vs. diesel price volatility comparisons",
+      "2027 NOx emission compliance benchmarks"
+    ],
+    "token_count": 10209,
+    "ingested": "2026-12-17",
+    "ingest_model": "gemini-3.6-flash"
+  },
+  {
+    "id": "podcast-ep144-katerina-jones-2026",
+    "title": "Ep. 144: Katerina Jones – Fleet Advantage",
+    "type": "podcast",
+    "published": "2026-11",
+    "speakers": [
+      "Mike Roeth"
+    ],
+    "url": "https://www.youtube.com/watch?v=4R03w98TOfY",
+    "media": {
+      "kind": "audio",
+      "minutes": 24
+    },
+    "topics": [
+      "truck leasing",
+      "total cost of ownership",
+      "fleet asset management",
+      "fleet modernization",
+      "telematics data",
+      "vehicle life cycles",
+      "fuel efficiency"
+    ],
+    "vehicle_classes": [],
+    "duty_cycles": [
+      "long-haul-otr",
+      "regional-linehaul"
+    ],
+    "fleets_studied": [
+      "Fleet Advantage"
+    ],
+    "supersedes": null,
+    "superseded_by": null,
+    "status": "current",
+    "abstract": "In this podcast episode, NACFE Executive Director Mike Roeth interviews Katerina Jones, Chief Marketing Officer at Fleet Advantage. Jones discusses Fleet Advantage's data-driven approach to heavy-duty asset management and flexible truck leasing for major private fleets. The conversation highlights using ELD and telematics data to optimize vehicle trade cycles, balancing functional versus economic obsolescence, and managing total cost of ownership. Jones emphasizes the strategic importance of multi-year asset replacement planning, navigating new technology adoption, and maintaining fleet operational flexibility amidst market disruptions.",
+    "key_findings": [
+      "Fleets should evaluate economic obsolescence versus functional obsolescence, replacing equipment earlier to capture TCO benefits and fuel savings.",
+      "Effective asset management relies on multi-year planning aligned with C-suite KPIs rather than year-to-year procurement cycles.",
+      "Fleet modernization blueprints must be tailored using ELD, telematics, and operational data unique to each fleet's routes, geography, and duty cycles.",
+      "Shorter leasing cycles provide fleets with newer specs and safety features while supplying high-quality young used equipment to the secondary market."
+    ],
+    "data_available": [
+      "ELD and telematics operational data",
+      "predictive TCO lifecycle modeling",
+      "fleet fuel efficiency benchmark data"
+    ],
+    "token_count": 11184,
+    "ingested": "2026-12-17",
+    "ingest_model": "gemini-3.6-flash"
+  },
+  {
+    "id": "podcast-ep145-jeff-seger-2026",
+    "title": "Ep. 145: Jeff Seger – InProTech",
+    "type": "podcast",
+    "published": "2026-11",
+    "speakers": [
+      "Jeff Seger",
+      "Mike Roeth"
+    ],
+    "url": "https://www.youtube.com/watch?v=P-NpcCrHdh4",
+    "media": {
+      "kind": "audio",
+      "minutes": 28
+    },
+    "topics": [
+      "messy middle",
+      "powertrain integration",
+      "clean technology",
+      "battery electric vehicles",
+      "diesel engines",
+      "emissions regulations"
+    ],
+    "vehicle_classes": [],
+    "duty_cycles": [
+      "long-haul-otr"
+    ],
+    "fleets_studied": [],
+    "supersedes": null,
+    "superseded_by": null,
+    "status": "current",
+    "abstract": "In this podcast episode, NACFE's Mike Roeth interviews clean technology consultant Jeff Seger about his engineering career at Cummins and the commercial vehicle industry's technological evolution. Seger discusses the shift from mechanical to electronic engine controls, urea doser development, and zero-emission vehicle integration. The discussion focuses on the 'messy middle' of fleet decarbonization, comparing modern diesel, battery electric, natural gas, and alternative powertrains, emphasizing that fleets must select the appropriate powertrain for specific duty cycles given current infrastructure and cost constraints.",
+    "key_findings": [
+      "DOE SuperTruck programs have reached about 14 to 16 miles per gallon hauling 65,000 lb gross vehicle weight, which Seger describes as a significant efficiency gain for modern clean-diesel trucks combined with advanced aerodynamics.",
+      "Decades of emissions regulations have resulted in a 90% to 95% reduction in heavy-duty truck NOx emissions.",
+      "Battery electric vehicles face ongoing adoption hurdles due to high upfront costs, range limitations, and grid infrastructure constraints.",
+      "No single powertrain solution satisfies all trucking applications, making matching technology to specific duty cycles essential during the transition."
+    ],
+    "data_available": [],
+    "token_count": 6793,
+    "ingested": "2026-12-17",
+    "ingest_model": "gemini-3.6-flash"
   }
 ]
