@@ -634,6 +634,22 @@
     }
   }
 
+  // Resolves with the token as soon as the widget has one, or "" after maxMs. Resolves at once
+  // (no timer) when a token is already available.
+  var TURNSTILE_WAIT_MS = 15000;
+  function waitForTurnstileToken(maxMs) {
+    return new Promise(function (resolve) {
+      var waited = 0;
+      (function poll() {
+        var token = turnstileToken();
+        if (token) return resolve(token);
+        if (waited >= maxMs) return resolve("");
+        waited += 250;
+        setTimeout(poll, 250);
+      })();
+    });
+  }
+
   function resetTurnstile() {
     if (!TURNSTILE_SITEKEY || !window.turnstile || turnstileWidgetId === null) return;
     try {
@@ -878,118 +894,140 @@
     resetFeedback();
     setLoading(true);
 
-    // Bound the request. Without this, a stalled backend leaves the widget spinning with its
-    // input disabled and no way back other than reloading the host page.
-    var controller = typeof AbortController === "function" ? new AbortController() : null;
-    var timedOut = false;
-    var timer = setTimeout(function () {
-      timedOut = true;
-      if (controller) controller.abort();
-    }, REQUEST_TIMEOUT_MS);
-
-    fetch(apiUrl, {
-      method: "POST",
-      headers: { "content-type": "application/json" },
-      body: JSON.stringify({
-        question: question,
-        "cf-turnstile-response": turnstileToken(),
-        // Which NACFE page the question came from. Sent without its query string; the Worker
-        // re-normalizes anyway, since anything from the browser is untrusted.
-        page_url: location.origin + location.pathname,
-        history: conversationHistory,
-        followups: conversationTurns,
-        // A short-lived signed "NACFE staff" pass, set on the page by the WordPress launcher plugin
-        // for logged-in staff. Absent for everyone else (undefined is dropped from the JSON).
-        audience_token: typeof window.NACFE_ASSIST_PASS === "string" && window.NACFE_ASSIST_PASS ? window.NACFE_ASSIST_PASS : undefined,
-      }),
-      signal: controller ? controller.signal : undefined,
-    })
-      .then(function (res) {
-        if (!res.ok) {
-          return res.json().catch(function () { return {}; }).then(function (body) {
-            // The monthly-budget degrade path answers 503 with {answer, degraded:true}. That
-            // is a real notice written for the reader, not a failure -- surfacing it as
-            // "Something went wrong: request failed (503)" threw the message away.
-            // Carry resets_at through: rebuilding the object by hand dropped it, so the
-            // refused-query banner fell back to "when the budget resets" while the on-load
-            // banner named the date.
-            if (body && body.answer) {
-              return { answer: body.answer, degraded: true, resets_at: body.resets_at };
-            }
-            throw new Error(body.error || ("request failed (" + res.status + ")"));
-          });
-        }
-        return readLineStream(res.body, function (stage) {
-          if (LOADING_STAGE_TEXT[stage]) loadingTextEl.textContent = LOADING_STAGE_TEXT[stage];
-        });
-      })
-      .then(function (data) {
-        if (data.error) throw new Error(data.error);
-        clearTimeout(timer);
-        setLoading(false);
-        resetTurnstile(); // the token just spent is dead; mint a fresh one for the next question
-
-        if (data.degraded) {
-          // Not an answer: no sources, nothing to rate. Rendered in the same banner the
-          // on-load check uses, above the form, so the reader sees one consistent
-          // explanation rather than an error where an answer should be.
-          // The widget's own wording, not the server's prose: the API's `answer` field is
-          // written for direct API consumers and duplicates this banner's bold prefix, and
-          // it carries no reset date. One consistent sentence, wherever the state is learned.
-          showBudgetNotice(null, data.resets_at);
-          renderAnswer("");
-          renderSources(null);
-          resultEl.classList.remove("na-visible");
+    // A fresh Turnstile token is minted in the background after every answer, so it is normally
+    // ready long before the next question. If it is not (a very quick follow-up, or Cloudflare
+    // is re-checking the visitor), wait for it rather than send an empty token and get a
+    // "bot verification failed" back. Nothing is delayed when the token is already there.
+    if (TURNSTILE_SITEKEY && !turnstileToken()) {
+      loadingTextEl.textContent = "Checking that you’re human… if a box appears above, tick it.";
+      waitForTurnstileToken(TURNSTILE_WAIT_MS).then(function (token) {
+        if (!token) {
+          setLoading(false);
+          errorEl.textContent = "Please finish the security check above, then press Ask again.";
+          errorEl.style.display = "block";
           return;
         }
-
-        renderAnswer(data.answer || "");
-        if (data.message_for_nacfe) addContactLink(data.contact_url);
-        renderSources(data.selected_sources);
-        if (data.recency_warning) {
-          warningEl.textContent = data.recency_warning;
-          warningEl.style.display = "block";
-        } else {
-          warningEl.style.display = "none";
-        }
-        if (data.query_id && data.feedback_token) {
-          currentQueryId = data.query_id;
-          currentFeedbackToken = data.feedback_token;
-          feedbackEl.style.display = "flex";
-        }
-        resultEl.classList.add("na-visible");
-        // The answer now carries its own question label, so the box can be emptied ready for a
-        // follow-up. Only on success: after an error the text stays so the reader can retry.
-        questionEl.textContent = question;
-        input.value = "";
-        updateClearRow();
-        shownQuestion = question;
-        conversationHistory.push({ question: question, answer: data.answer || "" });
-        conversationTurns++;
-        if (conversationHistory.length > CONVERSATION_TURNS_SENT) {
-          conversationHistory.splice(0, conversationHistory.length - CONVERSATION_TURNS_SENT);
-        }
-        savedTurns.push({
-          question: question,
-          answer: data.answer || "",
-          sources: (Array.isArray(data.selected_sources) ? data.selected_sources : []).map(function (s) {
-            s = s || {};
-            return { id: s.id, why: s.why, title: s.title, url: s.url };
-          }),
-          warning: data.recency_warning || null,
-          contact_url: data.message_for_nacfe && data.contact_url ? data.contact_url : null,
-        });
-        if (savedTurns.length > MEMORY_MAX_TURNS) savedTurns.splice(0, savedTurns.length - MEMORY_MAX_TURNS);
-        memorySave();
-      })
-      .catch(function (err) {
-        clearTimeout(timer);
-        setLoading(false);
-        resetTurnstile();
-        errorEl.textContent = timedOut
-          ? "That took too long to answer. Please try again."
-          : "Something went wrong: " + err.message;
-        errorEl.style.display = "block";
+        loadingTextEl.textContent = "Searching NACFE’s research library";
+        sendQuestion(question);
       });
+      return;
+    }
+    sendQuestion(question);
+
+    function sendQuestion(question) {
+      // Bound the request. Without this, a stalled backend leaves the widget spinning with its
+      // input disabled and no way back other than reloading the host page.
+      var controller = typeof AbortController === "function" ? new AbortController() : null;
+      var timedOut = false;
+      var timer = setTimeout(function () {
+        timedOut = true;
+        if (controller) controller.abort();
+      }, REQUEST_TIMEOUT_MS);
+
+      fetch(apiUrl, {
+        method: "POST",
+        headers: { "content-type": "application/json" },
+        body: JSON.stringify({
+          question: question,
+          "cf-turnstile-response": turnstileToken(),
+          // Which NACFE page the question came from. Sent without its query string; the Worker
+          // re-normalizes anyway, since anything from the browser is untrusted.
+          page_url: location.origin + location.pathname,
+          history: conversationHistory,
+          followups: conversationTurns,
+          // A short-lived signed "NACFE staff" pass, set on the page by the WordPress launcher plugin
+          // for logged-in staff. Absent for everyone else (undefined is dropped from the JSON).
+          audience_token: typeof window.NACFE_ASSIST_PASS === "string" && window.NACFE_ASSIST_PASS ? window.NACFE_ASSIST_PASS : undefined,
+        }),
+        signal: controller ? controller.signal : undefined,
+      })
+        .then(function (res) {
+          if (!res.ok) {
+            return res.json().catch(function () { return {}; }).then(function (body) {
+              // The monthly-budget degrade path answers 503 with {answer, degraded:true}. That
+              // is a real notice written for the reader, not a failure -- surfacing it as
+              // "Something went wrong: request failed (503)" threw the message away.
+              // Carry resets_at through: rebuilding the object by hand dropped it, so the
+              // refused-query banner fell back to "when the budget resets" while the on-load
+              // banner named the date.
+              if (body && body.answer) {
+                return { answer: body.answer, degraded: true, resets_at: body.resets_at };
+              }
+              throw new Error(body.error || ("request failed (" + res.status + ")"));
+            });
+          }
+          return readLineStream(res.body, function (stage) {
+            if (LOADING_STAGE_TEXT[stage]) loadingTextEl.textContent = LOADING_STAGE_TEXT[stage];
+          });
+        })
+        .then(function (data) {
+          if (data.error) throw new Error(data.error);
+          clearTimeout(timer);
+          setLoading(false);
+          resetTurnstile(); // the token just spent is dead; mint a fresh one for the next question
+
+          if (data.degraded) {
+            // Not an answer: no sources, nothing to rate. Rendered in the same banner the
+            // on-load check uses, above the form, so the reader sees one consistent
+            // explanation rather than an error where an answer should be.
+            // The widget's own wording, not the server's prose: the API's `answer` field is
+            // written for direct API consumers and duplicates this banner's bold prefix, and
+            // it carries no reset date. One consistent sentence, wherever the state is learned.
+            showBudgetNotice(null, data.resets_at);
+            renderAnswer("");
+            renderSources(null);
+            resultEl.classList.remove("na-visible");
+            return;
+          }
+
+          renderAnswer(data.answer || "");
+          if (data.message_for_nacfe) addContactLink(data.contact_url);
+          renderSources(data.selected_sources);
+          if (data.recency_warning) {
+            warningEl.textContent = data.recency_warning;
+            warningEl.style.display = "block";
+          } else {
+            warningEl.style.display = "none";
+          }
+          if (data.query_id && data.feedback_token) {
+            currentQueryId = data.query_id;
+            currentFeedbackToken = data.feedback_token;
+            feedbackEl.style.display = "flex";
+          }
+          resultEl.classList.add("na-visible");
+          // The answer now carries its own question label, so the box can be emptied ready for a
+          // follow-up. Only on success: after an error the text stays so the reader can retry.
+          questionEl.textContent = question;
+          input.value = "";
+          updateClearRow();
+          shownQuestion = question;
+          conversationHistory.push({ question: question, answer: data.answer || "" });
+          conversationTurns++;
+          if (conversationHistory.length > CONVERSATION_TURNS_SENT) {
+            conversationHistory.splice(0, conversationHistory.length - CONVERSATION_TURNS_SENT);
+          }
+          savedTurns.push({
+            question: question,
+            answer: data.answer || "",
+            sources: (Array.isArray(data.selected_sources) ? data.selected_sources : []).map(function (s) {
+              s = s || {};
+              return { id: s.id, why: s.why, title: s.title, url: s.url };
+            }),
+            warning: data.recency_warning || null,
+            contact_url: data.message_for_nacfe && data.contact_url ? data.contact_url : null,
+          });
+          if (savedTurns.length > MEMORY_MAX_TURNS) savedTurns.splice(0, savedTurns.length - MEMORY_MAX_TURNS);
+          memorySave();
+        })
+        .catch(function (err) {
+          clearTimeout(timer);
+          setLoading(false);
+          resetTurnstile();
+          errorEl.textContent = timedOut
+            ? "That took too long to answer. Please try again."
+            : "Something went wrong: " + err.message;
+          errorEl.style.display = "block";
+        });
+    }
   });
 })();
