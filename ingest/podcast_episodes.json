@@ -1,5 +1,45 @@
 [
   {
+    "id": "podcast-ep145-jeff-seger-2026",
+    "video_id": "P-NpcCrHdh4",
+    "title": "Ep. 145: Jeff Seger \u2013 InProTech",
+    "episode_num": 145,
+    "guest": "Jeff Seger",
+    "org": "InProTech",
+    "published": "2026-11-04",
+    "duration": 1667
+  },
+  {
+    "id": "podcast-ep144-katerina-jones-2026",
+    "video_id": "4R03w98TOfY",
+    "title": "Ep. 144: Katerina Jones \u2013 Fleet Advantage",
+    "episode_num": 144,
+    "guest": "Katerina Jones",
+    "org": "Fleet Advantage",
+    "published": "2026-11-10",
+    "duration": 1441
+  },
+  {
+    "id": "podcast-ep143-tucker-perkins-2026",
+    "video_id": "Fv_NpSaH_W4",
+    "title": "Ep. 143: Tucker Perkins \u2013 Propane Education & Research Council (PERC)",
+    "episode_num": 143,
+    "guest": "Tucker Perkins",
+    "org": "Propane Education & Research Council (PERC)",
+    "published": "2026-10-10",
+    "duration": 1467
+  },
+  {
+    "id": "podcast-ep142-terry-stefankiewicz-2026",
+    "video_id": "CkSRvAi_3AM",
+    "title": "Ep. 142: Terry Stefankiewicz \u2013 National Soccer Festival (Retired)",
+    "episode_num": 142,
+    "guest": "Terry Stefankiewicz",
+    "org": "National Soccer Festival (Retired)",
+    "published": "2026-10-10",
+    "duration": 1399
+  },
+  {
     "id": "podcast-ep141-royal-jones-2026",
     "video_id": "bkdKBLNb0xM",
     "title": "Ep. 141: Royal Jones \u2013 Mesilla Valley Transportation",

@@ -55,6 +55,24 @@ def fetch_captions(video_id, workdir):
     return vtt_files[0]
 
 
+# Models to try, in order. The first is what the production episodes were ingested with; the rest
+# are only used when it is overloaded (503 "high demand" can last hours on the free tier).
+MODELS = ["gemini-3.5-flash-lite"]
+
+
+def call_with_fallback(client, prompt):
+    """Try each model in MODELS. A model that keeps failing gets a few quick retries and then the
+    next one is tried, so one overloaded model does not hold up the whole batch."""
+    last = None
+    for i, model in enumerate(MODELS):
+        try:
+            return call_gemini(client, model, prompt, None, retries=6 if i == len(MODELS) - 1 else 2)
+        except Exception as e:  # noqa: BLE001 - any API failure means: try the next model
+            last = e
+            print(f"  {model} failed ({str(e)[:80]}); trying next model" if i < len(MODELS) - 1 else f"  {model} failed", file=sys.stderr)
+    raise last
+
+
 def ingest_one(client, base_prompt, source_id, video_id, title, force=False):
     out_path = SOURCES_DIR / f"{source_id}.md"
     print(f"\n=== {source_id} <- {video_id} ===")
@@ -78,7 +96,7 @@ def ingest_one(client, base_prompt, source_id, video_id, title, force=False):
 
     best_text, best_issues, best_coverage = None, None, -1.0
     for attempt in range(1, MAX_ATTEMPTS + 1):
-        response = call_gemini(client, "gemini-3.5-flash-lite", prompt, None)
+        response = call_with_fallback(client, prompt)
         text = response.text
         issues = transcript_quality_issues(text)
         timestamps = TIMESTAMP_ANCHOR_RE.findall(text)
@@ -118,7 +136,10 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("ids", nargs="*", help="source-id(s) to ingest")
     parser.add_argument("--ids-file", default=None, help="JSON file containing a list of source-ids")
+    parser.add_argument("--model", default=None, help="comma-separated models to try in order (default: gemini-3.5-flash-lite)")
     args = parser.parse_args()
+    if args.model:
+        MODELS[:] = [m.strip() for m in args.model.split(",") if m.strip()]
 
     ids = list(args.ids)
     if args.ids_file:
