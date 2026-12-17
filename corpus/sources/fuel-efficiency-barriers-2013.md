@@ -1379,12 +1379,66 @@ July 2013 Page 66
 
 ## Appendix D: Questions in the Owner-operator Survey
 
+*The appendix reproduces the online ICCT Technology Barriers Owner-Operators Survey as screenshots. Answer choices are shown as radio buttons or fill-in boxes.*
+
+**ICCT Technology Barriers Owner-Operators Survey**
+
+The International Council on Clean Transportation (ICCT) is studying owners of Class 7 and 8 tractors to identify the barriers preventing the adoption of fuel-efficient technologies in the U.S. on-road freight sector. The results of this study will help policy makers in the U.S. and other regions around the world assist in removing those barriers.
+
+We're interested in knowing the factors that influence Owner/Operators in acquiring new vehicles, technologies, and practices to achieve greater fuel economy. Although the cost of fuel is a large consideration for fleets, many fuel-saving technologies are still experiencing limited adoption for other reasons. This study will collect and present the barriers in a final report and presentation to ICCT.
+
+Please note that your survey responses are anonymous, and we will only share the data collected for the report with our stakeholders.
+
+We'd like to know what criteria you use for evaluating whether to adopt new fuel saving tractor-trailer technologies for your equipment. Please answer the following questions.
+
+**What is your confidence level that fuel saving technologies would benefit your operation?**
+
+- Highly confident
+- Confident, but with questions
+- Need more information
+- Fuel surcharge offsets fuel costs
+- No confidence
+
+**What is the main credible source you depend on for gathering information on which fuel-saving technologies might work for your organization?**
+
+- EPA SmartWay
+- Trucking trade magazines/Trade shows
+- Contracted Fleets
+- Other truckers or fleets
+- Truck radio
+- Other (please specify) [fill-in box]
+
 ---
 
 <!-- page: 67 -->
 
 Barriers to Increased Adoption of Fuel Efficiency Technologies in Freight Trucking
 July 2013 Page 67
+
+**What is the current MPG on your vehicle today? If you have multiple vehicles, what is the average?**
+
+Current Miles Per Gallon (MPG): [fill-in box]
+
+**What improvement in MPG (miles per gallon) is necessary for a technology to be considered for adoption on your equipment combination?**
+
+- 0.3 MPG or less
+- 0.5 MPG
+- 0.8 MPG
+- 1.0 MPG or more
+
+**Do you own your trailer equipment?**
+
+- Yes
+- No
+
+**How important are the following trailer fuel-saving technologies when determining how to configure your trailer? (Please click and drag items to arrange in order of highest importance)**
+
+1. Low Rolling Resistance Tires
+2. Tire Air Pressure Inflation / Monitoring System
+3. Trailer Gap Reduction
+4. Trailer Skirts
+5. Trailer Boat Tail System
+6. UnderTray System
 
 ---
 
@@ -1393,12 +1447,71 @@ July 2013 Page 67
 Barriers to Increased Adoption of Fuel Efficiency Technologies in Freight Trucking
 July 2013 Page 68
 
+**Do the trailers you haul influence your decision to implement fuel-saving technologies on your tractor?**
+
+- Yes
+- No
+
+**How important are the following trailer fuel-saving technologies when determining how to configure your tractor? (Please click and drag items to arrange in order of highest importance)**
+
+1. Low Rolling Resistance Tires
+2. Tire Air Inflation / Monitoring System
+3. Trailer Gap Reduction
+4. Trailer Skirts
+5. Trailer Boat Tail System
+6. UnderTray System
+
+**The cost of the technologies and their installation can be a considerable investment. Would you be more inclined to wait to purchase a newer tractor with the technologies included, or would you choose to retrofit the technology on your existing tractor?**
+
+- Purchase or lease newer tractor
+- Retrofit existing tractor
+
+**Please indicate what you would choose to retrofit to provide the best recovery of your investment.**
+
+- Low Rolling Resistance Tires
+- Idle Reduction
+- Aerodynamic Devices
+- Other (please indicate) [fill-in box]
+
+**When deciding to replace your existing tractor equipment will your first option be to trade for a**
+
+- Newer, more efficient USED tractor
+- NEW, latest model year tractor
+
 ---
 
 <!-- page: 69 -->
 
 Barriers to Increased Adoption of Fuel Efficiency Technologies in Freight Trucking
 July 2013 Page 69
+
+**Please rank the following considerations in order of importance in making your purchasing decision (Click and drag each item below to re-order based on your preferred order of importance.)**
+
+1. Fuel efficiency
+2. Price
+3. Mileage
+4. Make/Model
+5. Estimated useful life remaining
+6. Complies with regulations
+7. Reliability
+
+**What do you feel is a reasonable payback period for an investment in fuel efficient technologies on a USED tractor?**
+
+- Less than 12 months
+- 12-24 months
+- 24-36 months
+- More than 36 months
+- None of these
+
+**Please rank the following considerations in order of importance in making your purchasing decision (click and drag each item below to re-order based on your preferred order of importance.)**
+
+1. Fuel efficiency
+2. Price
+3. Financing available
+4. Make/Model
+5. Engine/Transmission
+6. Ability to choose best specs for your vocation
+7. Warranty/Support
 
 ---
 
@@ -1407,12 +1520,67 @@ July 2013 Page 69
 Barriers to Increased Adoption of Fuel Efficiency Technologies in Freight Trucking
 July 2013 Page 70
 
+**What do you feel is a reasonable payback period for an investment in fuel-efficient technologies on a NEW tractor?**
+
+- Less than 12 months
+- 12-24 months
+- 24-36 months
+- More than 36 months
+- None of these
+
+**Numerous options exist for upgrading a tractor for better fuel efficiency. If you were preparing to purchase a newer tractor, please let us know which options you'd consider installing, and your previous experience using them, in the following categories:**
+
+**Tires**
+
+| | Currently use and would use again | Would use depending on cost and financing | Never used but would consider in the future | Have used but would not use again | Never used and would not consider using | Not familiar with/Not applicable technology |
+|---|---|---|---|---|---|---|
+| Low rolling resistance tires | | | | | | |
+| Single wide tires | | | | | | |
+| Automatic tire monitoring/inflation | | | | | | |
+
+**Idle Reduction**
+
+| | Currently use and would use again | Would use depending on cost and financing | Never used but would consider in the future | Have used but would not use again | Never used and would not consider using | Not familiar with/Not applicable technology |
+|---|---|---|---|---|---|---|
+| Diesel auxiliary power units (APUs) | | | | | | |
+| Battery-operated auxiliary power units (APUs) | | | | | | |
+| Electric shore power connection | | | | | | |
+
 ---
 
 <!-- page: 71 -->
 
 Barriers to Increased Adoption of Fuel Efficiency Technologies in Freight Trucking
 July 2013 Page 71
+
+**Aerodynamics**
+
+| | Currently use and would use again | Would use depending on cost and financing | Never used but would consider in the future | Have used but would not use again | Never used and would not consider using | Not familiar with/Not applicable technology |
+|---|---|---|---|---|---|---|
+| Integrated roof fairings | | | | | | |
+| Cab side extenders | | | | | | |
+| Aerodynamic mirrors/bumper | | | | | | |
+| Fuel tank side fairings | | | | | | |
+
+**Powertrain**
+
+| | Currently use and would use again | Would use depending on cost and financing | Never used but would consider in the future | Have used but would not use again | Never used and would not consider using | Not familiar with/Not applicable technology |
+|---|---|---|---|---|---|---|
+| Dead 6 x 2 axle | | | | | | |
+| Automated manual transmission | | | | | | |
+| Direct drive transmission | | | | | | |
+
+1. **Have you ever considered installing a particular fuel saving technology on your truck/s, but chose not to?**
+
+- Yes
+- No
+
+**Please indicate the degree to which the factors below influenced your decision not to install the technology?**
+
+| | Strongly disagree | Disagree | Neither agree nor disagree | Agree | Strongly Agree |
+|---|---|---|---|---|---|
+| Research data suggested this technology was not appropriate for your truck or fleet | | | | | |
+| Available data was not relevant to your operation (either vehicle make or duty cycle). | | | | | |
 
 ---
 
@@ -1421,9 +1589,68 @@ July 2013 Page 71
 Barriers to Increased Adoption of Fuel Efficiency Technologies in Freight Trucking
 July 2013 Page 72
 
+*(The table of factors from the previous page continues, with the same five answer columns: Strongly disagree, Disagree, Neither agree nor disagree, Agree, Strongly Agree.)*
+
+| | Strongly disagree | Disagree | Neither agree nor disagree | Agree | Strongly Agree |
+|---|---|---|---|---|---|
+| Although available data suggested the technology would work, you weren't convinced it would. Why not? [fill-in box] | | | | | |
+| No outside validation for manufacturer's claims. | | | | | |
+| The testing methods for the data did not meet your standards. | | | | | |
+| Gathering the data yourself was too expensive or time-consuming. | | | | | |
+| Product support/warranty was not adequate. | | | | | |
+| Additional maintenance and overall life-cycle costs were too high. | | | | | |
+| Weight of the new technology was too much. | | | | | |
+| The technology was not available through your preferred equipment dealer. | | | | | |
+| Concerned about disruptions/negative impacts on your operation from the technology. | | | | | |
+| You/your drivers did not like the technology. | | | | | |
+| Installing the technology was too expensive. | | | | | |
+
+**Did you seek outside funding for the installation?**
+
+- Yes
+- No
+
+**If yes, were you able to find it?**
+
+- Yes
+- No
+
+**Emission Regulations/Compliance and Maintenance Issues**
+
 ---
 
 <!-- page: 73 -->
 
 Barriers to Increased Adoption of Fuel Efficiency Technologies in Freight Trucking
 July 2013 Page 73
+
+**In your experience, how much of a factor are engine problems/downtime in considering an investment in more fuel-efficient tractors for your fleet?**
+
+- Not a consideration
+- One of several considerations
+- Primary consideration
+
+**Emissions-reduction technologies are required to comply with air-quality regulations in some areas. Does the cost of these mandates restrict your ability to invest in other fuel-efficient technologies?**
+
+- Yes
+- In some instances
+- No
+
+**How many trucks do you have in your fleet?**
+
+- Five or fewer
+- More than five
+
+**What is the average annual mileage for a truck in your fleet?**
+
+Annual Miles: [fill-in box]
+
+**Do you lease your truck/trucks to a fleet?**
+
+- Yes
+- Yes, contracted to dedicated customers
+- No, have my own authority
+
+**Vocation**
+
+[drop-down list]
