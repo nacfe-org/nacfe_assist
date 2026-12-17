@@ -580,7 +580,14 @@
     var statusFilter = document.getElementById("status-filter").value;
     var tbody = document.getElementById("sources-list");
     tbody.innerHTML = "";
-    var shown = allSources.filter(function (s) {
+    // Newest first. Dates are "YYYY-MM" or "YYYY", so plain text comparison orders them
+    // correctly; a year with no month sorts after that year's dated entries. Ties and
+    // missing dates fall back to title so the order is stable.
+    var shown = allSources.slice().sort(function (a, b) {
+      var pa = a.published || "", pb = b.published || "";
+      if (pa !== pb) return pa < pb ? 1 : -1;
+      return String(a.title).localeCompare(String(b.title));
+    }).filter(function (s) {
       if (typeFilter && s.type !== typeFilter) return false;
       if (statusFilter && s.status !== statusFilter) return false;
       if (filter && s.title.toLowerCase().indexOf(filter) === -1 && s.id.toLowerCase().indexOf(filter) === -1) return false;
