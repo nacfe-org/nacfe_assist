@@ -16367,5 +16367,45 @@
     "token_count": 6793,
     "ingested": "2026-12-17",
     "ingest_model": "gemini-3.6-flash"
+  },
+  {
+    "id": "podcast-ep146-kendra-hems-2026",
+    "title": "Ep. 146: Kendra Hems – The Trucking Association",
+    "type": "podcast",
+    "published": "2026-12",
+    "speakers": [
+      "Mike Roeth"
+    ],
+    "url": "https://www.youtube.com/watch?v=e7uwpfFTnf0",
+    "media": {
+      "kind": "audio",
+      "minutes": 25
+    },
+    "topics": [
+      "state trucking associations",
+      "Advanced Clean Truck rule",
+      "federal vs state regulation",
+      "electrification and hydrogen policy",
+      "DOE Clean Cities coalitions",
+      "freight efficiency",
+      "interstate commerce"
+    ],
+    "vehicle_classes": [],
+    "duty_cycles": [],
+    "fleets_studied": [],
+    "supersedes": null,
+    "superseded_by": null,
+    "status": "current",
+    "abstract": "Mike Roeth interviews Kendra Hems, president of the Trucking Association of New York (TANY), about what state trucking associations do and how they work together through ATA. Hems describes TANY's advocacy, training and safety work, the contrast between New York City and rural upstate New York, and the difficulty of adopting California's Advanced Clean Truck rules in a state with different geography and truck use. She argues that electrification and hydrogen policy for an interstate industry should come from federal leadership, describes working with DOE Clean Cities coalitions in New York, and says she is confident trucking will adapt to change.",
+    "key_findings": [
+      "State trucking associations work as a federation: ATA was formed in the 1930s by state associations, and the state executives meet through the Trucking Association Executive Council (TAEC).",
+      "Hems says rules that suit California do not translate directly to New York, because geography, population and truck use differ; New York also has a sharp divide between New York City and rural upstate.",
+      "Hems argues that a shift to electrification or hydrogen should be led federally, because most trucking is interstate and a state-by-state patchwork leaves trucks running between states without supporting infrastructure.",
+      "TANY works with DOE Clean Cities coalitions in New York (including the Capital District, Genesee Region and Buffalo) to educate members and policymakers; Hems says the industry is not opposed to electrification, only to the way it was being mandated in New York."
+    ],
+    "data_available": [],
+    "token_count": 6457,
+    "ingested": "2026-12-21",
+    "ingest_model": "gemini-3-flash-preview"
   }
 ]
