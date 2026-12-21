@@ -1695,7 +1695,7 @@ const ADMIN_RATE_LIMIT_PER_HOUR = 120;
  * worst-case spend from a console that can one-click-trigger it. A day-long window, not the
  * default hour (see checkRateLimit's windowMs param). */
 const INGEST_RATE_LIMIT_PER_DAY = 10;
-const GITHUB_REPO = "yunsupark/nacfe_assist";
+const GITHUB_REPO = "nacfe-org/nacfe_assist";
 
 const ADMIN_EXPIRED_HTML = `<!doctype html>
 <html><head><meta charset="utf-8"><title>NACFE Assist — Admin</title></head>
@@ -1718,7 +1718,7 @@ async function githubApi(env: Env, path: string, init: RequestInit = {}): Promis
       // GitHub rejects any API request without a User-Agent ("403 Request forbidden by administrative
       // rules"). A Worker's fetch sends none, and the console's Add source / Retire buttons failed
       // with a 403 until this was added.
-      "user-agent": "nacfe-assist-worker (https://github.com/yunsupark/nacfe_assist)",
+      "user-agent": "nacfe-assist-worker (https://github.com/nacfe-org/nacfe_assist)",
       ...(init.headers as Record<string, string> | undefined),
     },
   });
